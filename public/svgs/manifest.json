@@ -10424,7 +10424,7 @@
     "flagUrl": "/flags/mv.svg",
     "topCities": [
       {
-        "name": "Male",
+        "name": "Malé",
         "population": 103693,
         "dem": 8,
         "lat": 4.17521,
@@ -11417,7 +11417,7 @@
     "flagUrl": "/flags/mn.svg",
     "topCities": [
       {
-        "name": "Ulan Bator",
+        "name": "Ulaanbaatar",
         "population": 844818,
         "dem": 1284,
         "lat": 47.90771,
@@ -11808,7 +11808,7 @@
         "capital": false
       },
       {
-        "name": "Nay Pyi Taw",
+        "name": "Naypyidaw",
         "population": 925000,
         "dem": 122,
         "lat": 19.745,
@@ -13354,7 +13354,7 @@
     "flagUrl": "/flags/pa.svg",
     "topCities": [
       {
-        "name": "Panamá",
+        "name": "Panama City",
         "population": 408168,
         "dem": 17,
         "lat": 8.9936,
