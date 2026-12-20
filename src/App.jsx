@@ -3,6 +3,7 @@ import SvgBoard from "./components/SvgBoard";
 import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
+import Splash from "./components/Splash";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
 import { todayKey, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
@@ -173,7 +174,9 @@ export default function App() {
   return (
     <div className="app">
       <header className="top">
-        <h1>Dottle</h1>
+        <h1 aria-label="Dottle">
+          D<Splash />ttle
+        </h1>
         <div className="modes" role="tablist">
           <button
             type="button"
