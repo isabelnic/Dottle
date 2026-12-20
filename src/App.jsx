@@ -255,9 +255,10 @@ export default function App() {
               <button type="submit" disabled={isOver}>
                 Guess
               </button>
-              {round.mode === "practice" && (
+              {/* No Skip: once a practice round is over, Next starts another */}
+              {round.mode === "practice" && isOver && (
                 <button type="button" onClick={() => switchTo("practice", hardMode)}>
-                  {isOver ? "Next" : "Skip"}
+                  Next
                 </button>
               )}
             </form>
