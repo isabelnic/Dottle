@@ -1,24 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 505.55 348.00 L 505.68 348.91 L 504.74 348.28 L 505.55 348.00 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 468.49 262.70 L 467.85 262.32 L 468.67 262.04 L 468.49 262.70 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 469.20 263.12 L 470.00 263.32 L 469.33 262.71 L 470.24 263.03 L 470.13 262.02 L 470.67 262.40 L 471.06 261.75 L 468.84 260.64 L 470.07 260.70 L 471.71 261.38 L 471.49 263.36 L 473.59 264.54 L 472.63 265.13 L 469.20 263.12 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 443.71 234.88 L 442.55 235.22 L 442.15 234.75 L 443.11 234.94 L 443.16 234.34 L 442.08 233.42 L 442.06 234.45 L 441.50 233.55 L 442.42 233.21 L 443.71 234.88 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 265.17 330.96 L 264.10 329.64 L 265.37 331.03 L 265.17 330.96 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 47.90 260.49 L 47.52 261.04 L 47.81 260.15 L 47.90 260.49 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 48.15 261.38 L 48.19 261.55 L 47.52 261.36 L 48.15 261.38 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 44.96 275.99 L 43.67 277.81 L 44.84 275.96 L 43.66 275.07 L 44.96 275.99 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 44.36 264.71 L 43.66 265.10 L 44.20 263.73 L 44.36 264.71 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 505.42 347.76 L 506.56 347.40 L 506.14 348.29 L 505.42 347.76 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 468.09 262.78 L 468.93 262.04 L 468.21 262.83 L 468.09 262.78 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 468.23 262.84 L 469.38 262.70 L 469.83 263.55 L 468.23 262.84 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 470.25 263.74 L 471.30 263.27 L 473.61 264.40 L 473.77 265.30 L 470.25 263.74 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 469.04 260.43 L 471.69 261.22 L 471.27 263.16 L 470.58 263.22 L 470.42 261.32 L 469.61 260.61 L 469.31 261.25 L 469.04 260.43 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 442.14 234.20 L 442.93 234.82 L 443.88 234.35 L 442.80 234.95 L 442.14 234.20 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 441.70 233.48 L 442.46 233.05 L 441.80 233.42 L 442.10 234.17 L 441.70 233.48 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 265.46 331.19 L 265.52 331.24 L 264.21 330.69 L 265.46 331.19 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 62.84 298.17 L 64.70 299.27 L 64.92 301.59 L 64.64 299.29 L 62.84 298.17 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 55.34 283.25 L 55.88 282.70 L 57.14 283.97 L 55.93 282.81 L 55.34 283.25 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 47.45 260.99 L 47.77 260.13 L 48.08 261.02 L 47.74 260.36 L 47.45 260.99 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 43.43 277.60 L 44.71 276.00 L 43.76 275.00 L 44.84 275.84 L 43.43 277.60 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 42.48 261.74 L 44.47 263.93 L 44.05 265.11 L 44.42 264.03 L 42.48 261.74 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 40.11 245.43 L 42.38 245.20 L 40.34 246.00 L 40.11 245.43 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
       <circle cx="469.33" cy="261.21" r="7.11" fill="#111111" fill-opacity="0.6"/>
       <circle cx="43.57" cy="241.31" r="7.12" fill="#111111" fill-opacity="0.6"/>
       <circle cx="469.15" cy="260.76" r="7.18" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="46.14" cy="270.18" r="7.36" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="45.91" cy="269.94" r="7.50" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="44.97" cy="270.20" r="7.73" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="44.03" cy="270.56" r="9.50" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="46.16" cy="270.19" r="7.36" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="45.81" cy="269.92" r="7.50" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="45.02" cy="270.20" r="7.73" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="43.97" cy="270.61" r="9.50" fill="#111111" fill-opacity="0.6"/>
       <circle cx="45.59" cy="270.12" r="11.39" fill="#111111" fill-opacity="0.6"/>
       <circle cx="42.67" cy="270.25" r="15.37" fill="#111111" fill-opacity="0.6"/>
       <text x="43.47" y="270.69" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>

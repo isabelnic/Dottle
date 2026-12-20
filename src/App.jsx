@@ -39,7 +39,9 @@ const wonMessage = (guessCount) =>
 const finishedMessage = (round) =>
   round.status === "won"
     ? wonMessage(round.guesses.length)
-    : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
+    : round.gaveUp
+      ? "🏳️ You gave up on today's puzzle. Come back tomorrow, or try Practice."
+      : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
 
 function startDaily(manifest, hard) {
   const dateKey = todayKey();
@@ -132,6 +134,14 @@ export default function App() {
   const revealScale = reached(CLUE_AT.scaleBar) || round?.status === "won";
   const revealOutline = hasFewCities || reached(CLUE_AT.outline) || round?.status === "won";
 
+  // Ends the round and shows the answer and every clue
+  const giveUp = () => {
+    if (!current || isOver) return;
+    setRound({ ...round, status: "lost", gaveUp: true });
+    setGuess("");
+    setMessage(`🏳️ You gave up. The answer was: ${current.answer}`);
+  };
+
   const submitGuess = (e) => {
     e.preventDefault();
     if (!current || isOver) return;
@@ -193,6 +203,7 @@ export default function App() {
             Practice
           </button>
         </div>
+        <div className="controls">
         <label className="hard-toggle">
           <input
             type="checkbox"
@@ -206,6 +217,12 @@ export default function App() {
           />
           Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
         </label>
+        {current && !isOver && (
+          <button type="button" className="give-up" onClick={giveUp}>
+            🏳️ Give up
+          </button>
+        )}
+        </div>
         <div className="muted">Guess the country from its city locations populations</div>
       </header>
 
@@ -269,6 +286,12 @@ export default function App() {
       )}
 
       {!current && <div>Loading…</div>}
+
+      <footer className="credits muted small">
+        Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and{" "}
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>. City data from{" "}
+        <a href="https://www.geonames.org/">GeoNames</a>.
+      </footer>
     </div>
   );
 }

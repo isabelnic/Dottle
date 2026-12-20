@@ -42,13 +42,15 @@ The boards in `public/svgs/` are made from `cities.json` with Python (needs `geo
 ```
 ./country-shape/download_10m.sh
 python3 main.py -d cities.json -o public/svgs --use-polygons \
-  --countries-file country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
+  --countries-file country-shape/osm_small_outlines.geojson country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
   --bg transparent --frame
 python3 make_manifest.py -c cities.json -s public/svgs -o public/svgs/manifest.json --only-with-svg
 python3 check_outlines.py public/svgs
 ```
 
-Country names and alternative names are in `country_names.py`, and the rules for which cities appear are in `city_filter.py`. Flags are from [flag-icons](https://github.com/lipis/flag-icons) (MIT).
+Tiny places (under about 1,000 km², like Vatican City and Monaco) use OpenStreetMap outlines from `country-shape/osm_small_outlines.geojson`, because Natural Earth's are too rough at that size. `country-shape/build_osm_small.py` explains how to rebuild that file.
+
+Country names and alternative names are in `country_names.py`, and the rules for which cities appear are in `city_filter.py`. Flags are from [flag-icons](https://github.com/lipis/flag-icons) (MIT). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) and [Natural Earth](https://www.naturalearthdata.com/).
 
 Inspired by my love for [this particular](https://worldle.teuteuf.fr/) version of the -le games.
 

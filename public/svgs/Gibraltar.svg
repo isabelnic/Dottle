@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 366.38 42.67 L 353.53 200.01 L 363.15 283.36 L 329.72 469.33 L 237.21 346.86 L 145.62 42.81 L 366.38 42.67 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 150.05 112.12 L 148.31 111.18 L 148.16 104.44 L 152.70 97.78 L 154.07 97.12 L 236.13 119.81 L 244.38 87.19 L 243.24 86.25 L 207.81 79.03 L 206.83 78.28 L 206.68 76.32 L 207.89 75.29 L 247.10 72.75 L 247.86 71.07 L 247.26 69.66 L 237.79 67.60 L 236.73 65.07 L 253.31 44.82 L 304.19 42.67 L 353.77 63.29 L 362.48 63.66 L 363.54 64.41 L 310.54 467.74 L 309.41 469.33 L 267.47 456.02 L 250.21 349.64 L 249.07 348.79 L 236.96 348.89 L 191.31 284.96 L 191.69 282.71 L 193.66 282.71 L 218.79 313.36 L 236.96 300.05 L 237.72 298.65 L 186.09 110.72 L 185.10 109.68 L 183.59 110.25 L 171.86 133.87 L 170.72 134.80 L 169.36 134.15 L 153.38 110.43 L 152.25 109.97 L 150.05 112.12 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="224.73" y="81.02" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="249.53" y="139.21" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="137.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 141.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="96.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 100.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">1 km</text>
   </g>
 </svg>

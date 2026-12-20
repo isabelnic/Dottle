@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 449.19 88.41 L 443.28 129.07 L 439.73 185.14 L 424.82 257.09 L 424.82 316.29 L 400.45 359.84 L 406.13 432.03 L 390.75 465.96 L 344.61 469.33 L 329.47 419.28 L 311.25 372.60 L 302.02 328.80 L 258.96 312.92 L 197.68 300.65 L 130.24 303.78 L 72.03 322.55 L 62.81 288.37 L 93.33 269.61 L 114.62 216.67 L 99.01 175.76 L 99.01 138.22 L 136.63 151.21 L 194.60 182.25 L 274.34 185.14 L 317.16 144.71 L 363.54 97.79 L 418.43 69.64 L 449.19 88.41 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 42.98 307.63 L 42.69 307.03 L 57.99 272.65 L 86.48 254.08 L 100.92 216.42 L 96.42 194.11 L 75.70 170.46 L 83.13 135.21 L 156.23 185.14 L 212.81 196.42 L 278.78 178.67 L 323.53 151.69 L 346.14 128.84 L 348.29 102.90 L 370.54 101.47 L 379.72 68.04 L 401.45 73.75 L 443.61 65.22 L 448.04 99.52 L 461.88 138.22 L 452.22 182.20 L 469.33 197.15 L 424.61 218.27 L 380.75 279.75 L 386.37 320.05 L 365.79 356.66 L 355.05 442.40 L 319.56 446.97 L 302.68 437.83 L 284.30 346.48 L 258.10 312.57 L 176.45 301.63 L 150.90 284.17 L 95.59 284.47 L 64.85 313.20 L 42.98 307.63 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="345.77" y="42.67" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="388.71" y="86.90" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="144.8" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 148.8 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="121.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 125.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">5 km</text>
   </g>
 </svg>
