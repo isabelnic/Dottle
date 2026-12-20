@@ -24,15 +24,14 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
 }
 
 h1 {
-  font-size: 3.2em;
+  font-size: 2.4em;
   line-height: 1.1;
+  margin: 0;
 }
 
 button {
@@ -67,9 +66,61 @@ button:focus-visible {
   }
 }
 
+/* ---- Page layout ---- */
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  box-sizing: border-box;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+.top > .muted { flex-basis: 100%; }
+
+.modes { display: inline-flex; border: 1px solid #8886; border-radius: 10px; overflow: hidden; }
+.modes button { border-radius: 0; padding: 6px 14px; background: transparent; }
+.modes button.active { background: #646cff; color: white; }
+
+.hard-toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+
+.muted { opacity: 0.7; }
+.small { font-size: 13px; }
+
+/* Board and guesses on the left, clues on the right. On a narrow screen the
+   clues drop below the board instead. */
+.game {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.play { width: 420px; max-width: 100%; }
+.hints { width: 320px; max-width: 100%; }
+
+.guess-form { margin-top: 16px; display: flex; gap: 8px; align-items: stretch; }
+.guess-form button { padding: 10px 16px; white-space: nowrap; }
+
+@media (max-width: 780px) {
+  .hints { width: 420px; }
+}
+@media (max-width: 480px) {
+  .app { padding: 12px 10px; }
+  h1 { font-size: 1.9em; }
+  .guess-form button { padding: 10px 12px; }
+  .hard-toggle .muted { display: none; }
+}
+
+/* ---- Board ---- */
 .board {
-  width: 420px;
-  max-width: 90vw;
+  width: 100%;
+  box-sizing: border-box;
   aspect-ratio: 1 / 1;
   border: 2px solid #e6e6e6; /* your “boarder” */
   border-radius: 12px;
@@ -89,3 +140,7 @@ button:focus-visible {
 
 /* Reveal after too many wrong guesses */
 .board.reveal-outline .svg-wrap #outline { opacity: 1; }
+
+/* The scale bar is the first clue: hidden until one wrong guess */
+.svg-wrap #scalebar { opacity: 0; }
+.board.reveal-scale .svg-wrap #scalebar { opacity: 1; }

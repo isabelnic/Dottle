@@ -58,4 +58,9 @@
       <circle cx="443.79" cy="390.21" r="26.00" fill="#111111" fill-opacity="0.6"/>
       <text x="421.87" y="411.44" font-size="22.0" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
+  <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
+    <rect x="10" y="468" width="116.4" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 120.4 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <text x="16" y="484">1,000 km</text>
+  </g>
 </svg>

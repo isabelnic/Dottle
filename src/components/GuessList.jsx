@@ -4,7 +4,7 @@ export default function GuessList({ guesses }) {
   if (guesses.length === 0) return null;
 
   return (
-    <div style={{ marginTop: 12, width: 420, maxWidth: "90vw" }}>
+    <div style={{ marginTop: 12, width: "100%" }}>
       {[...guesses].reverse().map((g) => (
         <div
           key={g.id}

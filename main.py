@@ -122,6 +122,33 @@ def svg_header(size, bg="transparent", frame=False, frame_color="#DDDDDD", frame
     return "".join(parts)
 
 
+def svg_scale_bar(bbox, size):
+    """
+    A scale bar in the bottom-left corner (hidden until the game reveals it).
+    It measures left-to-right distance across the middle of the board.
+    """
+    min_lon, max_lon, min_lat, max_lat = bbox
+    mid_lat = math.radians((min_lat + max_lat) / 2)
+    km_per_px = (max_lon - min_lon) * 111.32 * max(math.cos(mid_lat), 0.01) / size
+
+    # Pick a round length (1, 2 or 5 x 10^n km) about a fifth of the board wide
+    target_km = km_per_px * size / 5
+    magnitude = 10 ** math.floor(math.log10(target_km))
+    length_km = min((m * magnitude for m in (1, 2, 5, 10)), key=lambda v: abs(v - target_km))
+    length_px = length_km / km_per_px
+    label = f"{length_km:,.0f} km" if length_km >= 1 else f"{length_km * 1000:,.0f} m"
+
+    x0, y0 = 16, size - 18
+    x1 = x0 + length_px
+    return (
+        f'  <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">\n'
+        f'    <rect x="{x0 - 6}" y="{y0 - 26}" width="{length_px + 12:.1f}" height="36" rx="4" fill="white" fill-opacity="0.8"/>\n'
+        f'    <path d="M {x0} {y0 - 6} V {y0} H {x1:.1f} V {y0 - 6}" fill="none" stroke="#333333" stroke-width="2"/>\n'
+        f'    <text x="{x0}" y="{y0 - 10}">{label}</text>\n'
+        f'  </g>\n'
+    )
+
+
 def svg_circle(x, y, r, fill="#111111", opacity=0.6):
     # Semi-transparent so overlapping cities stay visible
     return f'  <circle cx="{x:.2f}" cy="{y:.2f}" r="{r:.2f}" fill="{fill}" fill-opacity="{opacity}"/>\n'
@@ -179,73 +206,6 @@ def group_top_cities(rows, top_n, require_positive_population=True):
     return top, insufficient
 
 
-# -----------------------------
-# New: polygon bbox Mode B
-# -----------------------------
-# def load_mainland_bboxes(countries_file: Path, iso2_field: str):
-#     """
-#     Returns dict: { "FI": (min_lon, max_lon, min_lat, max_lat), ... }
-#     Mode B: for MultiPolygon, keep largest polygon by area (approx).
-#     """
-#     if gpd is None:
-#         raise ImportError(
-#             "geopandas is not installed. Install with: pip install geopandas shapely pyproj"
-#         )
-
-#     gdf = gpd.read_file(countries_file)
-
-#     if iso2_field not in gdf.columns:
-#         raise ValueError(
-#             f"iso2 field '{iso2_field}' not found in countries file. "
-#             f"Available columns include: {list(gdf.columns)[:30]}"
-#         )
-
-#     # Ensure in WGS84 lon/lat for bounds extraction
-#     if gdf.crs is None:
-#         # Many files include a CRS; if yours doesn't, assume WGS84
-#         gdf = gdf.set_crs("EPSG:4326")
-#     else:
-#         gdf = gdf.to_crs("EPSG:4326")
-
-#     # For choosing largest polygon by area, compute area in an equal-area CRS
-#     # EPSG:6933 is a common global equal-area projection.
-#     gdf_area = gdf.to_crs("EPSG:6933")
-
-#     bboxes = {}
-
-#     for idx, row in gdf.iterrows():
-#         iso2 = row[iso2_field]
-#         if not iso2 or iso2 == "-99":
-#             continue
-
-#         geom = row.geometry
-#         geom_area = gdf_area.loc[idx].geometry
-
-#         if geom is None:
-#             continue
-
-#         # If MultiPolygon, select largest polygon by area (Mode B)
-#         if geom.geom_type == "MultiPolygon":
-#             polys = list(geom.geoms)
-#             polys_area = list(geom_area.geoms)  # same ordering in projected CRS
-#             if not polys:
-#                 continue
-#             areas = [p.area for p in polys_area]
-#             k = max(range(len(areas)), key=lambda i: areas[i])
-#             geom_mainland = polys[k]
-#         elif geom.geom_type == "Polygon":
-#             geom_mainland = geom
-#         else:
-#             # Unexpected geometry type (e.g. GeometryCollection)
-#             try:
-#                 geom_mainland = geom.convex_hull
-#             except Exception:
-#                 continue
-
-#         minx, miny, maxx, maxy = geom_mainland.bounds  # lon/lat bounds
-#         bboxes[str(iso2)] = (minx, maxx, miny, maxy)
-
-#     return bboxes
 
 def load_mainland_bboxes(countries_files, iso2_field: str):
     """
@@ -501,6 +461,7 @@ def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, 
             pieces.append("    " + svg_circle(x, y, r))
 
     pieces.append("  </g>\n")
+    pieces.append(svg_scale_bar(bbox, size))
     pieces.append(svg_footer())
     out_path.write_text("".join(pieces), encoding="utf-8")
 

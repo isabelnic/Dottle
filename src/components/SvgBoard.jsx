@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-export default function SvgBoard({ src, revealOutline }) {
+export default function SvgBoard({ src, revealOutline, revealScale }) {
   const [svgText, setSvgText] = useState("");
 
   useEffect(() => {
@@ -25,7 +25,7 @@ export default function SvgBoard({ src, revealOutline }) {
   }, [src]);
 
   return (
-    <div className={`board ${revealOutline ? "reveal-outline" : ""}`}>
+    <div className={`board${revealOutline ? " reveal-outline" : ""}${revealScale ? " reveal-scale" : ""}`}>
       <div className="svg-wrap" dangerouslySetInnerHTML={{ __html: svgText }} />
     </div>
   );

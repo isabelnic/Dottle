@@ -2,7 +2,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { normalizeName } from "../names";
 
 export default function CountryAutocomplete({ options, value, onChange, onPick, disabled = false, placeholder = "Guess the country…" }) {
-  const [open, setOpen] = useState(false);
+  // The list shows whenever there are matches, unless the player closed it
+  // (Escape, clicking elsewhere, picking a name). Typing opens it again.
+  const [closed, setClosed] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const wrapRef = useRef(null);
 
@@ -18,10 +20,8 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
     return [...first, ...second].map((o) => o.label).slice(0, 8);
   }, [options, value]);
 
-  useEffect(() => {
-    setOpen(filtered.length > 0);
-    setActiveIndex(-1);
-  }, [filtered.length]);
+  const open = !closed && filtered.length > 0;
+  const setOpen = (isOpen) => setClosed(!isOpen);
 
   useEffect(() => {
     const onDocClick = (e) => {
@@ -61,8 +61,12 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
       <input
         value={value}
         disabled={disabled}
-        onChange={(e) => onChange(e.target.value)}
-        onFocus={() => setOpen(filtered.length > 0)}
+        onChange={(e) => {
+          onChange(e.target.value);
+          setOpen(true);
+          setActiveIndex(-1);
+        }}
+        onFocus={() => setOpen(true)}
         onKeyDown={onKeyDown}
         placeholder={placeholder}
         style={{ padding: 10, width: "100%", borderRadius: 8, border: "1px solid #8886", boxSizing: "border-box" }}
