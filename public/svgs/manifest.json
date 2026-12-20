@@ -4,6 +4,7 @@
     "answer": "Afghanistan",
     "aliases": [],
     "file": "Afghanistan.svg",
+    "flagUrl": "/flags/af.svg",
     "topCities": [
       {
         "name": "Kabul",
@@ -92,6 +93,7 @@
     "answer": "Albania",
     "aliases": [],
     "file": "Albania.svg",
+    "flagUrl": "/flags/al.svg",
     "topCities": [
       {
         "name": "Tirana",
@@ -180,6 +182,7 @@
     "answer": "Algeria",
     "aliases": [],
     "file": "Algeria.svg",
+    "flagUrl": "/flags/dz.svg",
     "topCities": [
       {
         "name": "Algiers",
@@ -268,6 +271,7 @@
     "answer": "American Samoa",
     "aliases": [],
     "file": "American_Samoa.svg",
+    "flagUrl": "/flags/as.svg",
     "topCities": [
       {
         "name": "Pago Pago",
@@ -356,6 +360,7 @@
     "answer": "Andorra",
     "aliases": [],
     "file": "Andorra.svg",
+    "flagUrl": "/flags/ad.svg",
     "topCities": [
       {
         "name": "Andorra la Vella",
@@ -444,6 +449,7 @@
     "answer": "Angola",
     "aliases": [],
     "file": "Angola.svg",
+    "flagUrl": "/flags/ao.svg",
     "topCities": [
       {
         "name": "Luanda",
@@ -532,6 +538,7 @@
     "answer": "Anguilla",
     "aliases": [],
     "file": "Anguilla.svg",
+    "flagUrl": "/flags/ai.svg",
     "topCities": [
       {
         "name": "The Valley",
@@ -566,6 +573,7 @@
       "Antarctic"
     ],
     "file": "AQ.svg",
+    "flagUrl": "/flags/aq.svg",
     "topCities": [
       {
         "name": "McMurdo Station",
@@ -584,6 +592,7 @@
       "Antigua"
     ],
     "file": "Antigua_and_Barbuda.svg",
+    "flagUrl": "/flags/ag.svg",
     "topCities": [
       {
         "name": "Saint John’s",
@@ -664,6 +673,7 @@
     "answer": "Argentina",
     "aliases": [],
     "file": "Argentina.svg",
+    "flagUrl": "/flags/ar.svg",
     "topCities": [
       {
         "name": "Buenos Aires",
@@ -752,6 +762,7 @@
     "answer": "Armenia",
     "aliases": [],
     "file": "Armenia.svg",
+    "flagUrl": "/flags/am.svg",
     "topCities": [
       {
         "name": "Yerevan",
@@ -840,6 +851,7 @@
     "answer": "Aruba",
     "aliases": [],
     "file": "Aruba.svg",
+    "flagUrl": "/flags/aw.svg",
     "topCities": [
       {
         "name": "Oranjestad",
@@ -896,6 +908,7 @@
     "answer": "Australia",
     "aliases": [],
     "file": "Australia.svg",
+    "flagUrl": "/flags/au.svg",
     "topCities": [
       {
         "name": "Sydney",
@@ -984,6 +997,7 @@
     "answer": "Austria",
     "aliases": [],
     "file": "Austria.svg",
+    "flagUrl": "/flags/at.svg",
     "topCities": [
       {
         "name": "Vienna",
@@ -1072,6 +1086,7 @@
     "answer": "Azerbaijan",
     "aliases": [],
     "file": "Azerbaijan.svg",
+    "flagUrl": "/flags/az.svg",
     "topCities": [
       {
         "name": "Baku",
@@ -1162,6 +1177,7 @@
       "The Bahamas"
     ],
     "file": "Bahamas.svg",
+    "flagUrl": "/flags/bs.svg",
     "topCities": [
       {
         "name": "Nassau",
@@ -1250,6 +1266,7 @@
     "answer": "Bahrain",
     "aliases": [],
     "file": "Bahrain.svg",
+    "flagUrl": "/flags/bh.svg",
     "topCities": [
       {
         "name": "Ar Rifā‘",
@@ -1338,6 +1355,7 @@
     "answer": "Bangladesh",
     "aliases": [],
     "file": "Bangladesh.svg",
+    "flagUrl": "/flags/bd.svg",
     "topCities": [
       {
         "name": "Dhaka",
@@ -1426,6 +1444,7 @@
     "answer": "Barbados",
     "aliases": [],
     "file": "Barbados.svg",
+    "flagUrl": "/flags/bb.svg",
     "topCities": [
       {
         "name": "Bridgetown",
@@ -1490,6 +1509,7 @@
     "answer": "Belarus",
     "aliases": [],
     "file": "Belarus.svg",
+    "flagUrl": "/flags/by.svg",
     "topCities": [
       {
         "name": "Minsk",
@@ -1578,6 +1598,7 @@
     "answer": "Belgium",
     "aliases": [],
     "file": "Belgium.svg",
+    "flagUrl": "/flags/be.svg",
     "topCities": [
       {
         "name": "Brussels",
@@ -1666,6 +1687,7 @@
     "answer": "Belize",
     "aliases": [],
     "file": "Belize.svg",
+    "flagUrl": "/flags/bz.svg",
     "topCities": [
       {
         "name": "Belize City",
@@ -1754,6 +1776,7 @@
     "answer": "Benin",
     "aliases": [],
     "file": "Benin.svg",
+    "flagUrl": "/flags/bj.svg",
     "topCities": [
       {
         "name": "Cotonou",
@@ -1842,6 +1865,7 @@
     "answer": "Bermuda",
     "aliases": [],
     "file": "Bermuda.svg",
+    "flagUrl": "/flags/bm.svg",
     "topCities": [
       {
         "name": "Saint George",
@@ -1866,6 +1890,7 @@
     "answer": "Bhutan",
     "aliases": [],
     "file": "Bhutan.svg",
+    "flagUrl": "/flags/bt.svg",
     "topCities": [
       {
         "name": "Thimphu",
@@ -1954,6 +1979,7 @@
     "answer": "Bolivia",
     "aliases": [],
     "file": "Bolivia.svg",
+    "flagUrl": "/flags/bo.svg",
     "topCities": [
       {
         "name": "La Paz",
@@ -2045,6 +2071,7 @@
       "Bosnia-Herzegovina"
     ],
     "file": "Bosnia_and_Herzegovina.svg",
+    "flagUrl": "/flags/ba.svg",
     "topCities": [
       {
         "name": "Sarajevo",
@@ -2133,6 +2160,7 @@
     "answer": "Botswana",
     "aliases": [],
     "file": "Botswana.svg",
+    "flagUrl": "/flags/bw.svg",
     "topCities": [
       {
         "name": "Gaborone",
@@ -2221,6 +2249,7 @@
     "answer": "Brazil",
     "aliases": [],
     "file": "Brazil.svg",
+    "flagUrl": "/flags/br.svg",
     "topCities": [
       {
         "name": "São Paulo",
@@ -2311,6 +2340,7 @@
       "BVI"
     ],
     "file": "British_Virgin_Islands.svg",
+    "flagUrl": "/flags/vg.svg",
     "topCities": [
       {
         "name": "Road Town",
@@ -2329,6 +2359,7 @@
       "Brunei Darussalam"
     ],
     "file": "Brunei_Darussalam.svg",
+    "flagUrl": "/flags/bn.svg",
     "topCities": [
       {
         "name": "Bandar Seri Begawan",
@@ -2401,6 +2432,7 @@
     "answer": "Bulgaria",
     "aliases": [],
     "file": "Bulgaria.svg",
+    "flagUrl": "/flags/bg.svg",
     "topCities": [
       {
         "name": "Sofia",
@@ -2489,6 +2521,7 @@
     "answer": "Burkina Faso",
     "aliases": [],
     "file": "Burkina_Faso.svg",
+    "flagUrl": "/flags/bf.svg",
     "topCities": [
       {
         "name": "Ouagadougou",
@@ -2577,6 +2610,7 @@
     "answer": "Burundi",
     "aliases": [],
     "file": "Burundi.svg",
+    "flagUrl": "/flags/bi.svg",
     "topCities": [
       {
         "name": "Bujumbura",
@@ -2665,6 +2699,7 @@
     "answer": "Cambodia",
     "aliases": [],
     "file": "Cambodia.svg",
+    "flagUrl": "/flags/kh.svg",
     "topCities": [
       {
         "name": "Phnom Penh",
@@ -2753,6 +2788,7 @@
     "answer": "Cameroon",
     "aliases": [],
     "file": "Cameroon.svg",
+    "flagUrl": "/flags/cm.svg",
     "topCities": [
       {
         "name": "Douala",
@@ -2841,6 +2877,7 @@
     "answer": "Canada",
     "aliases": [],
     "file": "Canada.svg",
+    "flagUrl": "/flags/ca.svg",
     "topCities": [
       {
         "name": "Toronto",
@@ -2931,6 +2968,7 @@
       "Cabo Verde"
     ],
     "file": "Cape_Verde.svg",
+    "flagUrl": "/flags/cv.svg",
     "topCities": [
       {
         "name": "Praia",
@@ -3023,6 +3061,7 @@
       "BES Islands"
     ],
     "file": "BQ.svg",
+    "flagUrl": "/flags/bq.svg",
     "topCities": [
       {
         "name": "Kralendijk",
@@ -3087,6 +3126,7 @@
     "answer": "Cayman Islands",
     "aliases": [],
     "file": "Cayman_Islands.svg",
+    "flagUrl": "/flags/ky.svg",
     "topCities": [
       {
         "name": "George Town",
@@ -3137,6 +3177,7 @@
       "CAR"
     ],
     "file": "Central_African_Republic.svg",
+    "flagUrl": "/flags/cf.svg",
     "topCities": [
       {
         "name": "Bangui",
@@ -3225,6 +3266,7 @@
     "answer": "Chad",
     "aliases": [],
     "file": "Chad.svg",
+    "flagUrl": "/flags/td.svg",
     "topCities": [
       {
         "name": "N'Djamena",
@@ -3313,6 +3355,7 @@
     "answer": "Chile",
     "aliases": [],
     "file": "Chile.svg",
+    "flagUrl": "/flags/cl.svg",
     "topCities": [
       {
         "name": "Santiago",
@@ -3401,6 +3444,7 @@
     "answer": "China",
     "aliases": [],
     "file": "China.svg",
+    "flagUrl": "/flags/cn.svg",
     "topCities": [
       {
         "name": "Shanghai",
@@ -3489,6 +3533,7 @@
     "answer": "Christmas Island",
     "aliases": [],
     "file": "CX.svg",
+    "flagUrl": "/flags/cx.svg",
     "topCities": [
       {
         "name": "Flying Fish Cove",
@@ -3508,6 +3553,7 @@
       "Keeling Islands"
     ],
     "file": "CC.svg",
+    "flagUrl": "/flags/cc.svg",
     "topCities": [
       {
         "name": "West Island",
@@ -3524,6 +3570,7 @@
     "answer": "Colombia",
     "aliases": [],
     "file": "Colombia.svg",
+    "flagUrl": "/flags/co.svg",
     "topCities": [
       {
         "name": "Bogotá",
@@ -3612,6 +3659,7 @@
     "answer": "Comoros",
     "aliases": [],
     "file": "Comoros.svg",
+    "flagUrl": "/flags/km.svg",
     "topCities": [
       {
         "name": "Moroni",
@@ -3700,6 +3748,7 @@
     "answer": "Cook Islands",
     "aliases": [],
     "file": "Cook_Islands.svg",
+    "flagUrl": "/flags/ck.svg",
     "topCities": [
       {
         "name": "Avarua",
@@ -3716,6 +3765,7 @@
     "answer": "Costa Rica",
     "aliases": [],
     "file": "Costa_Rica.svg",
+    "flagUrl": "/flags/cr.svg",
     "topCities": [
       {
         "name": "San José",
@@ -3804,6 +3854,7 @@
     "answer": "Croatia",
     "aliases": [],
     "file": "Croatia.svg",
+    "flagUrl": "/flags/hr.svg",
     "topCities": [
       {
         "name": "Zagreb",
@@ -3892,6 +3943,7 @@
     "answer": "Cuba",
     "aliases": [],
     "file": "Cuba.svg",
+    "flagUrl": "/flags/cu.svg",
     "topCities": [
       {
         "name": "Havana",
@@ -3980,6 +4032,7 @@
     "answer": "Curaçao",
     "aliases": [],
     "file": "CW.svg",
+    "flagUrl": "/flags/cw.svg",
     "topCities": [
       {
         "name": "Willemstad",
@@ -4020,6 +4073,7 @@
     "answer": "Cyprus",
     "aliases": [],
     "file": "Cyprus.svg",
+    "flagUrl": "/flags/cy.svg",
     "topCities": [
       {
         "name": "Nicosia",
@@ -4110,6 +4164,7 @@
       "Czech Republic"
     ],
     "file": "Czech_Republic.svg",
+    "flagUrl": "/flags/cz.svg",
     "topCities": [
       {
         "name": "Prague",
@@ -4200,6 +4255,7 @@
       "Ivory Coast"
     ],
     "file": "Côte_d_Ivoire.svg",
+    "flagUrl": "/flags/ci.svg",
     "topCities": [
       {
         "name": "Abidjan",
@@ -4302,6 +4358,7 @@
       "Zaire"
     ],
     "file": "Congo__Democratic_Republic_of_the.svg",
+    "flagUrl": "/flags/cd.svg",
     "topCities": [
       {
         "name": "Kinshasa",
@@ -4390,6 +4447,7 @@
     "answer": "Denmark",
     "aliases": [],
     "file": "Denmark.svg",
+    "flagUrl": "/flags/dk.svg",
     "topCities": [
       {
         "name": "Copenhagen",
@@ -4478,6 +4536,7 @@
     "answer": "Djibouti",
     "aliases": [],
     "file": "Djibouti.svg",
+    "flagUrl": "/flags/dj.svg",
     "topCities": [
       {
         "name": "Djibouti",
@@ -4566,6 +4625,7 @@
     "answer": "Dominica",
     "aliases": [],
     "file": "Dominica.svg",
+    "flagUrl": "/flags/dm.svg",
     "topCities": [
       {
         "name": "Roseau",
@@ -4656,6 +4716,7 @@
       "Dominican Rep"
     ],
     "file": "Dominican_Republic.svg",
+    "flagUrl": "/flags/do.svg",
     "topCities": [
       {
         "name": "Santo Domingo",
@@ -4744,6 +4805,7 @@
     "answer": "Ecuador",
     "aliases": [],
     "file": "Ecuador.svg",
+    "flagUrl": "/flags/ec.svg",
     "topCities": [
       {
         "name": "Quito",
@@ -4832,6 +4894,7 @@
     "answer": "Egypt",
     "aliases": [],
     "file": "Egypt.svg",
+    "flagUrl": "/flags/eg.svg",
     "topCities": [
       {
         "name": "Cairo",
@@ -4920,6 +4983,7 @@
     "answer": "El Salvador",
     "aliases": [],
     "file": "El_Salvador.svg",
+    "flagUrl": "/flags/sv.svg",
     "topCities": [
       {
         "name": "San Salvador",
@@ -5008,6 +5072,7 @@
     "answer": "Equatorial Guinea",
     "aliases": [],
     "file": "Equatorial_Guinea.svg",
+    "flagUrl": "/flags/gq.svg",
     "topCities": [
       {
         "name": "Bata",
@@ -5096,6 +5161,7 @@
     "answer": "Eritrea",
     "aliases": [],
     "file": "Eritrea.svg",
+    "flagUrl": "/flags/er.svg",
     "topCities": [
       {
         "name": "Asmara",
@@ -5184,6 +5250,7 @@
     "answer": "Estonia",
     "aliases": [],
     "file": "Estonia.svg",
+    "flagUrl": "/flags/ee.svg",
     "topCities": [
       {
         "name": "Tallinn",
@@ -5274,6 +5341,7 @@
       "Swaziland"
     ],
     "file": "Swaziland.svg",
+    "flagUrl": "/flags/sz.svg",
     "topCities": [
       {
         "name": "Manzini",
@@ -5362,6 +5430,7 @@
     "answer": "Ethiopia",
     "aliases": [],
     "file": "Ethiopia.svg",
+    "flagUrl": "/flags/et.svg",
     "topCities": [
       {
         "name": "Addis Ababa",
@@ -5454,6 +5523,7 @@
       "Falkland Islands (Malvinas)"
     ],
     "file": "Falkland_Islands__Malvinas_.svg",
+    "flagUrl": "/flags/fk.svg",
     "topCities": [
       {
         "name": "Stanley",
@@ -5473,6 +5543,7 @@
       "Faeroe Islands"
     ],
     "file": "Faeroe_Islands.svg",
+    "flagUrl": "/flags/fo.svg",
     "topCities": [
       {
         "name": "Tórshavn",
@@ -5561,6 +5632,7 @@
     "answer": "Fiji",
     "aliases": [],
     "file": "Fiji.svg",
+    "flagUrl": "/flags/fj.svg",
     "topCities": [
       {
         "name": "Nasinu",
@@ -5633,6 +5705,7 @@
     "answer": "Finland",
     "aliases": [],
     "file": "Finland.svg",
+    "flagUrl": "/flags/fi.svg",
     "topCities": [
       {
         "name": "Helsinki",
@@ -5721,6 +5794,7 @@
     "answer": "France",
     "aliases": [],
     "file": "France.svg",
+    "flagUrl": "/flags/fr.svg",
     "topCities": [
       {
         "name": "Paris",
@@ -5809,6 +5883,7 @@
     "answer": "French Guiana",
     "aliases": [],
     "file": "French_Guiana.svg",
+    "flagUrl": "/flags/gf.svg",
     "topCities": [
       {
         "name": "Cayenne",
@@ -5897,6 +5972,7 @@
     "answer": "French Polynesia",
     "aliases": [],
     "file": "French_Polynesia.svg",
+    "flagUrl": "/flags/pf.svg",
     "topCities": [
       {
         "name": "Faaa",
@@ -5988,6 +6064,7 @@
       "TAAF"
     ],
     "file": "TF.svg",
+    "flagUrl": "/flags/tf.svg",
     "topCities": [
       {
         "name": "Port-aux-Français",
@@ -6004,6 +6081,7 @@
     "answer": "Gabon",
     "aliases": [],
     "file": "Gabon.svg",
+    "flagUrl": "/flags/ga.svg",
     "topCities": [
       {
         "name": "Libreville",
@@ -6094,6 +6172,7 @@
       "The Gambia"
     ],
     "file": "Gambia.svg",
+    "flagUrl": "/flags/gm.svg",
     "topCities": [
       {
         "name": "Serekunda",
@@ -6182,6 +6261,7 @@
     "answer": "Georgia",
     "aliases": [],
     "file": "Georgia.svg",
+    "flagUrl": "/flags/ge.svg",
     "topCities": [
       {
         "name": "Tbilisi",
@@ -6270,6 +6350,7 @@
     "answer": "Germany",
     "aliases": [],
     "file": "Germany.svg",
+    "flagUrl": "/flags/de.svg",
     "topCities": [
       {
         "name": "Berlin",
@@ -6358,6 +6439,7 @@
     "answer": "Ghana",
     "aliases": [],
     "file": "Ghana.svg",
+    "flagUrl": "/flags/gh.svg",
     "topCities": [
       {
         "name": "Accra",
@@ -6446,6 +6528,7 @@
     "answer": "Gibraltar",
     "aliases": [],
     "file": "Gibraltar.svg",
+    "flagUrl": "/flags/gi.svg",
     "topCities": [
       {
         "name": "Gibraltar",
@@ -6462,6 +6545,7 @@
     "answer": "Greece",
     "aliases": [],
     "file": "Greece.svg",
+    "flagUrl": "/flags/gr.svg",
     "topCities": [
       {
         "name": "Athens",
@@ -6550,6 +6634,7 @@
     "answer": "Greenland",
     "aliases": [],
     "file": "Greenland.svg",
+    "flagUrl": "/flags/gl.svg",
     "topCities": [
       {
         "name": "Nuuk",
@@ -6638,6 +6723,7 @@
     "answer": "Grenada",
     "aliases": [],
     "file": "Grenada.svg",
+    "flagUrl": "/flags/gd.svg",
     "topCities": [
       {
         "name": "Saint George's",
@@ -6702,6 +6788,7 @@
     "answer": "Guadeloupe",
     "aliases": [],
     "file": "Guadeloupe.svg",
+    "flagUrl": "/flags/gp.svg",
     "topCities": [
       {
         "name": "Les Abymes",
@@ -6798,6 +6885,7 @@
     "answer": "Guam",
     "aliases": [],
     "file": "Guam.svg",
+    "flagUrl": "/flags/gu.svg",
     "topCities": [
       {
         "name": "Dededo Village",
@@ -6894,6 +6982,7 @@
     "answer": "Guatemala",
     "aliases": [],
     "file": "Guatemala.svg",
+    "flagUrl": "/flags/gt.svg",
     "topCities": [
       {
         "name": "Guatemala City",
@@ -6982,6 +7071,7 @@
     "answer": "Guernsey",
     "aliases": [],
     "file": "Guernsey.svg",
+    "flagUrl": "/flags/gg.svg",
     "topCities": [
       {
         "name": "Saint Peter Port",
@@ -7006,6 +7096,7 @@
     "answer": "Guinea",
     "aliases": [],
     "file": "Guinea.svg",
+    "flagUrl": "/flags/gn.svg",
     "topCities": [
       {
         "name": "Camayenne",
@@ -7094,6 +7185,7 @@
     "answer": "Guinea-Bissau",
     "aliases": [],
     "file": "Guinea_Bissau.svg",
+    "flagUrl": "/flags/gw.svg",
     "topCities": [
       {
         "name": "Bissau",
@@ -7182,6 +7274,7 @@
     "answer": "Guyana",
     "aliases": [],
     "file": "Guyana.svg",
+    "flagUrl": "/flags/gy.svg",
     "topCities": [
       {
         "name": "Georgetown",
@@ -7270,6 +7363,7 @@
     "answer": "Haiti",
     "aliases": [],
     "file": "Haiti.svg",
+    "flagUrl": "/flags/ht.svg",
     "topCities": [
       {
         "name": "Port-au-Prince",
@@ -7358,6 +7452,7 @@
     "answer": "Honduras",
     "aliases": [],
     "file": "Honduras.svg",
+    "flagUrl": "/flags/hn.svg",
     "topCities": [
       {
         "name": "Tegucigalpa",
@@ -7448,6 +7543,7 @@
       "Hong Kong, China"
     ],
     "file": "Hong_Kong__China.svg",
+    "flagUrl": "/flags/hk.svg",
     "topCities": [
       {
         "name": "Hong Kong",
@@ -7536,6 +7632,7 @@
     "answer": "Hungary",
     "aliases": [],
     "file": "Hungary.svg",
+    "flagUrl": "/flags/hu.svg",
     "topCities": [
       {
         "name": "Budapest",
@@ -7624,6 +7721,7 @@
     "answer": "Iceland",
     "aliases": [],
     "file": "Iceland.svg",
+    "flagUrl": "/flags/is.svg",
     "topCities": [
       {
         "name": "Reykjavík",
@@ -7712,6 +7810,7 @@
     "answer": "India",
     "aliases": [],
     "file": "India.svg",
+    "flagUrl": "/flags/in.svg",
     "topCities": [
       {
         "name": "Mumbai",
@@ -7808,6 +7907,7 @@
     "answer": "Indonesia",
     "aliases": [],
     "file": "Indonesia.svg",
+    "flagUrl": "/flags/id.svg",
     "topCities": [
       {
         "name": "Jakarta",
@@ -7899,6 +7999,7 @@
       "Persia"
     ],
     "file": "Iran__Islamic_Rep__of.svg",
+    "flagUrl": "/flags/ir.svg",
     "topCities": [
       {
         "name": "Tehran",
@@ -7987,6 +8088,7 @@
     "answer": "Iraq",
     "aliases": [],
     "file": "Iraq.svg",
+    "flagUrl": "/flags/iq.svg",
     "topCities": [
       {
         "name": "Baghdad",
@@ -8075,6 +8177,7 @@
     "answer": "Ireland",
     "aliases": [],
     "file": "Ireland.svg",
+    "flagUrl": "/flags/ie.svg",
     "topCities": [
       {
         "name": "Dublin",
@@ -8163,6 +8266,7 @@
     "answer": "Isle of Man",
     "aliases": [],
     "file": "Isle_of_Man.svg",
+    "flagUrl": "/flags/im.svg",
     "topCities": [
       {
         "name": "Douglas",
@@ -8219,6 +8323,7 @@
     "answer": "Israel",
     "aliases": [],
     "file": "Israel.svg",
+    "flagUrl": "/flags/il.svg",
     "topCities": [
       {
         "name": "Jerusalem",
@@ -8307,6 +8412,7 @@
     "answer": "Italy",
     "aliases": [],
     "file": "Italy.svg",
+    "flagUrl": "/flags/it.svg",
     "topCities": [
       {
         "name": "Rome",
@@ -8395,6 +8501,7 @@
     "answer": "Jamaica",
     "aliases": [],
     "file": "Jamaica.svg",
+    "flagUrl": "/flags/jm.svg",
     "topCities": [
       {
         "name": "Kingston",
@@ -8483,6 +8590,7 @@
     "answer": "Japan",
     "aliases": [],
     "file": "Japan.svg",
+    "flagUrl": "/flags/jp.svg",
     "topCities": [
       {
         "name": "Tokyo",
@@ -8571,6 +8679,7 @@
     "answer": "Jersey",
     "aliases": [],
     "file": "Jersey.svg",
+    "flagUrl": "/flags/je.svg",
     "topCities": [
       {
         "name": "Saint Helier",
@@ -8595,6 +8704,7 @@
     "answer": "Jordan",
     "aliases": [],
     "file": "Jordan.svg",
+    "flagUrl": "/flags/jo.svg",
     "topCities": [
       {
         "name": "Amman",
@@ -8683,6 +8793,7 @@
     "answer": "Kazakhstan",
     "aliases": [],
     "file": "Kazakhstan.svg",
+    "flagUrl": "/flags/kz.svg",
     "topCities": [
       {
         "name": "Almaty",
@@ -8771,6 +8882,7 @@
     "answer": "Kenya",
     "aliases": [],
     "file": "Kenya.svg",
+    "flagUrl": "/flags/ke.svg",
     "topCities": [
       {
         "name": "Nairobi",
@@ -8859,6 +8971,7 @@
     "answer": "Kiribati",
     "aliases": [],
     "file": "Kiribati.svg",
+    "flagUrl": "/flags/ki.svg",
     "topCities": [
       {
         "name": "Tarawa",
@@ -8947,6 +9060,7 @@
     "answer": "Kosovo",
     "aliases": [],
     "file": "XK.svg",
+    "flagUrl": "/flags/xk.svg",
     "topCities": [
       {
         "name": "Pristina",
@@ -9035,6 +9149,7 @@
     "answer": "Kuwait",
     "aliases": [],
     "file": "Kuwait.svg",
+    "flagUrl": "/flags/kw.svg",
     "topCities": [
       {
         "name": "Al Aḩmadī",
@@ -9123,6 +9238,7 @@
     "answer": "Kyrgyzstan",
     "aliases": [],
     "file": "Kyrgyzstan.svg",
+    "flagUrl": "/flags/kg.svg",
     "topCities": [
       {
         "name": "Bishkek",
@@ -9215,6 +9331,7 @@
       "Lao"
     ],
     "file": "Lao_People_s_Dem__Rep_.svg",
+    "flagUrl": "/flags/la.svg",
     "topCities": [
       {
         "name": "Vientiane",
@@ -9303,6 +9420,7 @@
     "answer": "Latvia",
     "aliases": [],
     "file": "Latvia.svg",
+    "flagUrl": "/flags/lv.svg",
     "topCities": [
       {
         "name": "Riga",
@@ -9391,6 +9509,7 @@
     "answer": "Lebanon",
     "aliases": [],
     "file": "Lebanon.svg",
+    "flagUrl": "/flags/lb.svg",
     "topCities": [
       {
         "name": "Beirut",
@@ -9479,6 +9598,7 @@
     "answer": "Lesotho",
     "aliases": [],
     "file": "Lesotho.svg",
+    "flagUrl": "/flags/ls.svg",
     "topCities": [
       {
         "name": "Maseru",
@@ -9567,6 +9687,7 @@
     "answer": "Liberia",
     "aliases": [],
     "file": "Liberia.svg",
+    "flagUrl": "/flags/lr.svg",
     "topCities": [
       {
         "name": "Monrovia",
@@ -9657,6 +9778,7 @@
       "Libyan Arab Jamahiriya"
     ],
     "file": "Libyan_Arab_Jamahiriya.svg",
+    "flagUrl": "/flags/ly.svg",
     "topCities": [
       {
         "name": "Tripoli",
@@ -9745,6 +9867,7 @@
     "answer": "Liechtenstein",
     "aliases": [],
     "file": "Liechtenstein.svg",
+    "flagUrl": "/flags/li.svg",
     "topCities": [
       {
         "name": "Schaan",
@@ -9833,6 +9956,7 @@
     "answer": "Lithuania",
     "aliases": [],
     "file": "Lithuania.svg",
+    "flagUrl": "/flags/lt.svg",
     "topCities": [
       {
         "name": "Vilnius",
@@ -9921,6 +10045,7 @@
     "answer": "Luxembourg",
     "aliases": [],
     "file": "Luxembourg.svg",
+    "flagUrl": "/flags/lu.svg",
     "topCities": [
       {
         "name": "Luxembourg",
@@ -10012,6 +10137,7 @@
       "Macau, China"
     ],
     "file": "Macau__China.svg",
+    "flagUrl": "/flags/mo.svg",
     "topCities": [
       {
         "name": "Macau",
@@ -10028,6 +10154,7 @@
     "answer": "Madagascar",
     "aliases": [],
     "file": "Madagascar.svg",
+    "flagUrl": "/flags/mg.svg",
     "topCities": [
       {
         "name": "Antananarivo",
@@ -10116,6 +10243,7 @@
     "answer": "Malawi",
     "aliases": [],
     "file": "Malawi.svg",
+    "flagUrl": "/flags/mw.svg",
     "topCities": [
       {
         "name": "Lilongwe",
@@ -10204,6 +10332,7 @@
     "answer": "Malaysia",
     "aliases": [],
     "file": "Malaysia.svg",
+    "flagUrl": "/flags/my.svg",
     "topCities": [
       {
         "name": "Kuala Lumpur",
@@ -10292,6 +10421,7 @@
     "answer": "Maldives",
     "aliases": [],
     "file": "Maldives.svg",
+    "flagUrl": "/flags/mv.svg",
     "topCities": [
       {
         "name": "Male",
@@ -10380,6 +10510,7 @@
     "answer": "Mali",
     "aliases": [],
     "file": "Mali.svg",
+    "flagUrl": "/flags/ml.svg",
     "topCities": [
       {
         "name": "Bamako",
@@ -10468,6 +10599,7 @@
     "answer": "Malta",
     "aliases": [],
     "file": "Malta.svg",
+    "flagUrl": "/flags/mt.svg",
     "topCities": [
       {
         "name": "San Pawl il-Baħar",
@@ -10564,6 +10696,7 @@
     "answer": "Marshall Islands",
     "aliases": [],
     "file": "Marshall_Islands.svg",
+    "flagUrl": "/flags/mh.svg",
     "topCities": [
       {
         "name": "Majuro",
@@ -10652,6 +10785,7 @@
     "answer": "Martinique",
     "aliases": [],
     "file": "Martinique.svg",
+    "flagUrl": "/flags/mq.svg",
     "topCities": [
       {
         "name": "Fort-de-France",
@@ -10740,6 +10874,7 @@
     "answer": "Mauritania",
     "aliases": [],
     "file": "Mauritania.svg",
+    "flagUrl": "/flags/mr.svg",
     "topCities": [
       {
         "name": "Nouakchott",
@@ -10828,6 +10963,7 @@
     "answer": "Mauritius",
     "aliases": [],
     "file": "Mauritius.svg",
+    "flagUrl": "/flags/mu.svg",
     "topCities": [
       {
         "name": "Port Louis",
@@ -10916,6 +11052,7 @@
     "answer": "Mayotte",
     "aliases": [],
     "file": "YT.svg",
+    "flagUrl": "/flags/yt.svg",
     "topCities": [
       {
         "name": "Mamoudzou",
@@ -11004,6 +11141,7 @@
     "answer": "Mexico",
     "aliases": [],
     "file": "Mexico.svg",
+    "flagUrl": "/flags/mx.svg",
     "topCities": [
       {
         "name": "Mexico City",
@@ -11095,6 +11233,7 @@
       "FSM"
     ],
     "file": "FM.svg",
+    "flagUrl": "/flags/fm.svg",
     "topCities": [
       {
         "name": "Weno",
@@ -11177,6 +11316,7 @@
       "Moldova, Republic of"
     ],
     "file": "Moldova__Republic_of.svg",
+    "flagUrl": "/flags/md.svg",
     "topCities": [
       {
         "name": "Chisinau",
@@ -11265,6 +11405,7 @@
     "answer": "Monaco",
     "aliases": [],
     "file": "Monaco.svg",
+    "flagUrl": "/flags/mc.svg",
     "topCities": [
       {
         "name": "Monaco",
@@ -11321,6 +11462,7 @@
     "answer": "Mongolia",
     "aliases": [],
     "file": "Mongolia.svg",
+    "flagUrl": "/flags/mn.svg",
     "topCities": [
       {
         "name": "Ulan Bator",
@@ -11409,6 +11551,7 @@
     "answer": "Montenegro",
     "aliases": [],
     "file": "Montenegro.svg",
+    "flagUrl": "/flags/me.svg",
     "topCities": [
       {
         "name": "Podgorica",
@@ -11497,6 +11640,7 @@
     "answer": "Montserrat",
     "aliases": [],
     "file": "Montserrat.svg",
+    "flagUrl": "/flags/ms.svg",
     "topCities": [
       {
         "name": "Brades",
@@ -11513,6 +11657,7 @@
     "answer": "Morocco",
     "aliases": [],
     "file": "Morocco.svg",
+    "flagUrl": "/flags/ma.svg",
     "topCities": [
       {
         "name": "Casablanca",
@@ -11601,6 +11746,7 @@
     "answer": "Mozambique",
     "aliases": [],
     "file": "Mozambique.svg",
+    "flagUrl": "/flags/mz.svg",
     "topCities": [
       {
         "name": "Maputo",
@@ -11691,6 +11837,7 @@
       "Burma"
     ],
     "file": "Myanmar.svg",
+    "flagUrl": "/flags/mm.svg",
     "topCities": [
       {
         "name": "Yangon",
@@ -11779,6 +11926,7 @@
     "answer": "Namibia",
     "aliases": [],
     "file": "Namibia.svg",
+    "flagUrl": "/flags/na.svg",
     "topCities": [
       {
         "name": "Windhoek",
@@ -11867,6 +12015,7 @@
     "answer": "Nauru",
     "aliases": [],
     "file": "Nauru.svg",
+    "flagUrl": "/flags/nr.svg",
     "topCities": [
       {
         "name": "Arijejen",
@@ -11939,6 +12088,7 @@
     "answer": "Nepal",
     "aliases": [],
     "file": "Nepal.svg",
+    "flagUrl": "/flags/np.svg",
     "topCities": [
       {
         "name": "Kathmandu",
@@ -12030,6 +12180,7 @@
       "The Netherlands"
     ],
     "file": "Netherlands.svg",
+    "flagUrl": "/flags/nl.svg",
     "topCities": [
       {
         "name": "Amsterdam",
@@ -12118,6 +12269,7 @@
     "answer": "New Caledonia",
     "aliases": [],
     "file": "New_Caledonia.svg",
+    "flagUrl": "/flags/nc.svg",
     "topCities": [
       {
         "name": "Nouméa",
@@ -12206,6 +12358,7 @@
     "answer": "New Zealand",
     "aliases": [],
     "file": "New_Zealand.svg",
+    "flagUrl": "/flags/nz.svg",
     "topCities": [
       {
         "name": "Auckland",
@@ -12294,6 +12447,7 @@
     "answer": "Nicaragua",
     "aliases": [],
     "file": "Nicaragua.svg",
+    "flagUrl": "/flags/ni.svg",
     "topCities": [
       {
         "name": "Managua",
@@ -12382,6 +12536,7 @@
     "answer": "Niger",
     "aliases": [],
     "file": "Niger.svg",
+    "flagUrl": "/flags/ne.svg",
     "topCities": [
       {
         "name": "Niamey",
@@ -12470,6 +12625,7 @@
     "answer": "Nigeria",
     "aliases": [],
     "file": "Nigeria.svg",
+    "flagUrl": "/flags/ng.svg",
     "topCities": [
       {
         "name": "Lagos",
@@ -12558,6 +12714,7 @@
     "answer": "Niue",
     "aliases": [],
     "file": "Niue.svg",
+    "flagUrl": "/flags/nu.svg",
     "topCities": [
       {
         "name": "Alofi",
@@ -12574,6 +12731,7 @@
     "answer": "Norfolk Island",
     "aliases": [],
     "file": "Norfolk_Island.svg",
+    "flagUrl": "/flags/nf.svg",
     "topCities": [
       {
         "name": "Kingston",
@@ -12593,6 +12751,7 @@
       "DPRK"
     ],
     "file": "Korea__Dem__People_s_Rep__of.svg",
+    "flagUrl": "/flags/kp.svg",
     "topCities": [
       {
         "name": "Pyongyang",
@@ -12685,6 +12844,7 @@
       "FYROM"
     ],
     "file": "Macedonia__The_former_Yugoslav_Rep__of.svg",
+    "flagUrl": "/flags/mk.svg",
     "topCities": [
       {
         "name": "Skopje",
@@ -12773,6 +12933,7 @@
     "answer": "Northern Mariana Islands",
     "aliases": [],
     "file": "Northern_Mariana_Islands.svg",
+    "flagUrl": "/flags/mp.svg",
     "topCities": [
       {
         "name": "Saipan",
@@ -12797,6 +12958,7 @@
     "answer": "Norway",
     "aliases": [],
     "file": "Norway.svg",
+    "flagUrl": "/flags/no.svg",
     "topCities": [
       {
         "name": "Oslo",
@@ -12885,6 +13047,7 @@
     "answer": "Oman",
     "aliases": [],
     "file": "Oman.svg",
+    "flagUrl": "/flags/om.svg",
     "topCities": [
       {
         "name": "Muscat",
@@ -12973,6 +13136,7 @@
     "answer": "Pakistan",
     "aliases": [],
     "file": "Pakistan.svg",
+    "flagUrl": "/flags/pk.svg",
     "topCities": [
       {
         "name": "Karachi",
@@ -13069,6 +13233,7 @@
     "answer": "Palau",
     "aliases": [],
     "file": "Palau.svg",
+    "flagUrl": "/flags/pw.svg",
     "topCities": [
       {
         "name": "Koror",
@@ -13161,6 +13326,7 @@
       "Palestinian Territories"
     ],
     "file": "West_Bank_and_Gaza_Strip.svg",
+    "flagUrl": "/flags/ps.svg",
     "topCities": [
       {
         "name": "East Jerusalem",
@@ -13249,6 +13415,7 @@
     "answer": "Panama",
     "aliases": [],
     "file": "Panama.svg",
+    "flagUrl": "/flags/pa.svg",
     "topCities": [
       {
         "name": "Panamá",
@@ -13337,6 +13504,7 @@
     "answer": "Papua New Guinea",
     "aliases": [],
     "file": "Papua_New_Guinea.svg",
+    "flagUrl": "/flags/pg.svg",
     "topCities": [
       {
         "name": "Port Moresby",
@@ -13425,6 +13593,7 @@
     "answer": "Paraguay",
     "aliases": [],
     "file": "Paraguay.svg",
+    "flagUrl": "/flags/py.svg",
     "topCities": [
       {
         "name": "Asunción",
@@ -13513,6 +13682,7 @@
     "answer": "Peru",
     "aliases": [],
     "file": "Peru.svg",
+    "flagUrl": "/flags/pe.svg",
     "topCities": [
       {
         "name": "Lima",
@@ -13601,6 +13771,7 @@
     "answer": "Philippines",
     "aliases": [],
     "file": "Philippines.svg",
+    "flagUrl": "/flags/ph.svg",
     "topCities": [
       {
         "name": "Quezon City",
@@ -13691,6 +13862,7 @@
       "Pitcairn"
     ],
     "file": "PN.svg",
+    "flagUrl": "/flags/pn.svg",
     "topCities": [
       {
         "name": "Adamstown",
@@ -13707,6 +13879,7 @@
     "answer": "Poland",
     "aliases": [],
     "file": "Poland.svg",
+    "flagUrl": "/flags/pl.svg",
     "topCities": [
       {
         "name": "Warsaw",
@@ -13795,6 +13968,7 @@
     "answer": "Portugal",
     "aliases": [],
     "file": "Portugal.svg",
+    "flagUrl": "/flags/pt.svg",
     "topCities": [
       {
         "name": "Lisbon",
@@ -13883,6 +14057,7 @@
     "answer": "Puerto Rico",
     "aliases": [],
     "file": "Puerto_Rico.svg",
+    "flagUrl": "/flags/pr.svg",
     "topCities": [
       {
         "name": "San Juan",
@@ -13971,6 +14146,7 @@
     "answer": "Qatar",
     "aliases": [],
     "file": "Qatar.svg",
+    "flagUrl": "/flags/qa.svg",
     "topCities": [
       {
         "name": "Doha",
@@ -14063,6 +14239,7 @@
       "Congo Republic"
     ],
     "file": "Congo.svg",
+    "flagUrl": "/flags/cg.svg",
     "topCities": [
       {
         "name": "Brazzaville",
@@ -14151,6 +14328,7 @@
     "answer": "Romania",
     "aliases": [],
     "file": "Romania.svg",
+    "flagUrl": "/flags/ro.svg",
     "topCities": [
       {
         "name": "Bucharest",
@@ -14241,6 +14419,7 @@
       "Russian Federation"
     ],
     "file": "Russian_Federation.svg",
+    "flagUrl": "/flags/ru.svg",
     "topCities": [
       {
         "name": "Moscow",
@@ -14329,6 +14508,7 @@
     "answer": "Rwanda",
     "aliases": [],
     "file": "Rwanda.svg",
+    "flagUrl": "/flags/rw.svg",
     "topCities": [
       {
         "name": "Kigali",
@@ -14417,6 +14597,7 @@
     "answer": "Réunion",
     "aliases": [],
     "file": "Réunion.svg",
+    "flagUrl": "/flags/re.svg",
     "topCities": [
       {
         "name": "Saint-Denis",
@@ -14510,6 +14691,7 @@
       "St Barthelemy"
     ],
     "file": "BL.svg",
+    "flagUrl": "/flags/bl.svg",
     "topCities": [
       {
         "name": "Gustavia",
@@ -14528,6 +14710,7 @@
       "St Helena"
     ],
     "file": "Saint_Helena.svg",
+    "flagUrl": "/flags/sh.svg",
     "topCities": [
       {
         "name": "Jamestown",
@@ -14563,6 +14746,7 @@
       "St Kitts"
     ],
     "file": "Saint_Kitts_and_Nevis.svg",
+    "flagUrl": "/flags/kn.svg",
     "topCities": [
       {
         "name": "Basseterre",
@@ -14653,6 +14837,7 @@
       "St Lucia"
     ],
     "file": "Saint_Lucia.svg",
+    "flagUrl": "/flags/lc.svg",
     "topCities": [
       {
         "name": "Castries",
@@ -14744,6 +14929,7 @@
       "Saint-Martin"
     ],
     "file": "MF.svg",
+    "flagUrl": "/flags/mf.svg",
     "topCities": [
       {
         "name": "Marigot",
@@ -14762,6 +14948,7 @@
       "St Pierre and Miquelon"
     ],
     "file": "Saint_Pierre_and_Miquelon.svg",
+    "flagUrl": "/flags/pm.svg",
     "topCities": [
       {
         "name": "Saint-Pierre",
@@ -14790,6 +14977,7 @@
       "Saint Vincent"
     ],
     "file": "Saint_Vincent_and_the_Grenadines.svg",
+    "flagUrl": "/flags/vc.svg",
     "topCities": [
       {
         "name": "Kingstown",
@@ -14870,6 +15058,7 @@
     "answer": "Samoa",
     "aliases": [],
     "file": "Samoa.svg",
+    "flagUrl": "/flags/ws.svg",
     "topCities": [
       {
         "name": "Apia",
@@ -14958,6 +15147,7 @@
     "answer": "San Marino",
     "aliases": [],
     "file": "San_Marino.svg",
+    "flagUrl": "/flags/sm.svg",
     "topCities": [
       {
         "name": "Serravalle",
@@ -15041,6 +15231,7 @@
       "Sao Tome"
     ],
     "file": "Sao_Tome_and_Principe.svg",
+    "flagUrl": "/flags/st.svg",
     "topCities": [
       {
         "name": "São Tomé",
@@ -15065,6 +15256,7 @@
     "answer": "Saudi Arabia",
     "aliases": [],
     "file": "Saudi_Arabia.svg",
+    "flagUrl": "/flags/sa.svg",
     "topCities": [
       {
         "name": "Jeddah",
@@ -15153,6 +15345,7 @@
     "answer": "Senegal",
     "aliases": [],
     "file": "Senegal.svg",
+    "flagUrl": "/flags/sn.svg",
     "topCities": [
       {
         "name": "Dakar",
@@ -15241,6 +15434,7 @@
     "answer": "Serbia",
     "aliases": [],
     "file": "Serbia.svg",
+    "flagUrl": "/flags/rs.svg",
     "topCities": [
       {
         "name": "Belgrade",
@@ -15329,6 +15523,7 @@
     "answer": "Seychelles",
     "aliases": [],
     "file": "Seychelles.svg",
+    "flagUrl": "/flags/sc.svg",
     "topCities": [
       {
         "name": "Victoria",
@@ -15401,6 +15596,7 @@
     "answer": "Sierra Leone",
     "aliases": [],
     "file": "Sierra_Leone.svg",
+    "flagUrl": "/flags/sl.svg",
     "topCities": [
       {
         "name": "Freetown",
@@ -15489,6 +15685,7 @@
     "answer": "Singapore",
     "aliases": [],
     "file": "Singapore.svg",
+    "flagUrl": "/flags/sg.svg",
     "topCities": [
       {
         "name": "Singapore",
@@ -15539,6 +15736,7 @@
       "St Maarten"
     ],
     "file": "SX.svg",
+    "flagUrl": "/flags/sx.svg",
     "topCities": [
       {
         "name": "Cul de Sac",
@@ -15579,6 +15777,7 @@
     "answer": "Slovakia",
     "aliases": [],
     "file": "Slovakia.svg",
+    "flagUrl": "/flags/sk.svg",
     "topCities": [
       {
         "name": "Bratislava",
@@ -15667,6 +15866,7 @@
     "answer": "Slovenia",
     "aliases": [],
     "file": "Slovenia.svg",
+    "flagUrl": "/flags/si.svg",
     "topCities": [
       {
         "name": "Ljubljana",
@@ -15755,6 +15955,7 @@
     "answer": "Solomon Islands",
     "aliases": [],
     "file": "Solomon_Islands.svg",
+    "flagUrl": "/flags/sb.svg",
     "topCities": [
       {
         "name": "Honiara",
@@ -15827,6 +16028,7 @@
     "answer": "Somalia",
     "aliases": [],
     "file": "Somalia.svg",
+    "flagUrl": "/flags/so.svg",
     "topCities": [
       {
         "name": "Mogadishu",
@@ -15915,6 +16117,7 @@
     "answer": "South Africa",
     "aliases": [],
     "file": "South_Africa.svg",
+    "flagUrl": "/flags/za.svg",
     "topCities": [
       {
         "name": "Johannesburg",
@@ -16006,6 +16209,7 @@
       "South Sandwich Islands"
     ],
     "file": "GS.svg",
+    "flagUrl": "/flags/gs.svg",
     "topCities": [
       {
         "name": "Grytviken",
@@ -16025,6 +16229,7 @@
       "Republic of Korea"
     ],
     "file": "Korea__Republic_of.svg",
+    "flagUrl": "/flags/kr.svg",
     "topCities": [
       {
         "name": "Seoul",
@@ -16115,6 +16320,7 @@
       "South Sudan, The Republic of"
     ],
     "file": "South_Sudan__The_Republic_of.svg",
+    "flagUrl": "/flags/ss.svg",
     "topCities": [
       {
         "name": "Juba",
@@ -16203,6 +16409,7 @@
     "answer": "Spain",
     "aliases": [],
     "file": "Spain.svg",
+    "flagUrl": "/flags/es.svg",
     "topCities": [
       {
         "name": "Madrid",
@@ -16291,6 +16498,7 @@
     "answer": "Sri Lanka",
     "aliases": [],
     "file": "Sri_Lanka.svg",
+    "flagUrl": "/flags/lk.svg",
     "topCities": [
       {
         "name": "Colombo",
@@ -16381,6 +16589,7 @@
       "Sudan, The Republic of"
     ],
     "file": "Sudan__The_Republic_of.svg",
+    "flagUrl": "/flags/sd.svg",
     "topCities": [
       {
         "name": "Khartoum",
@@ -16469,6 +16678,7 @@
     "answer": "Suriname",
     "aliases": [],
     "file": "Suriname.svg",
+    "flagUrl": "/flags/sr.svg",
     "topCities": [
       {
         "name": "Paramaribo",
@@ -16559,6 +16769,7 @@
       "Svalbard"
     ],
     "file": "SJ.svg",
+    "flagUrl": "/flags/sj.svg",
     "topCities": [
       {
         "name": "Longyearbyen",
@@ -16583,6 +16794,7 @@
     "answer": "Sweden",
     "aliases": [],
     "file": "Sweden.svg",
+    "flagUrl": "/flags/se.svg",
     "topCities": [
       {
         "name": "Stockholm",
@@ -16671,6 +16883,7 @@
     "answer": "Switzerland",
     "aliases": [],
     "file": "Switzerland.svg",
+    "flagUrl": "/flags/ch.svg",
     "topCities": [
       {
         "name": "Zürich",
@@ -16761,6 +16974,7 @@
       "Syrian Arab Republic"
     ],
     "file": "Syrian_Arab_Republic.svg",
+    "flagUrl": "/flags/sy.svg",
     "topCities": [
       {
         "name": "Aleppo",
@@ -16852,6 +17066,7 @@
       "Republic of China"
     ],
     "file": "Taiwan__China.svg",
+    "flagUrl": "/flags/tw.svg",
     "topCities": [
       {
         "name": "Taipei",
@@ -16940,6 +17155,7 @@
     "answer": "Tajikistan",
     "aliases": [],
     "file": "Tajikistan.svg",
+    "flagUrl": "/flags/tj.svg",
     "topCities": [
       {
         "name": "Dushanbe",
@@ -17030,6 +17246,7 @@
       "Tanzania, United Republic of"
     ],
     "file": "Tanzania__United_Republic_of.svg",
+    "flagUrl": "/flags/tz.svg",
     "topCities": [
       {
         "name": "Dar es Salaam",
@@ -17118,6 +17335,7 @@
     "answer": "Thailand",
     "aliases": [],
     "file": "Thailand.svg",
+    "flagUrl": "/flags/th.svg",
     "topCities": [
       {
         "name": "Bangkok",
@@ -17209,6 +17427,7 @@
       "Timor Leste"
     ],
     "file": "Timor_Leste.svg",
+    "flagUrl": "/flags/tl.svg",
     "topCities": [
       {
         "name": "Dili",
@@ -17297,6 +17516,7 @@
     "answer": "Togo",
     "aliases": [],
     "file": "Togo.svg",
+    "flagUrl": "/flags/tg.svg",
     "topCities": [
       {
         "name": "Lomé",
@@ -17385,6 +17605,7 @@
     "answer": "Tokelau",
     "aliases": [],
     "file": "Tokelau.svg",
+    "flagUrl": "/flags/tk.svg",
     "topCities": [
       {
         "name": "Atafu Village",
@@ -17417,6 +17638,7 @@
     "answer": "Tonga",
     "aliases": [],
     "file": "Tonga.svg",
+    "flagUrl": "/flags/to.svg",
     "topCities": [
       {
         "name": "Nuku‘alofa",
@@ -17507,6 +17729,7 @@
       "Trinidad"
     ],
     "file": "Trinidad_and_Tobago.svg",
+    "flagUrl": "/flags/tt.svg",
     "topCities": [
       {
         "name": "Chaguanas",
@@ -17595,6 +17818,7 @@
     "answer": "Tunisia",
     "aliases": [],
     "file": "Tunisia.svg",
+    "flagUrl": "/flags/tn.svg",
     "topCities": [
       {
         "name": "Tunis",
@@ -17686,6 +17910,7 @@
       "Turkiye"
     ],
     "file": "Turkey.svg",
+    "flagUrl": "/flags/tr.svg",
     "topCities": [
       {
         "name": "Istanbul",
@@ -17774,6 +17999,7 @@
     "answer": "Turkmenistan",
     "aliases": [],
     "file": "Turkmenistan.svg",
+    "flagUrl": "/flags/tm.svg",
     "topCities": [
       {
         "name": "Ashgabat",
@@ -17864,6 +18090,7 @@
       "Turks and Caicos"
     ],
     "file": "Turks_and_Caicos_Islands.svg",
+    "flagUrl": "/flags/tc.svg",
     "topCities": [
       {
         "name": "Cockburn Town",
@@ -17880,6 +18107,7 @@
     "answer": "Tuvalu",
     "aliases": [],
     "file": "Tuvalu.svg",
+    "flagUrl": "/flags/tv.svg",
     "topCities": [
       {
         "name": "Funafuti",
@@ -17952,6 +18180,7 @@
     "answer": "Uganda",
     "aliases": [],
     "file": "Uganda.svg",
+    "flagUrl": "/flags/ug.svg",
     "topCities": [
       {
         "name": "Kampala",
@@ -18040,6 +18269,7 @@
     "answer": "Ukraine",
     "aliases": [],
     "file": "Ukraine.svg",
+    "flagUrl": "/flags/ua.svg",
     "topCities": [
       {
         "name": "Kyiv",
@@ -18131,6 +18361,7 @@
       "Emirates"
     ],
     "file": "United_Arab_Emirates.svg",
+    "flagUrl": "/flags/ae.svg",
     "topCities": [
       {
         "name": "Dubai",
@@ -18227,6 +18458,7 @@
       "Northern Ireland"
     ],
     "file": "United_Kingdom.svg",
+    "flagUrl": "/flags/gb.svg",
     "topCities": [
       {
         "name": "London",
@@ -18320,6 +18552,7 @@
       "US"
     ],
     "file": "United_States.svg",
+    "flagUrl": "/flags/us.svg",
     "topCities": [
       {
         "name": "New York City",
@@ -18416,6 +18649,7 @@
     "answer": "Uruguay",
     "aliases": [],
     "file": "Uruguay.svg",
+    "flagUrl": "/flags/uy.svg",
     "topCities": [
       {
         "name": "Montevideo",
@@ -18508,6 +18742,7 @@
       "American Virgin Islands"
     ],
     "file": "Virgin_Islands__US_.svg",
+    "flagUrl": "/flags/vi.svg",
     "topCities": [
       {
         "name": "Saint Croix",
@@ -18548,6 +18783,7 @@
     "answer": "Uzbekistan",
     "aliases": [],
     "file": "Uzbekistan.svg",
+    "flagUrl": "/flags/uz.svg",
     "topCities": [
       {
         "name": "Tashkent",
@@ -18636,6 +18872,7 @@
     "answer": "Vanuatu",
     "aliases": [],
     "file": "Vanuatu.svg",
+    "flagUrl": "/flags/vu.svg",
     "topCities": [
       {
         "name": "Port-Vila",
@@ -18703,6 +18940,7 @@
       "Holy See"
     ],
     "file": "VA.svg",
+    "flagUrl": "/flags/va.svg",
     "topCities": [
       {
         "name": "Vatican City",
@@ -18721,6 +18959,7 @@
       "Venezuela, Bolivarian Rep. of"
     ],
     "file": "Venezuela__Bolivarian_Rep__of.svg",
+    "flagUrl": "/flags/ve.svg",
     "topCities": [
       {
         "name": "Caracas",
@@ -18811,6 +19050,7 @@
       "Viet Nam"
     ],
     "file": "Viet_Nam.svg",
+    "flagUrl": "/flags/vn.svg",
     "topCities": [
       {
         "name": "Ho Chi Minh City",
@@ -18901,6 +19141,7 @@
       "Wallis and Futuna Islands"
     ],
     "file": "Wallis_and_Futuna_Islands.svg",
+    "flagUrl": "/flags/wf.svg",
     "topCities": [
       {
         "name": "Mata-Utu",
@@ -18933,6 +19174,7 @@
     "answer": "Western Sahara",
     "aliases": [],
     "file": "Western_Sahara.svg",
+    "flagUrl": "/flags/eh.svg",
     "topCities": [
       {
         "name": "Laayoune",
@@ -18973,6 +19215,7 @@
     "answer": "Yemen",
     "aliases": [],
     "file": "Yemen.svg",
+    "flagUrl": "/flags/ye.svg",
     "topCities": [
       {
         "name": "Sanaa",
@@ -19061,6 +19304,7 @@
     "answer": "Zambia",
     "aliases": [],
     "file": "Zambia.svg",
+    "flagUrl": "/flags/zm.svg",
     "topCities": [
       {
         "name": "Lusaka",
@@ -19149,6 +19393,7 @@
     "answer": "Zimbabwe",
     "aliases": [],
     "file": "Zimbabwe.svg",
+    "flagUrl": "/flags/zw.svg",
     "topCities": [
       {
         "name": "Harare",
@@ -19239,6 +19484,7 @@
       "Aland"
     ],
     "file": "AX.svg",
+    "flagUrl": "/flags/ax.svg",
     "topCities": [
       {
         "name": "Mariehamn",

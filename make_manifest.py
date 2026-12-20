@@ -27,7 +27,7 @@ def sanitize_filename(country_name: str) -> str:
     return safe_name
 
 
-def build_manifest(rows, top_n: int):
+def build_manifest(rows, top_n: int, flags_dir: Path = Path("public/flags")):
     countries = {}
 
     for row in rows:
@@ -89,6 +89,8 @@ def build_manifest(rows, top_n: int):
                 "answer": answer,
                 "aliases": aliases,
                 "file": file_name,
+                # Flags are from the flag-icons package (MIT), copied into public/flags
+                "flagUrl": f"/flags/{iso2.lower()}.svg" if (flags_dir / f"{iso2.lower()}.svg").exists() else None,
                 "topCities": chosen,
             }
         )
@@ -103,6 +105,7 @@ def main():
     parser.add_argument("--cities", "-c", required=True, help="Path to cities.json")
     parser.add_argument("--svgs", "-s", required=True, help="Path to SVG folder (where country SVGs are)")
     parser.add_argument("--out", "-o", required=True, help="Output manifest.json path")
+    parser.add_argument("--flags", default="public/flags", help="Folder of flag SVGs named by ISO2 code (e.g. fr.svg)")
     parser.add_argument("--top-n", type=int, default=10, help="Top N cities per country")
     parser.add_argument("--only-with-svg", action="store_true", help="Only include countries that have an SVG file")
     args = parser.parse_args()
@@ -111,7 +114,7 @@ def main():
     if not isinstance(rows, list):
         raise ValueError("Expected cities.json top level to be a list")
 
-    manifest = build_manifest(rows, top_n=args.top_n)
+    manifest = build_manifest(rows, top_n=args.top_n, flags_dir=Path(args.flags))
 
     if args.only_with_svg:
         svg_dir = Path(args.svgs)
