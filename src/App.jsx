@@ -28,6 +28,9 @@ export default function App() {
   const [isRevealed, setIsRevealed] = useState(false);
   // Past guesses this round: { id, name, km, arrow, correct }
   const [guesses, setGuesses] = useState([]);
+  // Hard mode adds territories (Bermuda, Greenland, Réunion...) to the puzzles.
+  // Remembered in the browser between visits.
+  const [hardMode, setHardMode] = useState(() => localStorage.getItem("dottle-hard-mode") === "1");
 
   const revealCity3 = wrongCount >= MAX_WRONG_BEFORE_CITY_3;
   const revealCity2 = wrongCount >= MAX_WRONG_BEFORE_CITY_2;
@@ -71,9 +74,10 @@ export default function App() {
     loadManifest().catch(console.error);
   }, []);
 
-  const pickRandom = () => {
-    if (manifest.length === 0) return;
-    const next = manifest[Math.floor(Math.random() * manifest.length)];
+  const pickRandom = (hard = hardMode) => {
+    const pool = hard ? manifest : manifest.filter((m) => !m.territory);
+    if (pool.length === 0) return;
+    const next = pool[Math.floor(Math.random() * pool.length)];
     setIsRevealed(false);
     setCurrent(next);
     setGuess("");
@@ -148,6 +152,20 @@ export default function App() {
     <div style={{ padding: 24, fontFamily: "system-ui, sans-serif" }}>
       <h1 style={{ marginTop: 0 }}>Dottle</h1>
 
+      <label style={{ display: "inline-flex", alignItems: "center", gap: 8, marginBottom: 16, cursor: "pointer" }}>
+        <input
+          type="checkbox"
+          checked={hardMode}
+          onChange={(e) => {
+            const on = e.target.checked;
+            setHardMode(on);
+            localStorage.setItem("dottle-hard-mode", on ? "1" : "0");
+            pickRandom(on); // start a new round in the new mode
+          }}
+        />
+        Hard mode <span style={{ opacity: 0.7 }}>(adds territories like Bermuda and Greenland)</span>
+      </label>
+
       {current && (
         <div style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
           {/* LEFT: board + inputs */}
@@ -183,7 +201,7 @@ export default function App() {
               Guess
             </button>
 
-            <button type="button" onClick={pickRandom} style={{ padding: "10px 18px", whiteSpace: "nowrap" }}>
+            <button type="button" onClick={() => pickRandom()} style={{ padding: "10px 18px", whiteSpace: "nowrap" }}>
               Skip
             </button>
           </form>

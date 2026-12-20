@@ -126,3 +126,14 @@ ALIASES = {
     "VN": ["Viet Nam"],
     "WF": ["Wallis and Futuna Islands"],
 }
+
+# Places that aren't independent countries: overseas territories, dependencies
+# and disputed areas. Normal games never pick them; Hard mode adds them.
+# (From Natural Earth's sovereignty data. Palestine, Kosovo and Taiwan are
+# treated as countries.)
+TERRITORIES = {
+    "AI", "AQ", "AS", "AW", "AX", "BL", "BM", "BQ", "CC", "CK", "CW", "CX",
+    "EH", "FK", "FO", "GF", "GG", "GI", "GL", "GP", "GS", "GU", "HK", "IM",
+    "JE", "KY", "MF", "MO", "MP", "MQ", "MS", "NC", "NF", "NU", "PF", "PM",
+    "PN", "PR", "RE", "SH", "SX", "TC", "TF", "TK", "VG", "VI", "WF", "YT",
+}

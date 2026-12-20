@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 
 from city_filter import pick_cities
-from country_names import DISPLAY_NAMES, ALIASES
+from country_names import DISPLAY_NAMES, ALIASES, TERRITORIES
 
 
 def safe_int(x):
@@ -119,6 +119,8 @@ def build_manifest(rows, top_n: int, flags_dir: Path = Path("public/flags")):
                 "id": iso2,
                 "answer": answer,
                 "aliases": aliases,
+                # Territories (Bermuda, Greenland...) only come up in Hard mode
+                "territory": iso2 in TERRITORIES,
                 "file": file_name,
                 # Flags are from the flag-icons package (MIT), copied into public/flags
                 "flagUrl": f"/flags/{iso2.lower()}.svg" if (flags_dir / f"{iso2.lower()}.svg").exists() else None,
