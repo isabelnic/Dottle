@@ -65,7 +65,7 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
         onFocus={() => setOpen(filtered.length > 0)}
         onKeyDown={onKeyDown}
         placeholder={placeholder}
-        style={{ padding: 10, width: "100%", borderRadius: 8, border: "1px solid #ddd" }}
+        style={{ padding: 10, width: "100%", borderRadius: 8, border: "1px solid #8886", boxSizing: "border-box" }}
         autoComplete="off"
       />
 
@@ -76,8 +76,10 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
             top: "calc(100% + 6px)",
             left: 0,
             right: 0,
-            background: "white",
-            border: "1px solid #e6e6e6",
+            // System colours follow light/dark mode, so the text is always readable
+            background: "Canvas",
+            color: "CanvasText",
+            border: "1px solid #8886",
             borderRadius: 10,
             overflow: "hidden",
             boxShadow: "0 6px 18px rgba(0,0,0,0.08)",
@@ -91,7 +93,7 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
               style={{
                 padding: "10px 12px",
                 cursor: "pointer",
-                background: idx === activeIndex ? "#f4f4f4" : "white",
+                background: idx === activeIndex ? "#8883" : "transparent",
               }}
             >
               {name}

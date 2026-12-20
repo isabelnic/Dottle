@@ -5,11 +5,11 @@
     <path d="M 33.76 236.31 L 39.32 223.90 L 45.46 200.42 L 46.72 183.55 L 45.67 162.83 L 48.06 166.68 L 49.10 174.05 L 49.25 188.62 L 48.24 201.79 L 45.82 209.87 L 47.23 213.18 L 44.80 218.09 L 42.16 228.64 L 38.53 234.86 L 38.57 237.90 L 33.76 236.31 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="359.36" cy="332.28" r="8.52" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="256.72" cy="294.96" r="8.55" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="253.28" cy="295.33" r="8.57" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="380.27" cy="200.42" r="7.19" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="282.15" cy="270.12" r="7.30" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="138.19" cy="63.69" r="7.87" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="213.85" cy="356.97" r="8.09" fill="#111111" fill-opacity="0.6"/>
       <circle cx="264.80" cy="384.27" r="9.23" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="259.38" cy="297.65" r="10.62" fill="#111111" fill-opacity="0.6"/>
       <circle cx="288.40" cy="161.32" r="11.55" fill="#111111" fill-opacity="0.6"/>
       <circle cx="211.08" cy="127.69" r="12.28" fill="#111111" fill-opacity="0.6"/>
       <circle cx="49.67" cy="165.50" r="15.53" fill="#111111" fill-opacity="0.6"/>

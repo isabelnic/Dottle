@@ -2,6 +2,7 @@ import json
 import argparse
 from pathlib import Path
 
+from city_filter import pick_cities
 from country_names import DISPLAY_NAMES, ALIASES
 
 
@@ -47,12 +48,14 @@ def build_manifest(rows, top_n: int, flags_dir: Path = Path("public/flags")):
 
         name = row.get("name") or row.get("ascii_name") or str(row.get("geoname_id") or "unknown")
         country_name = row.get("cou_name_en") or iso2
-        dem = safe_int(row.get("dem"))  # can be -9999 in your data
+        dem = safe_int(row.get("dem"))
+        if dem is not None and dem <= -1000:  # -9999 means "no data"
+            dem = None
 
         countries.setdefault(iso2, {"answer": country_name, "cities": []})
         countries[iso2]["cities"].append(
             {"name": name, "population": pop, "dem": dem, "lat": lat, "lon": lon,
-             "capital": row.get("feature_code") == "PPLC"}
+             "feature_code": row.get("feature_code")}
         )
 
     manifest = []
@@ -63,13 +66,9 @@ def build_manifest(rows, top_n: int, flags_dir: Path = Path("public/flags")):
         # If you want to exclude pop<=0 here, do it:
         cities = [c for c in cities if c["population"] and c["population"] > 0]
 
-        # Same rule as main.py: top N plus the capital if it isn't already in
-        chosen = [dict(c) for c in cities[:top_n]]
-        capital = next((c for c in cities if c["capital"]), None)
-        for c in chosen:
-            c["capital"] = capital is not None and c["name"] == capital["name"] and c["lon"] == capital["lon"]
-        if capital is not None and not any(c["capital"] for c in chosen):
-            chosen.append(dict(capital))
+        # Same rule as main.py: top N real cities plus the capital
+        chosen = [{k: v for k, v in c.items() if k != "feature_code"}
+                  for c in pick_cities(iso2, cities, top_n)]
         if not chosen:
             continue
 

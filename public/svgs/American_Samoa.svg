@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 454.80 43.23 L 469.33 64.24 L 467.36 107.39 L 441.98 131.24 L 348.00 141.46 L 320.58 157.35 L 281.32 218.67 L 219.57 395.24 L 176.16 469.33 L 165.12 442.93 L 98.89 348.12 L 56.28 302.13 L 42.67 276.58 L 111.52 189.71 L 137.50 178.93 L 193.59 181.20 L 220.03 171.26 L 257.25 71.05 L 317.09 42.67 L 383.97 50.33 L 430.93 86.10 L 454.80 43.23 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 125.29 99.91 L 128.21 118.12 L 127.81 155.53 L 122.72 176.20 L 103.88 185.06 L 98.38 198.85 L 90.51 252.01 L 78.13 405.10 L 69.43 469.33 L 67.22 446.44 L 53.94 364.24 L 45.40 324.37 L 42.67 302.22 L 56.47 226.91 L 61.68 217.55 L 72.92 219.52 L 78.22 210.91 L 85.69 124.03 L 97.68 99.41 L 111.09 106.06 L 120.51 137.07 L 125.29 99.91 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 492.14 33.70 L 493.41 78.00 L 491.14 109.26 L 486.92 93.51 L 484.35 118.61 L 481.73 129.69 L 478.88 128.46 L 475.68 114.18 L 474.54 140.76 L 472.63 154.55 L 469.95 157.99 L 466.62 155.53 L 464.52 88.59 L 462.74 65.45 L 460.19 52.16 L 465.09 19.67 L 471.92 8.35 L 485.72 11.30 L 492.14 33.70 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="129.12" cy="378.84" r="9.57" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="200.01" cy="288.26" r="9.95" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="193.44" cy="392.25" r="10.48" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="270.95" cy="147.75" r="11.67" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="169.48" cy="315.40" r="12.14" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="313.15" cy="125.46" r="12.31" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="182.96" cy="322.17" r="14.66" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="117.41" cy="361.90" r="16.24" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="222.46" cy="333.78" r="22.00" fill="#111111" fill-opacity="0.6"/>
-      <text x="250.75" y="132.27" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="469.33" cy="42.67" r="8.61" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="60.00" cy="390.87" r="9.57" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="74.21" cy="312.35" r="9.95" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="72.89" cy="402.50" r="10.48" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="88.43" cy="190.53" r="11.67" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="96.89" cy="171.20" r="12.31" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="70.79" cy="341.74" r="14.66" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="57.65" cy="376.19" r="16.24" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="78.71" cy="351.81" r="22.00" fill="#111111" fill-opacity="0.6"/>
+      <text x="84.38" y="177.10" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

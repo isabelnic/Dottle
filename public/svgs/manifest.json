@@ -144,14 +144,6 @@
         "capital": false
       },
       {
-        "name": "Fier-Çifçi",
-        "population": 60995,
-        "dem": 17,
-        "lat": 40.71667,
-        "lon": 19.56667,
-        "capital": false
-      },
-      {
         "name": "Korçë",
         "population": 58259,
         "dem": 869,
@@ -173,6 +165,14 @@
         "dem": 66,
         "lat": 40.70583,
         "lon": 19.95222,
+        "capital": false
+      },
+      {
+        "name": "Lushnjë",
+        "population": 41469,
+        "dem": 22,
+        "lat": 40.94194,
+        "lon": 19.705,
         "capital": false
       }
     ]
@@ -314,14 +314,6 @@
         "capital": false
       },
       {
-        "name": "Mapusagafou",
-        "population": 2052,
-        "dem": 111,
-        "lat": -14.33056,
-        "lon": -170.75278,
-        "capital": false
-      },
-      {
         "name": "Fagatogo",
         "population": 1868,
         "dem": 141,
@@ -351,6 +343,14 @@
         "dem": 58,
         "lat": -14.3534,
         "lon": -170.7808,
+        "capital": false
+      },
+      {
+        "name": "Ta`ū",
+        "population": 873,
+        "dem": 12,
+        "lat": -14.23361,
+        "lon": -169.51444,
         "capital": false
       }
     ]
@@ -578,7 +578,7 @@
       {
         "name": "McMurdo Station",
         "population": 1258,
-        "dem": -9999,
+        "dem": null,
         "lat": -77.84632,
         "lon": 166.66824,
         "capital": false
@@ -1024,30 +1024,6 @@
         "capital": false
       },
       {
-        "name": "Favoriten",
-        "population": 201882,
-        "dem": 236,
-        "lat": 48.16116,
-        "lon": 16.38233,
-        "capital": false
-      },
-      {
-        "name": "Donaustadt",
-        "population": 187007,
-        "dem": 155,
-        "lat": 48.2333,
-        "lon": 16.46002,
-        "capital": false
-      },
-      {
-        "name": "Floridsdorf",
-        "population": 162779,
-        "dem": 159,
-        "lat": 48.25,
-        "lon": 16.4,
-        "capital": false
-      },
-      {
         "name": "Salzburg",
         "population": 157245,
         "dem": 435,
@@ -1064,19 +1040,43 @@
         "capital": false
       },
       {
-        "name": "Ottakring",
-        "population": 104627,
-        "dem": 247,
-        "lat": 48.21667,
-        "lon": 16.3,
+        "name": "Klagenfurt am Wörthersee",
+        "population": 100316,
+        "dem": 450,
+        "lat": 46.62472,
+        "lon": 14.30528,
         "capital": false
       },
       {
-        "name": "Simmering",
-        "population": 101420,
-        "dem": 163,
-        "lat": 48.18333,
-        "lon": 16.43333,
+        "name": "Villach",
+        "population": 58882,
+        "dem": 494,
+        "lat": 46.61028,
+        "lon": 13.85583,
+        "capital": false
+      },
+      {
+        "name": "Dornbirn",
+        "population": 49278,
+        "dem": 437,
+        "lat": 47.41427,
+        "lon": 9.74195,
+        "capital": false
+      },
+      {
+        "name": "Wiener Neustadt",
+        "population": 44820,
+        "dem": 270,
+        "lat": 47.80485,
+        "lon": 16.23196,
+        "capital": false
+      },
+      {
+        "name": "Steyr",
+        "population": 38331,
+        "dem": 285,
+        "lat": 48.04274,
+        "lon": 14.42127,
         "capital": false
       }
     ]
@@ -3784,14 +3784,6 @@
         "capital": false
       },
       {
-        "name": "San Francisco",
-        "population": 55923,
-        "dem": 1131,
-        "lat": 9.9938,
-        "lon": -84.12742,
-        "capital": false
-      },
-      {
         "name": "Alajuela",
         "population": 47494,
         "dem": 954,
@@ -3845,6 +3837,14 @@
         "dem": 1227,
         "lat": 9.96194,
         "lon": -84.0494,
+        "capital": false
+      },
+      {
+        "name": "San José",
+        "population": 31430,
+        "dem": 50,
+        "lat": 10.95192,
+        "lon": -85.13572,
         "capital": false
       }
     ]
@@ -3929,11 +3929,11 @@
         "capital": false
       },
       {
-        "name": "Centar",
-        "population": 37000,
-        "dem": 134,
-        "lat": 45.81313,
-        "lon": 15.97753,
+        "name": "Varaždin",
+        "population": 36187,
+        "dem": 173,
+        "lat": 46.30444,
+        "lon": 16.33778,
         "capital": false
       }
     ]
@@ -3994,14 +3994,6 @@
         "capital": false
       },
       {
-        "name": "Diez de Octubre",
-        "population": 227293,
-        "dem": 63,
-        "lat": 23.0881,
-        "lon": -82.3597,
-        "capital": false
-      },
-      {
         "name": "Arroyo Naranjo",
         "population": 210053,
         "dem": 85,
@@ -4023,6 +4015,14 @@
         "dem": 58,
         "lat": 20.37417,
         "lon": -76.64361,
+        "capital": false
+      },
+      {
+        "name": "Pinar del Río",
+        "population": 186990,
+        "dem": 55,
+        "lat": 22.41667,
+        "lon": -83.69667,
         "capital": false
       }
     ]
@@ -4767,14 +4767,6 @@
         "capital": false
       },
       {
-        "name": "Bella Vista",
-        "population": 175683,
-        "dem": 50,
-        "lat": 18.45539,
-        "lon": -69.9454,
-        "capital": false
-      },
-      {
         "name": "San Cristóbal",
         "population": 154040,
         "dem": 33,
@@ -4796,6 +4788,14 @@
         "dem": 121,
         "lat": 19.30099,
         "lon": -70.25259,
+        "capital": false
+      },
+      {
+        "name": "Salvaleón de Higüey",
+        "population": 123787,
+        "dem": 95,
+        "lat": 18.61501,
+        "lon": -68.70798,
         "capital": false
       }
     ]
@@ -4945,14 +4945,6 @@
         "capital": false
       },
       {
-        "name": "Madīnat an Naşr",
-        "population": 668413,
-        "dem": 47,
-        "lat": 30.06667,
-        "lon": 31.3,
-        "capital": false
-      },
-      {
         "name": "Al Manşūrah",
         "population": 621953,
         "dem": 15,
@@ -4974,6 +4966,14 @@
         "dem": 18,
         "lat": 30.78847,
         "lon": 31.00192,
+        "capital": false
+      },
+      {
+        "name": "Asyūţ",
+        "population": 528669,
+        "dem": 56,
+        "lat": 27.18096,
+        "lon": 31.18368,
         "capital": false
       }
     ]
@@ -5285,14 +5285,6 @@
         "capital": false
       },
       {
-        "name": "Nõmme",
-        "population": 39422,
-        "dem": 57,
-        "lat": 59.37757,
-        "lon": 24.68587,
-        "capital": false
-      },
-      {
         "name": "Kohtla-Järve",
         "population": 35395,
         "dem": 66,
@@ -5330,6 +5322,14 @@
         "dem": 3,
         "lat": 58.25382,
         "lon": 22.49217,
+        "capital": false
+      },
+      {
+        "name": "Sillamäe",
+        "population": 12480,
+        "dem": 23,
+        "lat": 59.39697,
+        "lon": 27.76331,
         "capital": false
       }
     ]
@@ -5604,7 +5604,7 @@
       {
         "name": "Við Sjógv",
         "population": 1158,
-        "dem": -9999,
+        "dem": null,
         "lat": 62.11967,
         "lon": -6.75005,
         "capital": false
@@ -5645,7 +5645,7 @@
       {
         "name": "Suva",
         "population": 77366,
-        "dem": -9999,
+        "dem": null,
         "lat": -18.13683,
         "lon": 178.42531,
         "capital": true
@@ -6409,27 +6409,27 @@
         "capital": false
       },
       {
-        "name": "Großzschocher",
-        "population": 597493,
-        "dem": 124,
-        "lat": 51.30147,
-        "lon": 12.32322,
-        "capital": false
-      },
-      {
-        "name": "Kleinzschocher",
-        "population": 597493,
-        "dem": 117,
-        "lat": 51.31568,
-        "lon": 12.31979,
-        "capital": false
-      },
-      {
         "name": "Essen",
         "population": 593085,
         "dem": 83,
         "lat": 51.45657,
         "lon": 7.01228,
+        "capital": false
+      },
+      {
+        "name": "Dortmund",
+        "population": 588462,
+        "dem": 96,
+        "lat": 51.51494,
+        "lon": 7.466,
+        "capital": false
+      },
+      {
+        "name": "Dresden",
+        "population": 556227,
+        "dem": 116,
+        "lat": 51.05089,
+        "lon": 13.73832,
         "capital": false
       }
     ]
@@ -6490,14 +6490,6 @@
         "capital": false
       },
       {
-        "name": "Teshi Old Town",
-        "population": 144013,
-        "dem": 13,
-        "lat": 5.58365,
-        "lon": -0.10722,
-        "capital": false
-      },
-      {
         "name": "Cape Coast",
         "population": 143015,
         "dem": 21,
@@ -6519,6 +6511,14 @@
         "dem": 215,
         "lat": 6.20228,
         "lon": -1.66796,
+        "capital": false
+      },
+      {
+        "name": "Medina Estates",
+        "population": 101207,
+        "dem": 86,
+        "lat": 5.6658,
+        "lon": -0.16307,
         "capital": false
       }
     ]
@@ -6647,7 +6647,7 @@
       {
         "name": "Sisimiut",
         "population": 5227,
-        "dem": -9999,
+        "dem": null,
         "lat": 66.93946,
         "lon": -53.6735,
         "capital": false
@@ -6663,7 +6663,7 @@
       {
         "name": "Qaqortoq",
         "population": 3224,
-        "dem": -9999,
+        "dem": null,
         "lat": 60.71839,
         "lon": -46.03561,
         "capital": false
@@ -6679,7 +6679,7 @@
       {
         "name": "Maniitsoq",
         "population": 2534,
-        "dem": -9999,
+        "dem": null,
         "lat": 65.41506,
         "lon": -52.89822,
         "capital": false
@@ -6687,7 +6687,7 @@
       {
         "name": "Tasiilaq",
         "population": 1985,
-        "dem": -9999,
+        "dem": null,
         "lat": 65.61451,
         "lon": -37.63676,
         "capital": false
@@ -6695,7 +6695,7 @@
       {
         "name": "Uummannaq",
         "population": 1407,
-        "dem": -9999,
+        "dem": null,
         "lat": 70.67442,
         "lon": -52.12545,
         "capital": false
@@ -6912,14 +6912,6 @@
         "capital": false
       },
       {
-        "name": "Tamuning",
-        "population": 19685,
-        "dem": 20,
-        "lat": 13.48754,
-        "lon": 144.78143,
-        "capital": false
-      },
-      {
         "name": "Mangilao Village",
         "population": 15191,
         "dem": 58,
@@ -6965,6 +6957,14 @@
         "dem": 92,
         "lat": 13.40974,
         "lon": 144.77697,
+        "capital": false
+      },
+      {
+        "name": "Agat Village",
+        "population": 5656,
+        "dem": 87,
+        "lat": 13.383,
+        "lon": 144.66003,
         "capital": false
       },
       {
@@ -7099,14 +7099,6 @@
     "flagUrl": "/flags/gn.svg",
     "topCities": [
       {
-        "name": "Camayenne",
-        "population": 1871242,
-        "dem": 6,
-        "lat": 9.535,
-        "lon": -13.68778,
-        "capital": false
-      },
-      {
         "name": "Conakry",
         "population": 1767200,
         "dem": 13,
@@ -7176,6 +7168,14 @@
         "dem": 530,
         "lat": 9.1848,
         "lon": -10.09987,
+        "capital": false
+      },
+      {
+        "name": "Fria",
+        "population": 44369,
+        "dem": 210,
+        "lat": 10.36676,
+        "lon": -13.58253,
         "capital": false
       }
     ]
@@ -7374,14 +7374,6 @@
         "capital": true
       },
       {
-        "name": "Carrefour",
-        "population": 442156,
-        "dem": 32,
-        "lat": 18.54114,
-        "lon": -72.39922,
-        "capital": false
-      },
-      {
         "name": "Delmas 73",
         "population": 382920,
         "dem": 129,
@@ -7443,6 +7435,14 @@
         "dem": 1,
         "lat": 18.19199,
         "lon": -73.74948,
+        "capital": false
+      },
+      {
+        "name": "Tigwav",
+        "population": 117504,
+        "dem": 16,
+        "lat": 18.43117,
+        "lon": -72.86521,
         "capital": false
       }
     ]
@@ -7562,14 +7562,6 @@
         "capital": false
       },
       {
-        "name": "Victoria",
-        "population": 956800,
-        "dem": 31,
-        "lat": 22.2875,
-        "lon": 114.14417,
-        "capital": false
-      },
-      {
         "name": "Tuen Mun",
         "population": 507900,
         "dem": 7,
@@ -7624,6 +7616,14 @@
         "lat": 22.45679,
         "lon": 114.00234,
         "capital": false
+      },
+      {
+        "name": "Tai Po",
+        "population": 274100,
+        "dem": 22,
+        "lat": 22.45007,
+        "lon": 114.16877,
+        "capital": false
       }
     ]
   },
@@ -7675,22 +7675,6 @@
         "capital": false
       },
       {
-        "name": "Budapest XI. kerület",
-        "population": 139049,
-        "dem": 107,
-        "lat": 47.47603,
-        "lon": 19.03605,
-        "capital": false
-      },
-      {
-        "name": "Zugló",
-        "population": 130000,
-        "dem": 111,
-        "lat": 47.51758,
-        "lon": 19.10549,
-        "capital": false
-      },
-      {
         "name": "Győr",
         "population": 129301,
         "dem": 122,
@@ -7699,19 +7683,35 @@
         "capital": false
       },
       {
-        "name": "Budapest III. kerület",
-        "population": 123723,
-        "dem": 109,
-        "lat": 47.54157,
-        "lon": 19.04501,
-        "capital": false
-      },
-      {
         "name": "Nyíregyháza",
         "population": 117689,
         "dem": 111,
         "lat": 47.95539,
         "lon": 21.71671,
+        "capital": false
+      },
+      {
+        "name": "Kecskemét",
+        "population": 109847,
+        "dem": 120,
+        "lat": 46.90618,
+        "lon": 19.69128,
+        "capital": false
+      },
+      {
+        "name": "Székesfehérvár",
+        "population": 101600,
+        "dem": 117,
+        "lat": 47.18995,
+        "lon": 18.41034,
+        "capital": false
+      },
+      {
+        "name": "Szombathely",
+        "population": 78025,
+        "dem": 215,
+        "lat": 47.23088,
+        "lon": 16.62155,
         "capital": false
       }
     ]
@@ -7758,17 +7758,9 @@
       {
         "name": "Akureyri",
         "population": 19219,
-        "dem": -9999,
+        "dem": null,
         "lat": 65.68353,
         "lon": -18.0878,
-        "capital": false
-      },
-      {
-        "name": "Keflavík",
-        "population": 15930,
-        "dem": 5,
-        "lat": 64.00492,
-        "lon": -22.56242,
         "capital": false
       },
       {
@@ -7801,6 +7793,14 @@
         "dem": 8,
         "lat": 64.32179,
         "lon": -22.0749,
+        "capital": false
+      },
+      {
+        "name": "Seltjarnarnes",
+        "population": 4726,
+        "dem": 9,
+        "lat": 64.15309,
+        "lon": -21.99499,
         "capital": false
       }
     ]
@@ -8099,22 +8099,6 @@
         "capital": true
       },
       {
-        "name": "Al Mawşil al Jadīdah",
-        "population": 2065597,
-        "dem": 239,
-        "lat": 36.33271,
-        "lon": 43.10555,
-        "capital": false
-      },
-      {
-        "name": "Al Başrah al Qadīmah",
-        "population": 2015483,
-        "dem": 7,
-        "lat": 30.50316,
-        "lon": 47.81507,
-        "capital": false
-      },
-      {
         "name": "Mosul",
         "population": 1683000,
         "dem": 228,
@@ -8169,6 +8153,22 @@
         "lat": 35.56496,
         "lon": 45.4329,
         "capital": false
+      },
+      {
+        "name": "Nasiriyah",
+        "population": 558400,
+        "dem": 7,
+        "lat": 31.05799,
+        "lon": 46.25726,
+        "capital": false
+      },
+      {
+        "name": "Najaf",
+        "population": 482576,
+        "dem": 41,
+        "lat": 32.02594,
+        "lon": 44.34625,
+        "capital": false
       }
     ]
   },
@@ -8186,14 +8186,6 @@
         "lat": 53.33306,
         "lon": -6.24889,
         "capital": true
-      },
-      {
-        "name": "South Dublin",
-        "population": 278749,
-        "dem": 80,
-        "lat": 53.29026,
-        "lon": -6.34151,
-        "capital": false
       },
       {
         "name": "Cork",
@@ -8257,6 +8249,14 @@
         "dem": 18,
         "lat": 54.0,
         "lon": -6.41667,
+        "capital": false
+      },
+      {
+        "name": "Bray",
+        "population": 32600,
+        "dem": 7,
+        "lat": 53.20278,
+        "lon": -6.09833,
         "capital": false
       }
     ]
@@ -8342,14 +8342,6 @@
         "capital": false
       },
       {
-        "name": "West Jerusalem",
-        "population": 400000,
-        "dem": 796,
-        "lat": 31.78199,
-        "lon": 35.21961,
-        "capital": false
-      },
-      {
         "name": "Haifa",
         "population": 285316,
         "dem": 40,
@@ -8403,6 +8395,14 @@
         "dem": 31,
         "lat": 32.01034,
         "lon": 34.77918,
+        "capital": false
+      },
+      {
+        "name": "Beersheba",
+        "population": 186600,
+        "dem": 285,
+        "lat": 31.25181,
+        "lon": 34.7913,
         "capital": false
       }
     ]
@@ -8512,14 +8512,6 @@
         "capital": true
       },
       {
-        "name": "New Kingston",
-        "population": 583958,
-        "dem": 99,
-        "lat": 18.00747,
-        "lon": -76.78319,
-        "capital": false
-      },
-      {
         "name": "Spanish Town",
         "population": 145018,
         "dem": 31,
@@ -8581,6 +8573,14 @@
         "dem": 72,
         "lat": 18.01248,
         "lon": -76.79928,
+        "capital": false
+      },
+      {
+        "name": "Savanna-la-Mar",
+        "population": 16553,
+        "dem": 7,
+        "lat": 18.21895,
+        "lon": -78.1332,
         "capital": false
       }
     ]
@@ -9006,14 +9006,6 @@
         "capital": false
       },
       {
-        "name": "Bairiki Village",
-        "population": 2766,
-        "dem": 11,
-        "lat": 1.32924,
-        "lon": 172.97522,
-        "capital": false
-      },
-      {
         "name": "Eita Village",
         "population": 2299,
         "dem": 11,
@@ -9051,6 +9043,14 @@
         "dem": 12,
         "lat": 3.3644,
         "lon": 172.98352,
+        "capital": false
+      },
+      {
+        "name": "London Village",
+        "population": 1829,
+        "dem": 8,
+        "lat": 1.98487,
+        "lon": -157.47502,
         "capital": false
       }
     ]
@@ -9168,14 +9168,6 @@
         "capital": false
       },
       {
-        "name": "As Sālimīyah",
-        "population": 147649,
-        "dem": 11,
-        "lat": 29.33389,
-        "lon": 48.07611,
-        "capital": false
-      },
-      {
         "name": "Şabāḩ as Sālim",
         "population": 139163,
         "dem": 32,
@@ -9208,14 +9200,6 @@
         "capital": true
       },
       {
-        "name": "Ar Rumaythīyah",
-        "population": 58135,
-        "dem": 9,
-        "lat": 29.31167,
-        "lon": 48.07417,
-        "capital": false
-      },
-      {
         "name": "Ar Riqqah",
         "population": 52068,
         "dem": 45,
@@ -9224,11 +9208,27 @@
         "capital": false
       },
       {
-        "name": "Salwá",
-        "population": 40945,
-        "dem": 15,
-        "lat": 29.29583,
-        "lon": 48.07861,
+        "name": "Al Manqaf",
+        "population": 39025,
+        "dem": 14,
+        "lat": 29.09611,
+        "lon": 48.13278,
+        "capital": false
+      },
+      {
+        "name": "Al Jahrā’",
+        "population": 24281,
+        "dem": 40,
+        "lat": 29.3375,
+        "lon": 47.65806,
+        "capital": false
+      },
+      {
+        "name": "Al Finţās",
+        "population": 23071,
+        "dem": 8,
+        "lat": 29.17389,
+        "lon": 48.12111,
         "capital": false
       }
     ]
@@ -9520,14 +9520,6 @@
         "capital": true
       },
       {
-        "name": "Ra’s Bayrūt",
-        "population": 1251739,
-        "dem": 35,
-        "lat": 33.9,
-        "lon": 35.48333,
-        "capital": false
-      },
-      {
         "name": "Tripoli",
         "population": 229398,
         "dem": 51,
@@ -9589,6 +9581,14 @@
         "dem": 59,
         "lat": 33.5175,
         "lon": 35.36889,
+        "capital": false
+      },
+      {
+        "name": "Baalbek",
+        "population": 30916,
+        "dem": 1183,
+        "lat": 34.00583,
+        "lon": 36.21806,
         "capital": false
       }
     ]
@@ -9837,14 +9837,6 @@
         "capital": false
       },
       {
-        "name": "Zawiya",
-        "population": 186123,
-        "dem": 21,
-        "lat": 32.75222,
-        "lon": 12.72778,
-        "capital": false
-      },
-      {
         "name": "Al Ajaylat",
         "population": 130546,
         "dem": 11,
@@ -9858,6 +9850,14 @@
         "dem": 421,
         "lat": 27.03766,
         "lon": 14.42832,
+        "capital": false
+      },
+      {
+        "name": "Sirte",
+        "population": 128123,
+        "dem": 17,
+        "lat": 31.20892,
+        "lon": 16.58866,
         "capital": false
       }
     ]
@@ -9999,14 +9999,6 @@
         "capital": false
       },
       {
-        "name": "Dainava (Kaunas)",
-        "population": 70000,
-        "dem": 70,
-        "lat": 54.91525,
-        "lon": 23.96831,
-        "capital": false
-      },
-      {
         "name": "Alytus",
         "population": 49195,
         "dem": 89,
@@ -10015,27 +10007,35 @@
         "capital": false
       },
       {
-        "name": "Šilainiai",
-        "population": 40600,
-        "dem": 68,
-        "lat": 54.92911,
-        "lon": 23.88599,
-        "capital": false
-      },
-      {
-        "name": "Eiguliai",
-        "population": 40453,
+        "name": "Marijampolė",
+        "population": 34975,
         "dem": 69,
-        "lat": 54.93133,
-        "lon": 23.93243,
+        "lat": 54.55991,
+        "lon": 23.35412,
         "capital": false
       },
       {
-        "name": "Antakalnis",
-        "population": 40000,
-        "dem": 112,
-        "lat": 54.70781,
-        "lon": 25.31706,
+        "name": "Mazeikiai",
+        "population": 32470,
+        "dem": 70,
+        "lat": 56.31667,
+        "lon": 22.33333,
+        "capital": false
+      },
+      {
+        "name": "Jonava",
+        "population": 26423,
+        "dem": 67,
+        "lat": 55.08014,
+        "lon": 24.27544,
+        "capital": false
+      },
+      {
+        "name": "Utena",
+        "population": 25397,
+        "dem": 104,
+        "lat": 55.49764,
+        "lon": 25.59918,
         "capital": false
       }
     ]
@@ -10391,14 +10391,6 @@
         "capital": false
       },
       {
-        "name": "Subang Jaya",
-        "population": 708296,
-        "dem": 41,
-        "lat": 3.04384,
-        "lon": 101.58062,
-        "capital": false
-      },
-      {
         "name": "Malacca",
         "population": 579000,
         "dem": 6,
@@ -10412,6 +10404,14 @@
         "dem": 10,
         "lat": 6.12361,
         "lon": 102.24333,
+        "capital": false
+      },
+      {
+        "name": "Kuantan",
+        "population": 548014,
+        "dem": 12,
+        "lat": 3.8077,
+        "lon": 103.326,
         "capital": false
       }
     ]
@@ -10474,7 +10474,7 @@
       {
         "name": "Hulhumale",
         "population": 5000,
-        "dem": -9999,
+        "dem": null,
         "lat": 4.21169,
         "lon": 73.54008,
         "capital": false
@@ -10674,11 +10674,11 @@
         "capital": false
       },
       {
-        "name": "San Ġiljan",
-        "population": 13792,
-        "dem": 19,
-        "lat": 35.91839,
-        "lon": 14.48977,
+        "name": "Imsida",
+        "population": 13713,
+        "dem": 39,
+        "lat": 35.8925,
+        "lon": 14.48278,
         "capital": false
       },
       {
@@ -11160,14 +11160,6 @@
         "capital": false
       },
       {
-        "name": "Iztapalapa",
-        "population": 1815786,
-        "dem": 2238,
-        "lat": 19.35529,
-        "lon": -99.06224,
-        "capital": false
-      },
-      {
         "name": "León de los Aldama",
         "population": 1721199,
         "dem": 1806,
@@ -11222,6 +11214,14 @@
         "lat": 20.66682,
         "lon": -103.39182,
         "capital": false
+      },
+      {
+        "name": "Mérida",
+        "population": 1201000,
+        "dem": 14,
+        "lat": 20.97537,
+        "lon": -89.61696,
+        "capital": false
       }
     ]
   },
@@ -11265,14 +11265,6 @@
         "dem": 36,
         "lat": 6.964,
         "lon": 158.2062,
-        "capital": false
-      },
-      {
-        "name": "Kolonia Town",
-        "population": 5681,
-        "dem": 36,
-        "lat": 6.964,
-        "lon": 158.206,
         "capital": false
       },
       {
@@ -11410,50 +11402,10 @@
       {
         "name": "Monaco",
         "population": 32965,
-        "dem": -9999,
+        "dem": null,
         "lat": 43.73718,
         "lon": 7.42145,
         "capital": true
-      },
-      {
-        "name": "Monte-Carlo",
-        "population": 16012,
-        "dem": 45,
-        "lat": 43.73976,
-        "lon": 7.42732,
-        "capital": false
-      },
-      {
-        "name": "La Condamine",
-        "population": 12167,
-        "dem": 16,
-        "lat": 43.73439,
-        "lon": 7.42024,
-        "capital": false
-      },
-      {
-        "name": "Fontvieille",
-        "population": 3602,
-        "dem": 9,
-        "lat": 43.72687,
-        "lon": 7.41766,
-        "capital": false
-      },
-      {
-        "name": "Saint-Roman",
-        "population": 3000,
-        "dem": 59,
-        "lat": 43.7489,
-        "lon": 7.43423,
-        "capital": false
-      },
-      {
-        "name": "Moneghetti",
-        "population": 3000,
-        "dem": 99,
-        "lat": 43.73679,
-        "lon": 7.41647,
-        "capital": false
       }
     ]
   },
@@ -11993,19 +11945,19 @@
         "capital": false
       },
       {
-        "name": "Katutura",
-        "population": 21243,
-        "dem": 1630,
-        "lat": -22.52306,
-        "lon": 17.06028,
-        "capital": false
-      },
-      {
         "name": "Otjiwarongo",
         "population": 21224,
         "dem": 1475,
         "lat": -20.46369,
         "lon": 16.64772,
+        "capital": false
+      },
+      {
+        "name": "Okahandja",
+        "population": 20879,
+        "dem": 1339,
+        "lat": -21.98333,
+        "lon": 16.91667,
         "capital": false
       }
     ]
@@ -12023,14 +11975,6 @@
         "dem": 7,
         "lat": -0.52545,
         "lon": 166.91247,
-        "capital": false
-      },
-      {
-        "name": "Denigomodu",
-        "population": 1804,
-        "dem": 7,
-        "lat": -0.52574,
-        "lon": 166.91259,
         "capital": false
       },
       {
@@ -12063,14 +12007,6 @@
         "dem": 1,
         "lat": -0.50845,
         "lon": 166.95326,
-        "capital": false
-      },
-      {
-        "name": "Uaboe",
-        "population": 330,
-        "dem": 8,
-        "lat": -0.51393,
-        "lon": 166.92384,
         "capital": false
       },
       {
@@ -12322,7 +12258,7 @@
       {
         "name": "Poindimié",
         "population": 4885,
-        "dem": -9999,
+        "dem": null,
         "lat": -20.93714,
         "lon": 165.33121,
         "capital": false
@@ -12393,14 +12329,6 @@
         "capital": false
       },
       {
-        "name": "North Shore",
-        "population": 207865,
-        "dem": 30,
-        "lat": -36.8,
-        "lon": 174.75,
-        "capital": false
-      },
-      {
         "name": "Hamilton",
         "population": 178500,
         "dem": 39,
@@ -12438,6 +12366,14 @@
         "dem": 19,
         "lat": -39.6381,
         "lon": 176.84918,
+        "capital": false
+      },
+      {
+        "name": "Palmerston North",
+        "population": 90500,
+        "dem": 34,
+        "lat": -40.35636,
+        "lon": 175.61113,
         "capital": false
       }
     ]
@@ -13035,7 +12971,7 @@
       {
         "name": "Tromsø",
         "population": 64448,
-        "dem": -9999,
+        "dem": null,
         "lat": 69.6489,
         "lon": 18.95508,
         "capital": false
@@ -13122,11 +13058,11 @@
         "capital": false
       },
       {
-        "name": "Barkā’",
-        "population": 81647,
-        "dem": 13,
-        "lat": 23.67872,
-        "lon": 57.88605,
+        "name": "Al Buraymī",
+        "population": 73670,
+        "dem": 297,
+        "lat": 24.25088,
+        "lon": 55.79312,
         "capital": false
       }
     ]
@@ -13244,14 +13180,6 @@
         "capital": false
       },
       {
-        "name": "Koror Town",
-        "population": 12676,
-        "dem": 29,
-        "lat": 7.34257,
-        "lon": 134.47888,
-        "capital": false
-      },
-      {
         "name": "Kloulklubed",
         "population": 702,
         "dem": 9,
@@ -13314,6 +13242,14 @@
         "lat": 7.60986,
         "lon": 134.5744,
         "capital": false
+      },
+      {
+        "name": "Kayangel",
+        "population": 188,
+        "dem": 9,
+        "lat": 8.08228,
+        "lon": 134.71725,
+        "capital": false
       }
     ]
   },
@@ -13328,14 +13264,6 @@
     "file": "West_Bank_and_Gaza_Strip.svg",
     "flagUrl": "/flags/ps.svg",
     "topCities": [
-      {
-        "name": "East Jerusalem",
-        "population": 428304,
-        "dem": 759,
-        "lat": 31.78336,
-        "lon": 35.23388,
-        "capital": false
-      },
       {
         "name": "Gaza",
         "population": 410000,
@@ -13407,6 +13335,14 @@
         "lat": 31.7774,
         "lon": 35.29875,
         "capital": false
+      },
+      {
+        "name": "Bethlehem",
+        "population": 29019,
+        "dem": 775,
+        "lat": 31.70487,
+        "lon": 35.20376,
+        "capital": false
       }
     ]
   },
@@ -13466,14 +13402,6 @@
         "capital": false
       },
       {
-        "name": "Las Cumbres",
-        "population": 69102,
-        "dem": 93,
-        "lat": 9.09211,
-        "lon": -79.53895,
-        "capital": false
-      },
-      {
         "name": "La Chorrera",
         "population": 61232,
         "dem": 81,
@@ -13482,19 +13410,27 @@
         "capital": false
       },
       {
-        "name": "Pedregal",
-        "population": 51641,
-        "dem": 30,
-        "lat": 9.0661,
-        "lon": -79.42577,
-        "capital": false
-      },
-      {
         "name": "Tocumen",
         "population": 50844,
         "dem": 35,
         "lat": 9.08939,
         "lon": -79.3831,
+        "capital": false
+      },
+      {
+        "name": "Santiago de Veraguas",
+        "population": 45355,
+        "dem": 100,
+        "lat": 8.1,
+        "lon": -80.98333,
+        "capital": false
+      },
+      {
+        "name": "Chilibre",
+        "population": 33536,
+        "dem": 61,
+        "lat": 9.15403,
+        "lon": -79.62019,
         "capital": false
       }
     ]
@@ -13806,22 +13742,6 @@
         "capital": false
       },
       {
-        "name": "Budta",
-        "population": 1273715,
-        "dem": 4,
-        "lat": 7.20417,
-        "lon": 124.43972,
-        "capital": false
-      },
-      {
-        "name": "Malingao",
-        "population": 1121974,
-        "dem": 5,
-        "lat": 7.16083,
-        "lon": 124.475,
-        "capital": false
-      },
-      {
         "name": "Cebu City",
         "population": 964169,
         "dem": 37,
@@ -13851,6 +13771,22 @@
         "dem": 5,
         "lat": 14.5243,
         "lon": 121.0792,
+        "capital": false
+      },
+      {
+        "name": "Pasig City",
+        "population": 617301,
+        "dem": 63,
+        "lat": 14.58691,
+        "lon": 121.0614,
+        "capital": false
+      },
+      {
+        "name": "Las Piñas",
+        "population": 590000,
+        "dem": 17,
+        "lat": 14.45056,
+        "lon": 120.98278,
         "capital": false
       }
     ]
@@ -14339,35 +14275,11 @@
         "capital": true
       },
       {
-        "name": "Sector 3",
-        "population": 385439,
-        "dem": 76,
-        "lat": 44.4234,
-        "lon": 26.16874,
-        "capital": false
-      },
-      {
         "name": "Iaşi",
         "population": 378954,
         "dem": 66,
         "lat": 47.16667,
         "lon": 27.6,
-        "capital": false
-      },
-      {
-        "name": "Sector 6",
-        "population": 367760,
-        "dem": 95,
-        "lat": 44.43579,
-        "lon": 26.01649,
-        "capital": false
-      },
-      {
-        "name": "Sector 2",
-        "population": 345370,
-        "dem": 80,
-        "lat": 44.4528,
-        "lon": 26.13321,
         "capital": false
       },
       {
@@ -14408,6 +14320,30 @@
         "dem": 24,
         "lat": 45.43687,
         "lon": 28.05028,
+        "capital": false
+      },
+      {
+        "name": "Braşov",
+        "population": 253200,
+        "dem": 573,
+        "lat": 45.64861,
+        "lon": 25.60613,
+        "capital": false
+      },
+      {
+        "name": "Ploieşti",
+        "population": 228851,
+        "dem": 161,
+        "lat": 44.95,
+        "lon": 26.01667,
+        "capital": false
+      },
+      {
+        "name": "Brăila",
+        "population": 213569,
+        "dem": 22,
+        "lat": 45.27152,
+        "lon": 27.97429,
         "capital": false
       }
     ]
@@ -14988,14 +14924,6 @@
         "capital": true
       },
       {
-        "name": "Kingstown Park",
-        "population": 17994,
-        "dem": 21,
-        "lat": 13.15924,
-        "lon": -61.23161,
-        "capital": false
-      },
-      {
         "name": "Georgetown",
         "population": 1680,
         "dem": 13,
@@ -15125,19 +15053,19 @@
         "capital": false
       },
       {
-        "name": "Afega",
-        "population": 1895,
-        "dem": 11,
-        "lat": -13.79726,
-        "lon": -171.85308,
-        "capital": false
-      },
-      {
         "name": "Nofoali‘i",
         "population": 1828,
         "dem": 12,
         "lat": -13.8217,
         "lon": -171.95873,
+        "capital": false
+      },
+      {
+        "name": "Solosolo",
+        "population": 1487,
+        "dem": 21,
+        "lat": -13.87504,
+        "lon": -171.64181,
         "capital": false
       }
     ]
@@ -15155,14 +15083,6 @@
         "dem": 119,
         "lat": 43.96897,
         "lon": 12.48167,
-        "capital": false
-      },
-      {
-        "name": "Borgo Maggiore",
-        "population": 6424,
-        "dem": 481,
-        "lat": 43.94193,
-        "lon": 12.44738,
         "capital": false
       },
       {
@@ -15663,19 +15583,19 @@
         "capital": false
       },
       {
-        "name": "Goderich",
-        "population": 19209,
-        "dem": 10,
-        "lat": 8.42756,
-        "lon": -13.28598,
-        "capital": false
-      },
-      {
         "name": "Kabala",
         "population": 17948,
         "dem": 433,
         "lat": 9.58893,
         "lon": -11.55256,
+        "capital": false
+      },
+      {
+        "name": "Segbwema",
+        "population": 16532,
+        "dem": 180,
+        "lat": 7.99471,
+        "lon": -10.9502,
         "capital": false
       }
     ]
@@ -15701,22 +15621,6 @@
         "dem": 27,
         "lat": 1.43801,
         "lon": 103.78877,
-        "capital": false
-      },
-      {
-        "name": "Geylang",
-        "population": 110200,
-        "dem": 8,
-        "lat": 1.31953,
-        "lon": 103.88689,
-        "capital": false
-      },
-      {
-        "name": "Queenstown Estate",
-        "population": 95930,
-        "dem": 22,
-        "lat": 1.29417,
-        "lon": 103.8025,
         "capital": false
       },
       {
@@ -16549,14 +16453,6 @@
         "capital": false
       },
       {
-        "name": "Pita Kotte",
-        "population": 118179,
-        "dem": 20,
-        "lat": 6.8905,
-        "lon": 79.9015,
-        "capital": false
-      },
-      {
         "name": "Sri Jayewardenepura Kotte",
         "population": 115826,
         "dem": 27,
@@ -16578,6 +16474,14 @@
         "dem": 10,
         "lat": 8.5778,
         "lon": 81.2289,
+        "capital": false
+      },
+      {
+        "name": "Kalmunai",
+        "population": 100171,
+        "dem": 10,
+        "lat": 7.40902,
+        "lon": 81.83472,
         "capital": false
       }
     ]
@@ -16869,11 +16773,11 @@
         "capital": false
       },
       {
-        "name": "Södermalm",
-        "population": 127323,
-        "dem": 39,
-        "lat": 59.31278,
-        "lon": 18.07577,
+        "name": "Helsingborg",
+        "population": 104250,
+        "dem": 13,
+        "lat": 56.04673,
+        "lon": 12.69437,
         "capital": false
       }
     ]
@@ -16958,11 +16862,11 @@
         "capital": false
       },
       {
-        "name": "Zürich (Kreis 11)",
-        "population": 54260,
-        "dem": 445,
-        "lat": 47.42326,
-        "lon": 8.52166,
+        "name": "Biel/Bienne",
+        "population": 48614,
+        "dem": 439,
+        "lat": 47.13713,
+        "lon": 7.24608,
         "capital": false
       }
     ]
@@ -18118,22 +18022,6 @@
         "capital": true
       },
       {
-        "name": "Alapi Village",
-        "population": 1024,
-        "dem": 7,
-        "lat": -8.52074,
-        "lon": 179.1968,
-        "capital": false
-      },
-      {
-        "name": "Fakaifou Village",
-        "population": 1007,
-        "dem": 8,
-        "lat": -8.51758,
-        "lon": 179.20094,
-        "capital": false
-      },
-      {
         "name": "Savave Village",
         "population": 586,
         "dem": 12,
@@ -18571,14 +18459,6 @@
         "capital": false
       },
       {
-        "name": "Brooklyn",
-        "population": 2736074,
-        "dem": 18,
-        "lat": 40.6501,
-        "lon": -73.94958,
-        "capital": false
-      },
-      {
         "name": "Chicago",
         "population": 2696555,
         "dem": 180,
@@ -18592,14 +18472,6 @@
         "dem": 30,
         "lat": 29.76328,
         "lon": -95.36327,
-        "capital": false
-      },
-      {
-        "name": "Queens",
-        "population": 2272771,
-        "dem": 13,
-        "lat": 40.68149,
-        "lon": -73.83652,
         "capital": false
       },
       {
@@ -18619,19 +18491,35 @@
         "capital": false
       },
       {
-        "name": "Manhattan",
-        "population": 1487536,
-        "dem": 38,
-        "lat": 40.78343,
-        "lon": -73.96625,
-        "capital": false
-      },
-      {
         "name": "San Antonio",
         "population": 1434625,
         "dem": 202,
         "lat": 29.42412,
         "lon": -98.49363,
+        "capital": false
+      },
+      {
+        "name": "San Diego",
+        "population": 1394928,
+        "dem": 20,
+        "lat": 32.71571,
+        "lon": -117.16472,
+        "capital": false
+      },
+      {
+        "name": "Dallas",
+        "population": 1300092,
+        "dem": 139,
+        "lat": 32.78306,
+        "lon": -96.80667,
+        "capital": false
+      },
+      {
+        "name": "San Jose",
+        "population": 1026908,
+        "dem": 23,
+        "lat": 37.33939,
+        "lon": -121.89496,
         "capital": false
       },
       {
@@ -19436,14 +19324,6 @@
         "capital": false
       },
       {
-        "name": "Epworth",
-        "population": 123250,
-        "dem": 1508,
-        "lat": -17.89,
-        "lon": 31.1475,
-        "capital": false
-      },
-      {
         "name": "Kwekwe",
         "population": 119863,
         "dem": 1203,
@@ -19473,6 +19353,14 @@
         "dem": 1153,
         "lat": -17.36667,
         "lon": 30.2,
+        "capital": false
+      },
+      {
+        "name": "Masvingo",
+        "population": 90286,
+        "dem": 1091,
+        "lat": -20.06373,
+        "lon": 30.82766,
         "capital": false
       }
     ]
@@ -19521,7 +19409,7 @@
       {
         "name": "Saltvik",
         "population": 1691,
-        "dem": -9999,
+        "dem": null,
         "lat": 60.28333,
         "lon": 20.05,
         "capital": false
@@ -19553,7 +19441,7 @@
       {
         "name": "Föglö",
         "population": 632,
-        "dem": -9999,
+        "dem": null,
         "lat": 60.01392,
         "lon": 20.41377,
         "capital": false

@@ -8,10 +8,10 @@
     <path d="M 78.38 64.62 L 70.65 56.89 L 72.81 55.01 L 74.52 50.68 L 78.76 50.17 L 81.04 50.55 L 79.94 54.24 L 81.16 58.11 L 82.75 59.12 L 87.34 59.12 L 88.73 61.77 L 96.47 64.06 L 97.34 65.09 L 93.43 65.87 L 87.35 64.53 L 81.39 65.83 L 78.38 64.62 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
+      <circle cx="458.52" cy="307.08" r="11.44" fill="#111111" fill-opacity="0.6"/>
       <circle cx="340.68" cy="179.41" r="11.82" fill="#111111" fill-opacity="0.6"/>
       <circle cx="224.89" cy="320.02" r="11.96" fill="#111111" fill-opacity="0.6"/>
       <circle cx="83.57" cy="364.55" r="12.15" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="82.49" cy="363.73" r="12.25" fill="#111111" fill-opacity="0.6"/>
       <circle cx="69.71" cy="329.01" r="13.04" fill="#111111" fill-opacity="0.6"/>
       <circle cx="78.61" cy="376.56" r="14.23" fill="#111111" fill-opacity="0.6"/>
       <circle cx="103.41" cy="60.49" r="14.26" fill="#111111" fill-opacity="0.6"/>

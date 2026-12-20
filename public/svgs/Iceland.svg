@@ -8,11 +8,11 @@
     <path d="M 208.20 463.32 L 207.36 468.52 L 206.36 464.16 L 208.20 463.32 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
+      <circle cx="141.16" cy="366.43" r="6.78" fill="#111111" fill-opacity="0.6"/>
       <circle cx="137.96" cy="343.63" r="7.99" fill="#111111" fill-opacity="0.6"/>
       <circle cx="179.62" cy="396.44" r="8.60" fill="#111111" fill-opacity="0.6"/>
       <circle cx="143.83" cy="375.31" r="9.44" fill="#111111" fill-opacity="0.6"/>
       <circle cx="152.45" cy="364.71" r="9.65" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="119.11" cy="386.69" r="10.78" fill="#111111" fill-opacity="0.6"/>
       <circle cx="292.09" cy="158.59" r="11.65" fill="#111111" fill-opacity="0.6"/>
       <circle cx="119.16" cy="387.61" r="11.77" fill="#111111" fill-opacity="0.6"/>
       <circle cx="143.26" cy="378.24" r="14.05" fill="#111111" fill-opacity="0.6"/>

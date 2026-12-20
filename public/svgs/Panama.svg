@@ -18,10 +18,10 @@
     <path d="M 94.11 307.78 L 95.73 306.56 L 95.91 311.91 L 92.74 314.21 L 94.11 307.78 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
+      <circle cx="291.36" cy="126.34" r="8.88" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="192.61" cy="311.90" r="10.00" fill="#111111" fill-opacity="0.6"/>
       <circle cx="308.53" cy="137.72" r="10.47" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="305.44" cy="141.82" r="10.54" fill="#111111" fill-opacity="0.6"/>
       <circle cx="279.54" cy="174.53" r="11.30" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="297.24" cy="137.24" r="11.87" fill="#111111" fill-opacity="0.6"/>
       <circle cx="271.13" cy="91.64" r="12.40" fill="#111111" fill-opacity="0.6"/>
       <circle cx="289.89" cy="164.05" r="12.41" fill="#111111" fill-opacity="0.6"/>
       <circle cx="87.75" cy="254.28" r="12.75" fill="#111111" fill-opacity="0.6"/>
