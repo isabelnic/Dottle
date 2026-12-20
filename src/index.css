@@ -144,3 +144,11 @@ button:focus-visible {
 /* The scale bar is the first clue: hidden until one wrong guess */
 .svg-wrap #scalebar { opacity: 0; }
 .board.reveal-scale .svg-wrap #scalebar { opacity: 1; }
+
+/* The paint-splash "o" in the title */
+h1 .splash {
+  width: 0.78em;
+  height: 0.78em;
+  margin: 0 0.02em;
+  vertical-align: -0.1em;
+}

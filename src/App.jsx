@@ -3,9 +3,10 @@ import SvgBoard from "./components/SvgBoard";
 import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
+import Splash from "./components/Splash";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
-import { todayKey, puzzleNumber, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
+import { todayKey, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
 
 // Clues, in the order they appear: each one unlocks after this many wrong guesses
 const CLUE_AT = {
@@ -173,7 +174,9 @@ export default function App() {
   return (
     <div className="app">
       <header className="top">
-        <h1>Dottle</h1>
+        <h1 aria-label="Dottle">
+          D<Splash />ttle
+        </h1>
         <div className="modes" role="tablist">
           <button
             type="button"
@@ -203,12 +206,7 @@ export default function App() {
           />
           Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
         </label>
-        {round?.mode === "daily" && (
-          <div className="muted">
-            Daily puzzle #{puzzleNumber(round.dateKey)}
-            {hardMode ? " (hard)" : ""} · a new country every day at midnight
-          </div>
-        )}
+        <div className="muted">Guess the country from its city locations populations</div>
       </header>
 
       {current && (
