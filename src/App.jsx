@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from "react";
 import SvgBoard from "./components/SvgBoard";
 import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
+import GuessList from "./components/GuessList";
 import { normalizeName, namesFor } from "./names";
+import { distanceKm, bearingDeg, directionArrow, proximityPercent } from "./geo";
 
 
 const MAX_WRONG_BEFORE_POPULATIONS = 2;
@@ -24,6 +26,8 @@ export default function App() {
   const [wrongCount, setWrongCount] = useState(0);
   const [message, setMessage] = useState("");
   const [isRevealed, setIsRevealed] = useState(false);
+  // Past guesses this round: { id, name, km, arrow, percent, correct }
+  const [guesses, setGuesses] = useState([]);
 
   const revealCity3 = wrongCount >= MAX_WRONG_BEFORE_CITY_3;
   const revealCity2 = wrongCount >= MAX_WRONG_BEFORE_CITY_2;
@@ -44,6 +48,15 @@ export default function App() {
       .sort((a, b) => a.label.localeCompare(b.label));
   }, [manifest]);
 
+  // Look up a country by any of its names, e.g. "viet nam" -> Vietnam's entry
+  const countryByName = useMemo(() => {
+    const map = new Map();
+    for (const m of manifest) {
+      for (const n of namesFor(m)) map.set(normalizeName(n), m);
+    }
+    return map;
+  }, [manifest]);
+
   useEffect(() => {
     async function loadManifest() {
       const res = await fetch("/svgs/manifest.json");
@@ -62,6 +75,7 @@ export default function App() {
     setGuess("");
     setWrongCount(0);
     setMessage("");
+    setGuesses([]);
   };
 
   useEffect(() => {
@@ -82,9 +96,34 @@ export default function App() {
     const g = normalizeName(guess);
     if (!g) return;
 
-    const correctNames = namesFor(current).map(normalizeName);
+    // Only real countries count, and each country only once
+    const guessed = countryByName.get(g);
+    if (!guessed) {
+      setMessage(`🤔 "${guess.trim()}" isn't a country in the list. Pick one from the suggestions.`);
+      return;
+    }
+    if (guesses.some((x) => x.id === guessed.id)) {
+      setMessage(`🔁 You already guessed ${guessed.answer}.`);
+      setGuess("");
+      return;
+    }
 
-    if (correctNames.includes(g)) {
+    const isCorrect = guessed.id === current.id;
+    const km = isCorrect ? 0 : distanceKm(guessed.centre, current.centre);
+    setGuesses((prev) => [
+      ...prev,
+      {
+        id: guessed.id,
+        name: guessed.answer,
+        km: Math.round(km),
+        arrow: isCorrect ? "🎉" : directionArrow(bearingDeg(guessed.centre, current.centre)),
+        percent: isCorrect ? 100 : proximityPercent(km),
+        correct: isCorrect,
+      },
+    ]);
+    setGuess("");
+
+    if (isCorrect) {
       setMessage("✅ Correct!");
       setTimeout(() => pickRandom(), 600);
     } else {
@@ -145,6 +184,8 @@ export default function App() {
             <div>{message}</div>
             <div style={{ opacity: 0.7 }}>Wrong guesses: {wrongCount}</div>
           </div>
+
+          <GuessList guesses={guesses} />
         </div>
         {/* RIGHT: all hints live here */}
         <div style={{ width: 320, maxWidth: "40vw" }}>

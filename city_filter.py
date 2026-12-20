@@ -23,6 +23,15 @@ EXCLUDED_PLACES = {
     "LK": {"Pita Kotte"},  # same place as Sri Jayewardenepura Kotte
 }
 
+# Old or unusual spellings in cities.json -> the usual English name.
+# Keyed by ISO2 code -> {name in the data: name to show}.
+CITY_NAME_FIXES = {
+    "MN": {"Ulan Bator": "Ulaanbaatar"},
+    "MM": {"Nay Pyi Taw": "Naypyidaw"},
+    "MV": {"Male": "Malé"},
+    "PA": {"Panamá": "Panama City"},
+}
+
 # A smaller place this close to a bigger one is the same place listed twice
 # (tiny countries like Liechtenstein have real towns 1.5 km apart, so keep it small)
 DUPLICATE_DISTANCE_KM = 1.0
@@ -68,4 +77,8 @@ def pick_cities(country_code, cities, top_n):
     chosen = [dict(c, capital=c is capital) for c in kept[:top_n]]
     if capital is not None and not any(c["capital"] for c in chosen):
         chosen.append(dict(capital, capital=True))
+
+    fixes = CITY_NAME_FIXES.get(country_code, {})
+    for c in chosen:
+        c["name"] = fixes.get(c["name"], c["name"])
     return chosen
