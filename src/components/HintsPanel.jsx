@@ -1,83 +1,3 @@
-// function fmtPop(n) {
-//   if (typeof n !== "number") return "";
-//   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
-//   if (n >= 1_000) return `${Math.round(n / 1_000)}k`;
-//   return `${n}`;
-// }
-
-// function fmtElev(n) {
-//   if (typeof n !== "number") return "";
-//   return `${Math.round(n)} m`;
-// }
-
-
-
-// // move the hints box to the right of the main game area
-
-// export default function HintsPanel({ wrongCount, country }) {
-//   if (!country) return null; // if wrong guess
-
-//   // ✅ hide the whole hints box until it's unlocked
-//   if (wrongCount < 2) return null;
-
-//   // sort cities by population descending
-//   const citiesSorted = [...(current?.cities || [])]
-//     .sort((a, b) => b.population - a.population);
-
-//   // top 3 cities
-//   const top3 = (country.topCities || []).slice(0, 3);
-//   // top 3 populations
-//   const top3Pops = top3
-//     .map((c) => c.population)
-//     .filter((p) => typeof p === "number" && p > 0);
-
-//   // top 3 elevations
-//   const top3Elevs = top3
-//     .map((c) => c.dem)
-//     .map(Number)
-//     .filter((e) => Number.isFinite(e));
-
-//   return (
-//     <div style={{ marginTop: 12, padding: 12, border: "1px solid #eee", borderRadius: 10 }}>
-//       <div style={{ fontWeight: 600, marginBottom: 6 }}>Hints</div>
-
-//       {/* Populations */}
-//       <div style={{ opacity: 0.75, marginBottom: 4 }}>
-//         Top 3 city populations
-//       </div>
-
-//       {top3Pops.length > 0 ? (
-//         <div style={{ fontSize: 18 }}>
-//           {top3Pops.map(fmtPop).join(" · ")}
-//         </div>
-//       ) : (
-//         <div style={{ opacity: 0.75 }}>Population data unavailable.</div>
-//       )}
-
-//       {/* Elevations (unlocked later) */}
-//       {wrongCount >= 4 && (
-//         <>
-//           <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>
-//             Top 3 city elevations
-//           </div>
-
-//           {top3Elevs.length > 0 ? (
-//             <div style={{ fontSize: 18 }}>
-//               {top3Elevs.map(fmtElev).join(" · ")}
-//             </div>
-//           ) : (
-//             <div style={{ opacity: 0.75 }}>Elevation data unavailable.</div>
-//           )}
-//         </>
-//       )}
-//     </div>
-//   );
-// }
-
-
-
-
-
 function fmtPop(n) {
   if (typeof n !== "number") return "";
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
@@ -90,9 +10,12 @@ function fmtElev(n) {
   return `${Math.round(n)} m`;
 }
 
+// The clues column. App.jsx decides when each clue unlocks.
 export default function HintsPanel({
-  wrongCount,
   country,
+  revealScale,
+  revealPopulations,
+  revealElevations,
   revealCity1,
   revealCity2,
   revealCity3,
@@ -101,14 +24,10 @@ export default function HintsPanel({
 }) {
   if (!country) return null;
 
-  // Hide the whole hints box until unlocked
-  if (wrongCount < 2) return null;
+  // Hide the whole hints box until the first clue unlocks
+  if (!revealScale) return null;
 
-  // Be robust to different manifest shapes
-  const cities =
-    (Array.isArray(country.topCities) && country.topCities) ||
-    (Array.isArray(country.cities) && country.cities) ||
-    [];
+  const cities = country.topCities || [];
 
   const citiesSorted = [...cities].sort(
     (a, b) => (b?.population || 0) - (a?.population || 0)
@@ -133,16 +52,21 @@ export default function HintsPanel({
     <div style={{ marginTop: 12, padding: 12, border: "1px solid #eee", borderRadius: 10 }}>
       <div style={{ fontWeight: 600, marginBottom: 6 }}>Hints</div>
 
-      {/* Populations (unlocked at 2 wrong guesses) */}
-      <div style={{ opacity: 0.75, marginBottom: 4 }}>Top 3 city populations</div>
-      {top3Pops.length > 0 ? (
-        <div style={{ fontSize: 18 }}>{top3Pops.map(fmtPop).join(" · ")}</div>
-      ) : (
-        <div style={{ opacity: 0.75 }}>Population data unavailable.</div>
+      {/* Scale bar (first clue): drawn in the bottom-left of the board */}
+      <div style={{ fontSize: 16 }}>📏 scale bar</div>
+
+      {revealPopulations && (
+        <>
+          <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>Top 3 city populations</div>
+          {top3Pops.length > 0 ? (
+            <div style={{ fontSize: 18 }}>{top3Pops.map(fmtPop).join(" · ")}</div>
+          ) : (
+            <div style={{ opacity: 0.75 }}>Population data unavailable.</div>
+          )}
+        </>
       )}
 
-      {/* Elevations (unlocked at 4 wrong guesses) */}
-      {wrongCount >= 4 && (
+      {revealElevations && (
         <>
           <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>Top 3 city elevations</div>
           {hasAnyElev ? (
@@ -155,7 +79,7 @@ export default function HintsPanel({
         </>
       )}
 
-      {/* City-name ladder (uses the booleans App.jsx already computes) */}
+      {/* City names, least populated of the three first */}
       {(revealCity3 || revealCity2 || revealCity1) && (
         <>
           <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>City names</div>
@@ -167,13 +91,11 @@ export default function HintsPanel({
         </>
       )}
 
-      {/* Flag (only if your manifest actually contains something usable) */}
+      {/* Flag */}
       {revealFlag && (
         <>
           <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>Flag</div>
-          {country.flagEmoji ? (
-            <div style={{ fontSize: 28 }}>{country.flagEmoji}</div>
-          ) : country.flagUrl ? (
+          {country.flagUrl ? (
             <img
               src={country.flagUrl}
               alt="Flag"

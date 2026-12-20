@@ -14,4 +14,9 @@
   <g id="dots">
       <text x="387.47" y="320.41" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
+  <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
+    <rect x="10" y="468" width="76.5" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 80.5 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <text x="16" y="484">20 km</text>
+  </g>
 </svg>

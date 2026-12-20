@@ -5,50 +5,75 @@ import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
+import { todayKey, puzzleNumber, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
 
-
-const MAX_WRONG_BEFORE_POPULATIONS = 2;
-const MAX_WRONG_BEFORE_EVAVATION = 4;
-const MAX_WRONG_BEFORE_OUTLINE = 6;
-const MAX_WRONG_BEFORE_CITY_3 = 8;
-const MAX_WRONG_BEFORE_CITY_2 = 9;
-const MAX_WRONG_BEFORE_CITY_1 = 10;
-const MAX_WRONG_BEFORE_FLAG = 11;
+// Clues, in the order they appear: each one unlocks after this many wrong guesses
+const CLUE_AT = {
+  scaleBar: 1,
+  populations: 2,
+  elevations: 4,
+  outline: 6,
+  city3: 8,
+  city2: 9,
+  city1: 10,
+  flag: 11,
+};
 const MAX_WRONG = 12;
 
+// With only one or two dots there's nothing to reason about, so those places
+// (Vatican City, Monaco, Bermuda...) show their outline from the start
+const FEW_CITIES = 2;
 
+const newRound = (country, extra = {}) => ({
+  id: country.id,
+  guesses: [], // { id, name, km, arrow, correct }
+  wrongCount: 0,
+  status: "playing", // "playing" | "won" | "lost"
+  ...extra,
+});
+
+const wonMessage = (guessCount) =>
+  `🎉 Congratulations, you got it in ${guessCount} ${guessCount === 1 ? "guess" : "guesses"}!`;
+
+const finishedMessage = (round) =>
+  round.status === "won"
+    ? wonMessage(round.guesses.length)
+    : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
+
+function startDaily(manifest, hard) {
+  const dateKey = todayKey();
+  const country = dailyCountry(manifest, dateKey, hard);
+  if (!country) return null;
+  const saved = loadDaily(dateKey, hard);
+  // Only trust saved progress if it's for the same country
+  if (saved && saved.id === country.id) return { ...saved, mode: "daily", dateKey };
+  return newRound(country, { mode: "daily", dateKey });
+}
+
+function startPractice(manifest, hard) {
+  const pool = puzzlePool(manifest, hard);
+  if (pool.length === 0) return null;
+  return newRound(pool[Math.floor(Math.random() * pool.length)], { mode: "practice" });
+}
 
 export default function App() {
   const [manifest, setManifest] = useState([]);
-  const [current, setCurrent] = useState(null);
-
+  const [round, setRound] = useState(null);
   const [guess, setGuess] = useState("");
-  const [wrongCount, setWrongCount] = useState(0);
   const [message, setMessage] = useState("");
-  const [isRevealed, setIsRevealed] = useState(false);
-  // Past guesses this round: { id, name, km, arrow, correct }
-  const [guesses, setGuesses] = useState([]);
+  // Hard mode adds territories (Bermuda, Greenland, Réunion...) to the puzzles.
+  // It and the daily/practice choice are remembered between visits.
+  const [hardMode, setHardMode] = useState(() => localStorage.getItem("dottle-hard-mode") === "1");
+  const [mode, setMode] = useState(() => localStorage.getItem("dottle-mode") || "daily");
 
-  const revealCity3 = wrongCount >= MAX_WRONG_BEFORE_CITY_3;
-  const revealCity2 = wrongCount >= MAX_WRONG_BEFORE_CITY_2;
-  const revealCity1 = wrongCount >= MAX_WRONG_BEFORE_CITY_1;
-
-  const revealFlag = wrongCount >= MAX_WRONG_BEFORE_FLAG;
-  const hasFailed = wrongCount >= MAX_WRONG;
-  // With only one or two dots there's nothing to reason about, so those
-  // places (Vatican City, Monaco, Bermuda...) show their outline from the start
-  const FEW_CITIES = 2;
-  const hasFewCities = (current?.topCities?.length ?? 0) <= FEW_CITIES;
-  const revealOutline = hasFewCities || wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
+  const byId = useMemo(() => new Map(manifest.map((m) => [m.id, m])), [manifest]);
+  const current = round ? byId.get(round.id) : null;
 
   const countryOptions = useMemo(() => {
     // Each option is shown by its main name but can be found by any alias.
     return manifest
       .filter((m) => m.answer)
-      .map((m) => ({
-        label: m.answer,
-        terms: namesFor(m).map(normalizeName),
-      }))
+      .map((m) => ({ label: m.answer, terms: namesFor(m).map(normalizeName) }))
       .sort((a, b) => a.label.localeCompare(b.label));
   }, [manifest]);
 
@@ -62,40 +87,53 @@ export default function App() {
   }, [manifest]);
 
   useEffect(() => {
-    async function loadManifest() {
-      const res = await fetch("/svgs/manifest.json");
-      if (!res.ok) throw new Error("Failed to load manifest.json");
-      const data = await res.json();
-      setManifest(data);
-    }
-    loadManifest().catch(console.error);
+    fetch("/svgs/manifest.json")
+      .then((res) => {
+        if (!res.ok) throw new Error("Failed to load manifest.json");
+        return res.json();
+      })
+      .then((data) => {
+        setManifest(data);
+        setRound(mode === "daily" ? startDaily(data, hardMode) : startPractice(data, hardMode));
+        if (mode === "daily") {
+          const saved = loadDaily(todayKey(), hardMode);
+          if (saved && saved.status !== "playing") setMessage(finishedMessage(saved));
+        }
+      })
+      .catch(console.error);
+    // Runs once on load; later mode changes call switchTo()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const pickRandom = () => {
-    if (manifest.length === 0) return;
-    const next = manifest[Math.floor(Math.random() * manifest.length)];
-    setIsRevealed(false);
-    setCurrent(next);
+  // Keep the daily puzzle's progress saved as it changes
+  useEffect(() => {
+    if (round?.mode === "daily") {
+      const { mode: _mode, dateKey, ...progress } = round;
+      saveDaily(dateKey, hardMode, progress);
+    }
+  }, [round, hardMode]);
+
+  const switchTo = (nextMode, hard) => {
+    setMode(nextMode);
+    localStorage.setItem("dottle-mode", nextMode);
+    const next = nextMode === "daily" ? startDaily(manifest, hard) : startPractice(manifest, hard);
+    setRound(next);
     setGuess("");
-    setWrongCount(0);
-    setMessage("");
-    setGuesses([]);
+    setMessage(next && next.status !== "playing" ? finishedMessage(next) : "");
   };
 
-  useEffect(() => {
-    if (manifest.length > 0 && !current) pickRandom();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [manifest]);
+  const wrongCount = round?.wrongCount ?? 0;
+  const isOver = round?.status !== "playing";
+  const lost = round?.status === "lost";
+  const reached = (n) => wrongCount >= n || lost;
 
-
-  const svgSrc = useMemo(() => {
-    if (!current) return "";
-    return `/svgs/${current.file}`;
-  }, [current]);
+  const hasFewCities = (current?.topCities?.length ?? 0) <= FEW_CITIES;
+  const revealScale = reached(CLUE_AT.scaleBar) || round?.status === "won";
+  const revealOutline = hasFewCities || reached(CLUE_AT.outline) || round?.status === "won";
 
   const submitGuess = (e) => {
     e.preventDefault();
-    if (!current) return;
+    if (!current || isOver) return;
 
     const g = normalizeName(guess);
     if (!g) return;
@@ -106,7 +144,7 @@ export default function App() {
       setMessage(`🤔 "${guess.trim()}" isn't a country in the list. Pick one from the suggestions.`);
       return;
     }
-    if (guesses.some((x) => x.id === guessed.id)) {
+    if (round.guesses.some((x) => x.id === guessed.id)) {
       setMessage(`🔁 You already guessed ${guessed.answer}.`);
       setGuess("");
       return;
@@ -114,101 +152,123 @@ export default function App() {
 
     const isCorrect = guessed.id === current.id;
     const km = isCorrect ? 0 : distanceKm(guessed.centre, current.centre);
-    setGuesses((prev) => [
-      ...prev,
-      {
-        id: guessed.id,
-        name: guessed.answer,
-        km: Math.round(km),
-        arrow: isCorrect ? "🎉" : directionArrow(bearingDeg(guessed.centre, current.centre)),
-        correct: isCorrect,
-      },
-    ]);
+    const entry = {
+      id: guessed.id,
+      name: guessed.answer,
+      km: Math.round(km),
+      arrow: isCorrect ? "🎉" : directionArrow(bearingDeg(guessed.centre, current.centre)),
+      correct: isCorrect,
+    };
+    const nextWrong = wrongCount + (isCorrect ? 0 : 1);
+    const status = isCorrect ? "won" : nextWrong >= MAX_WRONG ? "lost" : "playing";
+
+    setRound({ ...round, guesses: [...round.guesses, entry], wrongCount: nextWrong, status });
     setGuess("");
 
-    if (isCorrect) {
-      setMessage("✅ Correct!");
-      setTimeout(() => pickRandom(), 600);
-    } else {
-      const nextWrong = wrongCount + 1;
-      setWrongCount(nextWrong);
-
-      if (nextWrong >= MAX_WRONG) {
-        setIsRevealed(true);
-        setMessage(`❌ Out of guesses. The answer was: ${current.answer}`);
-        return;
-      }
-
-      setMessage("❌ Wrong. Try again.");
-    }
+    if (status === "won") setMessage(wonMessage(round.guesses.length + 1));
+    else if (status === "lost") setMessage(`❌ Out of guesses. The answer was: ${current.answer}`);
+    else setMessage("❌ Wrong. Try again.");
   };
 
   return (
-    // this is the main app container
-    <div style={{ padding: 24, fontFamily: "system-ui, sans-serif" }}>
-      <h1 style={{ marginTop: 0 }}>Dottle</h1>
+    <div className="app">
+      <header className="top">
+        <h1>Dottle</h1>
+        <div className="modes" role="tablist">
+          <button
+            type="button"
+            className={mode === "daily" ? "active" : ""}
+            onClick={() => switchTo("daily", hardMode)}
+          >
+            Daily
+          </button>
+          <button
+            type="button"
+            className={mode === "practice" ? "active" : ""}
+            onClick={() => switchTo("practice", hardMode)}
+          >
+            Practice
+          </button>
+        </div>
+        <label className="hard-toggle">
+          <input
+            type="checkbox"
+            checked={hardMode}
+            onChange={(e) => {
+              const on = e.target.checked;
+              setHardMode(on);
+              localStorage.setItem("dottle-hard-mode", on ? "1" : "0");
+              switchTo(mode, on); // the new mode has its own puzzle
+            }}
+          />
+          Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
+        </label>
+        {round?.mode === "daily" && (
+          <div className="muted">
+            Daily puzzle #{puzzleNumber(round.dateKey)}
+            {hardMode ? " (hard)" : ""} · a new country every day at midnight
+          </div>
+        )}
+      </header>
 
       {current && (
-        <div style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
+        <div className="game">
           {/* LEFT: board + inputs */}
-          <div>
-          <SvgBoard src={svgSrc} revealOutline={revealOutline} />
-          {hasFewCities && (
-            <div style={{ marginTop: 6, fontSize: 13, opacity: 0.7 }}>
-              Only {current.topCities.length === 1 ? "one city" : "two cities"} here, so the outline is shown from the start.
+          <div className="play">
+            <SvgBoard src={`/svgs/${current.file}`} revealOutline={revealOutline} revealScale={revealScale} />
+            {hasFewCities && (
+              <div className="muted small" style={{ marginTop: 6 }}>
+                Only {current.topCities.length === 1 ? "one city" : "two cities"} here, so the outline is shown from
+                the start.
+              </div>
+            )}
+
+            <form onSubmit={submitGuess} className="guess-form">
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <CountryAutocomplete
+                  options={countryOptions}
+                  value={guess}
+                  onChange={setGuess}
+                  onPick={(name) => setGuess(name)}
+                  disabled={isOver}
+                />
+              </div>
+              <button type="submit" disabled={isOver}>
+                Guess
+              </button>
+              {round.mode === "practice" && (
+                <button type="button" onClick={() => switchTo("practice", hardMode)}>
+                  {isOver ? "Next" : "Skip"}
+                </button>
+              )}
+            </form>
+
+            <div style={{ marginTop: 10 }}>
+              <div>{message}</div>
+              <div className="muted">
+                Wrong guesses: {wrongCount} of {MAX_WRONG}
+              </div>
             </div>
-          )}
 
-          <form
-            onSubmit={submitGuess}
-            style={{
-              marginTop: 16,
-              display: "flex",
-              gap: 8,
-              width: "100%",
-              alignItems: "stretch",
-            }}
-          >
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <CountryAutocomplete
-                options={countryOptions}
-                value={guess}
-                onChange={setGuess}
-                onPick={(name) => setGuess(name)}
-                disabled={isRevealed}
-              />
-            </div>
-
-            <button type="submit" disabled={isRevealed} style={{ padding: "10px 18px", whiteSpace: "nowrap" }}>
-              Guess
-            </button>
-
-            <button type="button" onClick={pickRandom} style={{ padding: "10px 18px", whiteSpace: "nowrap" }}>
-              Skip
-            </button>
-          </form>
-
-          <div style={{ marginTop: 10 }}>
-            <div>{message}</div>
-            <div style={{ opacity: 0.7 }}>Wrong guesses: {wrongCount}</div>
+            <GuessList guesses={round.guesses} />
           </div>
 
-          <GuessList guesses={guesses} />
+          {/* RIGHT (below on phones): the clues */}
+          <div className="hints">
+            <HintsPanel
+              country={current}
+              revealScale={reached(CLUE_AT.scaleBar)}
+              revealPopulations={reached(CLUE_AT.populations)}
+              revealElevations={reached(CLUE_AT.elevations)}
+              revealCity3={reached(CLUE_AT.city3)}
+              revealCity2={reached(CLUE_AT.city2)}
+              revealCity1={reached(CLUE_AT.city1)}
+              revealFlag={reached(CLUE_AT.flag)}
+              hasFailed={lost}
+            />
+          </div>
         </div>
-        {/* RIGHT: all hints live here */}
-        <div style={{ width: 320, maxWidth: "40vw" }}>
-          <HintsPanel 
-            country={current} 
-            wrongCount={wrongCount} 
-            revealCity1={revealCity1}
-            revealCity2={revealCity2}
-            revealCity3={revealCity3}
-            revealFlag={revealFlag}
-            hasFailed={hasFailed} 
-          />
-        </div>
-      </div>
-    )}
+      )}
 
       {!current && <div>Loading…</div>}
     </div>
