@@ -9,15 +9,20 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
   const wrapRef = useRef(null);
 
   const filtered = useMemo(() => {
-    // options are { label, terms }: match the start of any name or any word in it,
-    // so "korea" finds North and South Korea and "viet nam" finds Vietnam.
+    // options are { label, terms }: match the start of any name first, then the start
+    // of any word in it ("korea" finds North and South Korea), then anywhere in it
+    // ("stan" finds Afghanistan, Pakistan...).
     const q = normalizeName(value);
     if (!q) return [];
     const startsWith = (o) => o.terms.some((t) => t.startsWith(q));
     const wordStartsWith = (o) => o.terms.some((t) => t.split(" ").some((w) => w.startsWith(q)));
     const first = options.filter(startsWith);
     const second = options.filter((o) => !startsWith(o) && wordStartsWith(o));
-    return [...first, ...second].map((o) => o.label).slice(0, 8);
+    // Anywhere in the name, e.g. "stan" finds Afghanistan, Pakistan...
+    const third = options.filter(
+      (o) => !startsWith(o) && !wordStartsWith(o) && o.terms.some((t) => t.includes(q))
+    );
+    return [...first, ...second, ...third].map((o) => o.label).slice(0, 10);
   }, [options, value]);
 
   const open = !closed && filtered.length > 0;
