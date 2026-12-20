@@ -35,7 +35,11 @@ export default function App() {
 
   const revealFlag = wrongCount >= MAX_WRONG_BEFORE_FLAG;
   const hasFailed = wrongCount >= MAX_WRONG;
-  const revealOutline = wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
+  // With only one or two dots there's nothing to reason about, so those
+  // places (Vatican City, Monaco, Bermuda...) show their outline from the start
+  const FEW_CITIES = 2;
+  const hasFewCities = (current?.topCities?.length ?? 0) <= FEW_CITIES;
+  const revealOutline = hasFewCities || wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
 
   const countryOptions = useMemo(() => {
     // Each option is shown by its main name but can be found by any alias.
@@ -149,6 +153,11 @@ export default function App() {
           {/* LEFT: board + inputs */}
           <div>
           <SvgBoard src={svgSrc} revealOutline={revealOutline} />
+          {hasFewCities && (
+            <div style={{ marginTop: 6, fontSize: 13, opacity: 0.7 }}>
+              Only {current.topCities.length === 1 ? "one city" : "two cities"} here, so the outline is shown from the start.
+            </div>
+          )}
 
           <form
             onSubmit={submitGuess}
