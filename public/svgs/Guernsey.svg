@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 325.59 120.46 L 378.66 70.03 L 428.29 42.67 L 469.33 85.27 L 459.23 126.91 L 418.59 213.49 L 407.17 316.69 L 391.70 391.74 L 392.11 410.70 L 388.87 423.60 L 369.26 449.20 L 344.19 469.33 L 327.72 466.99 L 312.45 455.85 L 291.93 449.20 L 52.88 449.20 L 42.67 436.69 L 49.34 411.28 L 68.75 387.24 L 96.34 380.40 L 84.62 312.19 L 100.28 291.67 L 130.91 290.89 L 163.96 281.90 L 274.25 148.01 L 325.59 120.46 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 325.59 148.13 L 378.66 107.99 L 428.29 86.22 L 469.33 120.13 L 459.23 153.26 L 418.59 222.17 L 407.17 304.30 L 391.70 364.03 L 392.11 379.12 L 388.87 389.38 L 369.26 409.76 L 344.19 425.78 L 327.72 423.92 L 312.45 415.05 L 291.93 409.76 L 52.88 409.76 L 42.67 399.81 L 49.34 379.59 L 68.75 360.45 L 96.34 355.01 L 84.62 300.72 L 100.28 284.39 L 130.91 283.77 L 163.96 276.61 L 274.25 170.06 L 325.59 148.13 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="415.60" cy="194.64" r="19.70" fill="#111111" fill-opacity="0.6"/>
-      <text x="385.94" y="310.31" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="415.60" cy="207.17" r="19.70" fill="#111111" fill-opacity="0.6"/>
+      <text x="385.94" y="299.22" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
     <rect x="10" y="468" width="80.7" height="36" rx="4" fill="white" fill-opacity="0.8"/>

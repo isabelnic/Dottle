@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 233.74 348.56 L 167.54 331.22 L 167.54 307.94 L 141.52 315.57 L 93.82 340.21 L 81.83 343.93 L 51.98 318.89 L 42.67 291.89 L 52.74 273.31 L 146.37 270.96 L 201.73 251.01 L 240.25 206.99 L 255.04 128.94 L 280.81 100.96 L 339.61 68.10 L 404.54 43.84 L 447.65 42.67 L 446.76 146.54 L 468.19 289.74 L 469.33 433.53 L 447.90 469.33 L 233.74 348.56 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 233.74 319.49 L 167.54 307.59 L 167.54 291.62 L 141.52 296.85 L 93.82 313.76 L 81.83 316.31 L 51.98 299.14 L 42.67 280.62 L 52.74 267.87 L 146.37 266.26 L 201.73 252.58 L 240.25 222.39 L 255.04 168.85 L 280.81 149.66 L 339.61 127.12 L 404.54 110.48 L 447.65 109.68 L 446.76 180.93 L 468.19 279.14 L 469.33 377.76 L 447.90 402.32 L 233.74 319.49 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="242.73" y="302.03" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="242.73" y="287.57" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
     <rect x="10" y="468" width="71.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>

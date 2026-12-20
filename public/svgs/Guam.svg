@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 397.13 79.99 L 420.10 92.97 L 446.25 98.73 L 469.02 100.03 L 469.33 112.14 L 450.49 139.33 L 410.57 184.64 L 364.84 217.17 L 282.15 257.85 L 249.86 283.99 L 231.54 326.69 L 219.47 423.27 L 187.61 460.93 L 164.74 468.49 L 138.06 469.33 L 116.14 463.41 L 102.80 444.75 L 80.89 421.84 L 72.95 382.71 L 68.82 375.78 L 62.57 369.73 L 54.95 364.94 L 45.42 361.57 L 58.76 351.19 L 67.23 340.56 L 71.68 327.36 L 72.95 309.04 L 70.41 300.51 L 63.84 289.87 L 56.43 280.84 L 42.67 272.90 L 48.49 265.08 L 58.65 260.62 L 64.05 266.09 L 82.05 264.70 L 160.61 229.27 L 178.71 216.75 L 249.86 184.64 L 263.73 173.88 L 275.59 161.44 L 285.96 146.48 L 313.28 77.21 L 321.64 64.73 L 336.99 53.38 L 358.17 43.80 L 376.27 42.67 L 397.13 79.99 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 364.97 79.99 L 382.71 92.97 L 402.91 98.73 L 420.48 100.03 L 420.73 112.14 L 406.18 139.33 L 375.36 184.64 L 340.04 217.17 L 276.19 257.85 L 251.26 283.99 L 237.12 326.69 L 227.80 423.27 L 203.19 460.93 L 185.53 468.49 L 164.93 469.33 L 148.01 463.41 L 137.71 444.75 L 120.78 421.84 L 114.65 382.71 L 111.46 375.78 L 106.64 369.73 L 100.75 364.94 L 93.40 361.57 L 103.70 351.19 L 110.24 340.56 L 113.67 327.36 L 114.65 309.04 L 112.69 300.51 L 107.62 289.87 L 101.90 280.84 L 91.27 272.90 L 95.77 265.08 L 103.62 260.62 L 107.79 266.09 L 121.68 264.70 L 182.34 229.27 L 196.32 216.75 L 251.26 184.64 L 261.97 173.88 L 271.12 161.44 L 279.14 146.48 L 300.23 77.21 L 306.69 64.73 L 318.54 53.38 L 334.89 43.80 L 348.87 42.67 L 364.97 79.99 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="89.28" cy="322.70" r="10.51" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="241.42" cy="295.08" r="11.12" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="218.07" cy="256.17" r="11.35" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="248.14" cy="234.32" r="11.35" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="105.20" cy="319.52" r="11.80" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="270.09" cy="233.74" r="12.67" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="272.80" cy="255.97" r="15.95" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="247.16" cy="214.53" r="17.88" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="386.58" cy="164.62" r="18.22" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="322.25" cy="183.50" r="26.00" fill="#111111" fill-opacity="0.6"/>
-      <text x="204.85" y="226.98" font-size="22.0" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="127.27" cy="322.70" r="10.51" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="244.74" cy="295.08" r="11.12" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="226.71" cy="256.17" r="11.35" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="249.93" cy="234.32" r="11.35" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="139.55" cy="319.52" r="11.80" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="266.88" cy="233.74" r="12.67" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="268.97" cy="255.97" r="15.95" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="249.17" cy="214.53" r="17.88" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="356.83" cy="164.62" r="18.22" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="307.15" cy="183.50" r="26.00" fill="#111111" fill-opacity="0.6"/>
+      <text x="216.50" y="226.98" font-size="22.0" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="132.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 136.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="104.8" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 108.8 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">10 km</text>
   </g>
 </svg>

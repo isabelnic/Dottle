@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 493.61 349.66 L 492.12 348.36 L 500.81 349.47 L 493.61 349.66 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 488.84 263.96 L 488.59 262.33 L 490.03 262.89 L 489.50 264.02 L 486.11 265.13 L 488.84 263.96 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 468.83 274.50 L 464.39 271.98 L 461.37 271.45 L 456.40 272.02 L 454.13 271.27 L 452.49 268.67 L 456.11 270.89 L 464.47 270.89 L 471.65 274.78 L 468.83 274.50 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 468.64 345.93 L 470.41 347.43 L 468.03 347.08 L 468.64 345.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 430.02 264.83 L 422.19 265.71 L 418.95 267.01 L 412.44 266.62 L 397.35 261.50 L 394.66 259.90 L 396.22 258.62 L 396.95 260.84 L 415.03 266.35 L 432.87 263.57 L 430.02 264.83 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 374.27 119.03 L 373.46 118.78 L 374.84 117.82 L 374.27 119.03 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 309.57 71.83 L 310.45 72.55 L 309.72 73.20 L 309.57 71.83 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 242.44 369.17 L 244.53 366.88 L 247.29 358.52 L 255.73 352.80 L 254.33 355.77 L 248.32 358.85 L 245.10 367.78 L 242.99 370.24 L 240.33 370.07 L 242.44 369.17 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 173.22 224.37 L 170.73 223.99 L 172.98 223.81 L 173.22 224.37 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 159.15 247.46 L 157.57 248.72 L 155.03 248.64 L 142.60 246.41 L 143.04 245.24 L 144.62 246.34 L 149.35 247.37 L 159.15 247.46 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 149.00 468.55 L 152.53 465.41 L 149.68 468.93 L 143.70 469.91 L 149.00 468.55 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 130.74 238.93 L 129.64 235.91 L 130.58 234.74 L 132.11 239.64 L 130.74 238.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 81.34 386.45 L 83.45 386.63 L 83.81 383.89 L 84.18 386.28 L 82.93 387.12 L 81.34 386.45 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 435.62 349.66 L 434.49 348.36 L 441.06 349.47 L 435.62 349.66 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 432.01 263.96 L 431.82 262.33 L 432.91 262.89 L 432.51 264.02 L 429.94 265.13 L 432.01 263.96 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 416.89 274.50 L 413.53 271.98 L 411.24 271.45 L 407.49 272.02 L 405.77 271.27 L 404.54 268.67 L 407.27 270.89 L 413.59 270.89 L 419.01 274.78 L 416.89 274.50 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 416.74 345.93 L 418.08 347.43 L 416.28 347.08 L 416.74 345.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 387.55 264.83 L 381.62 265.71 L 379.18 267.01 L 374.25 266.62 L 362.85 261.50 L 360.81 259.90 L 362.00 258.62 L 362.55 260.84 L 376.21 266.35 L 389.70 263.57 L 387.55 264.83 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 345.40 119.03 L 344.79 118.78 L 345.84 117.82 L 345.40 119.03 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 296.49 71.83 L 297.16 72.55 L 296.61 73.20 L 296.49 71.83 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 247.33 366.88 L 249.42 358.52 L 255.79 352.80 L 254.74 355.77 L 250.20 358.85 L 247.76 367.78 L 246.16 370.24 L 244.15 370.07 L 247.33 366.88 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 193.43 224.37 L 191.54 223.99 L 193.25 223.81 L 193.43 224.37 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 182.79 247.46 L 181.59 248.72 L 179.68 248.64 L 170.28 246.41 L 170.61 245.24 L 171.81 246.34 L 175.38 247.37 L 182.79 247.46 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 175.12 468.55 L 177.78 465.41 L 175.63 468.93 L 171.11 469.91 L 175.12 468.55 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 161.31 238.93 L 160.48 235.91 L 161.19 234.74 L 162.35 239.64 L 161.31 238.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 123.97 386.45 L 125.56 386.63 L 125.84 383.89 L 126.11 386.28 L 125.17 387.12 L 123.97 386.45 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="210.46" cy="42.67" r="5.31" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="189.89" cy="382.52" r="5.69" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="144.93" cy="469.33" r="6.02" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="81.41" cy="386.25" r="6.30" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="469.33" cy="347.24" r="6.40" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="309.39" cy="72.70" r="6.47" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="246.15" cy="360.18" r="7.22" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="450.02" cy="267.07" r="8.85" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="42.67" cy="128.12" r="20.44" fill="#111111" fill-opacity="0.6"/>
-      <text x="431.45" y="265.22" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="221.58" cy="42.67" r="5.31" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="206.03" cy="382.52" r="5.69" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="172.04" cy="469.33" r="6.02" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="124.02" cy="386.25" r="6.30" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="417.26" cy="347.24" r="6.40" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="296.36" cy="72.70" r="6.47" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="248.55" cy="360.18" r="7.22" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="402.66" cy="267.07" r="8.85" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="94.74" cy="128.12" r="20.44" fill="#111111" fill-opacity="0.6"/>
+      <text x="388.63" y="265.22" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="108.7" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 112.7 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="85.1" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 89.1 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">100 km</text>
   </g>
 </svg>
