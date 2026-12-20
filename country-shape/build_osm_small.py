@@ -28,6 +28,13 @@ HERE = Path(__file__).parent
 NE_FILES = [HERE / "ne_10m_admin_0_countries.shp", HERE / "ne_10m_admin_0_map_units.shp"]
 OUT = HERE / "osm_small_outlines.geojson"
 
+# Known mistakes in the source data: points to drop from a place's outline.
+# Saint Barthélemy has a 2 km wedge cut into the island west of Gustavia that
+# isn't there in reality (it showed up as a triangle inside the land).
+DROP_POINTS = {
+    "BL": [(-62.8418, 17.9023), (-62.8418, 17.8827)],
+}
+
 # Places smaller than this (by their Natural Earth outline) get the OSM outline
 MAX_AREA_KM2 = 1000
 
@@ -50,6 +57,23 @@ def natural_earth_codes():
     return a3_to_a2, area
 
 
+def drop_points(geom, points, tol=1e-4):
+    """Remove the given vertices from every ring of a (Multi)Polygon."""
+    from shapely.geometry import MultiPolygon, Polygon
+
+    def keep(c):
+        return not any(abs(c[0] - x) < tol and abs(c[1] - y) < tol for x, y in points)
+
+    def fix(poly):
+        shell = [c for c in poly.exterior.coords if keep(c)]
+        holes = [[c for c in r.coords if keep(c)] for r in poly.interiors]
+        return Polygon(shell, [h for h in holes if len(h) >= 4])
+
+    if geom.geom_type == "Polygon":
+        return fix(geom)
+    return MultiPolygon([fix(p) for p in geom.geoms])
+
+
 def main(src):
     a3_to_a2, area = natural_earth_codes()
     osm = gpd.read_file(src)
@@ -58,7 +82,10 @@ def main(src):
         a2 = a3_to_a2.get(row["A3"])
         if not a2 or area.get(a2, 1e9) >= MAX_AREA_KM2:
             continue
-        geom = make_valid(row.geometry)  # a few source shapes cross themselves
+        geom = row.geometry
+        if a2 in DROP_POINTS:
+            geom = drop_points(geom, DROP_POINTS[a2])
+        geom = make_valid(geom)  # a few source shapes cross themselves
         geom = geom.buffer(0) if geom.geom_type == "GeometryCollection" else geom
         # Smooth away piers, harbour walls and thin slivers (about 20 m) that
         # show up as spikes on a board zoomed in on a 2 km² country like Monaco
