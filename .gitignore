@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Detailed Natural Earth maps (download with country-shape/download_10m.sh)
+country-shape/ne_10m_*
+__pycache__/

@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
+  <g id="outline" opacity="0.0">
+    <path d="M 236.07 469.74 L 229.51 468.90 L 238.19 468.07 L 236.07 469.74 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 136.60 471.69 L 117.84 469.60 L 114.88 468.54 L 125.81 468.15 L 136.60 471.69 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 505.10 314.93 L 486.47 315.78 L 491.09 314.91 L 505.10 314.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 479.44 193.71 L 467.83 196.76 L 446.29 197.97 L 383.37 196.68 L 447.17 196.59 L 463.96 194.04 L 479.44 193.71 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 8.22 183.15 L 0.00 182.55 L 8.99 182.23 L 8.22 183.15 Z" fill="none" stroke="#777777" stroke-width="2"/>
+  </g>
   <g id="dots">
       <circle cx="384.76" cy="391.89" r="6.03" fill="#111111"/>
       <circle cx="430.35" cy="210.49" r="6.08" fill="#111111"/>

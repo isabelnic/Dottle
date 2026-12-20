@@ -8,12 +8,13 @@
  ##Run without polygons (your current behaviour)
  python main.py -d cities.json -o images --bg white
 
- ##Run with Mode B polygons (mainland-only)
-  python main.py -d cities.json -o images \
+ ##Run with Mode B polygons (this is how public/svgs is built)
+  ./country-shape/download_10m.sh        # once: fetches the detailed Natural Earth maps
+  python main.py -d cities.json -o public/svgs \
   --use-polygons \
-  --countries-file country-shape/ne_110m_admin_0_countries.shp \
-  --countries-iso2-field ISO_A2 \
+  --countries-file country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
   --bg transparent --frame
+  python check_outlines.py public/svgs    # lists any country still missing an outline
 
     Notes:
   --bg transparent keeps the SVG clean for React.
@@ -34,6 +35,11 @@ try:
     import geopandas as gpd
 except ImportError:
     gpd = None
+
+try:
+    from shapely.geometry import box
+except ImportError:
+    box = None
 
 
 def clamp(x, lo, hi):
@@ -230,18 +236,30 @@ def group_top_cities(rows, top_n, require_positive_population=True):
 
 #     return bboxes
 
-def load_mainland_bboxes(countries_file: Path, iso2_field: str):
+def load_mainland_bboxes(countries_files, iso2_field: str):
     """
+    countries_files: one or more polygon files. If a code appears in several,
+    the first file wins, so later files only fill in places the first one lacks
+    (e.g. ne_10m_admin_0_map_units adds Réunion, Martinique, Svalbard...).
+
     Returns:
-      bboxes: { "FI": (min_lon, max_lon, min_lat, max_lat), ... }
-      geoms:  { "FI": shapely Polygon (mainland only), ... }
-    Mode B: for MultiPolygon, keep largest polygon by area.
+      bboxes: { "FI": (min_lon, max_lon, min_lat, max_lat), ... }  (mainland only)
+      geoms:  { "FI": shapely (Multi)Polygon, the whole country, ... }
+    Mode B: the board is framed on the largest polygon by area (the mainland).
     """
     if gpd is None:
         raise ImportError(
             "geopandas is not installed. Install with: pip install geopandas shapely pyproj"
         )
 
+    bboxes = {}
+    geoms = {}
+    for countries_file in countries_files:
+        _load_one_polygon_file(Path(countries_file), iso2_field, bboxes, geoms)
+    return bboxes, geoms
+
+
+def _load_one_polygon_file(countries_file: Path, iso2_field: str, bboxes: dict, geoms: dict):
     gdf = gpd.read_file(countries_file)
 
     if iso2_field not in gdf.columns:
@@ -259,12 +277,10 @@ def load_mainland_bboxes(countries_file: Path, iso2_field: str):
     # For choosing largest polygon by area, compute area in equal-area CRS
     gdf_area = gdf.to_crs("EPSG:6933")
 
-    bboxes = {}
-    geoms = {}
-
     for idx, row in gdf.iterrows():
         iso2 = row[iso2_field]
-        if not iso2 or iso2 == "-99":
+        # Natural Earth uses "-99" (and codes like "CN-TW") when there is no plain ISO2 code
+        if not iso2 or len(str(iso2)) != 2 or str(iso2) in bboxes:
             continue
 
         geom = row.geometry
@@ -293,9 +309,7 @@ def load_mainland_bboxes(countries_file: Path, iso2_field: str):
         iso2 = str(iso2)
 
         bboxes[iso2] = (minx, maxx, miny, maxy)
-        geoms[iso2] = geom_mainland
-
-    return bboxes, geoms
+        geoms[iso2] = geom
 
 
 def _ring_to_path_lonlat(coords):
@@ -308,9 +322,14 @@ def _ring_to_path_lonlat(coords):
     return " ".join(parts)
 
 
-def polygon_to_lonlat_paths(poly):
-    # Exterior only. (Holes can be added later if you want.)
-    return [_ring_to_path_lonlat(list(poly.exterior.coords))]
+def polygon_to_lonlat_paths(geom):
+    # Exterior rings only. (Holes can be added later if you want.)
+    polys = list(geom.geoms) if hasattr(geom, "geoms") else [geom]
+    return [
+        _ring_to_path_lonlat(list(p.exterior.coords))
+        for p in polys
+        if p.geom_type == "Polygon" and not p.is_empty
+    ]
 
 
 def lonlat_path_to_pixel_path(path_lonlat, bbox, size):
@@ -332,6 +351,43 @@ def lonlat_path_to_pixel_path(path_lonlat, bbox, size):
     return " ".join(out)
 
 
+
+
+def shift_west_hemisphere_east(geom):
+    """Move every polygon that lies west of 0° longitude east by 360°."""
+    from shapely.affinity import translate
+    from shapely.geometry import MultiPolygon
+
+    polys = list(geom.geoms) if hasattr(geom, "geoms") else [geom]
+    moved = [translate(p, xoff=360) if p.bounds[2] < 0 else p for p in polys]
+    return MultiPolygon(moved)
+
+
+def widen_frame_for_cities(mainland_bbox, cities, far_factor=5.0):
+    """
+    The board is framed on the country's largest island, but some top cities are
+    on other islands (Copenhagen, Jakarta, Davao, Gaza...). Those used to be pushed
+    to the edge of the board. Widen the frame so every city sits where it really is.
+
+    For scattered island nations (Kiribati, Maldives, Tuvalu...) the cities can be
+    hundreds of "mainlands" away; there the mainland is meaningless, so frame on the
+    cities alone, as before.
+    """
+    min_lon, max_lon, min_lat, max_lat = mainland_bbox
+    lon_span = max(max_lon - min_lon, 1e-9)
+    lat_span = max(max_lat - min_lat, 1e-9)
+
+    def distance_in_spans(c):
+        dx = max(min_lon - c["lon"], c["lon"] - max_lon, 0) / lon_span
+        dy = max(min_lat - c["lat"], c["lat"] - max_lat, 0) / lat_span
+        return max(dx, dy)
+
+    lons = [c["lon"] for c in cities]
+    lats = [c["lat"] for c in cities]
+    if any(distance_in_spans(c) > far_factor for c in cities):
+        return None  # frame on the cities only
+
+    return (min(min_lon, *lons), max(max_lon, *lons), min(min_lat, *lats), max(max_lat, *lats))
 
 
 def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, r_max, use_log,
@@ -357,6 +413,13 @@ def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, 
 
     # ----- OUTLINE LAYER (hidden by default) -----
     if outline_geom is not None:
+        # Draw every island that falls on the board, not just the mainland
+        min_lon, max_lon, min_lat, max_lat = bbox
+        outline_geom = outline_geom.intersection(box(min_lon, min_lat, max_lon, max_lat))
+        # Drop detail smaller than about half a pixel to keep the files small
+        tolerance = max(max_lon - min_lon, max_lat - min_lat) / size / 2
+        outline_geom = outline_geom.simplify(tolerance, preserve_topology=False)
+    if outline_geom is not None and not outline_geom.is_empty:
         lonlat_paths = polygon_to_lonlat_paths(outline_geom)
         px_paths = [lonlat_path_to_pixel_path(p, bbox, size) for p in lonlat_paths]
 
@@ -417,10 +480,12 @@ def main():
     # New polygon options
     parser.add_argument("--use-polygons", action="store_true",
                         help="Use country polygons for extents (Mode B: mainland only)")
-    parser.add_argument("--countries-file", type=str, default=None,
-                        help="Path to countries GeoJSON/Shapefile (Natural Earth admin-0 works well)")
-    parser.add_argument("--countries-iso2-field", type=str, default="ISO_A2",
-                        help="Column name in polygons file that stores ISO2 codes (e.g. ISO_A2)")
+    parser.add_argument("--countries-file", type=str, nargs="+", default=None,
+                        help="One or more countries GeoJSON/Shapefiles (Natural Earth admin-0 works well). "
+                             "Earlier files win; later ones fill gaps.")
+    parser.add_argument("--countries-iso2-field", type=str, default="ISO_A2_EH",
+                        help="Column name in polygons file that stores ISO2 codes. Natural Earth's "
+                             "ISO_A2_EH has real codes for France, Norway, Kosovo and Taiwan; ISO_A2 does not.")
 
     # New background/frame options
     parser.add_argument("--bg", choices=["transparent", "white"], default="transparent",
@@ -459,7 +524,7 @@ def main():
     if args.use_polygons:
         if args.countries_file is None:
             raise ValueError("--use-polygons requires --countries-file")
-        mainland_bboxes, mainland_geoms = load_mainland_bboxes(Path(args.countries_file), args.countries_iso2_field)
+        mainland_bboxes, mainland_geoms = load_mainland_bboxes(args.countries_file, args.countries_iso2_field)
 
     missing_poly = []
 
@@ -477,14 +542,27 @@ def main():
         ).strip().replace(" ", "_")
 
         bbox_override = None
-        if mainland_bboxes is not None:
-            bbox_override = mainland_bboxes.get(cc)
-            if bbox_override is None:
-                missing_poly.append(cc)
-
         outline_geom = None
         if mainland_geoms is not None:
             outline_geom = mainland_geoms.get(cc)
+
+        # Countries whose cities straddle the 180° line (Kiribati) would otherwise
+        # be stretched across the whole world: move the western half east by 360°.
+        crosses_dateline = max(c["lon"] for c in cities) - min(c["lon"] for c in cities) > 180
+        if crosses_dateline:
+            cities = [dict(c, lon=c["lon"] + 360 if c["lon"] < 0 else c["lon"]) for c in cities]
+            if outline_geom is not None:
+                outline_geom = shift_west_hemisphere_east(outline_geom)
+
+        if mainland_bboxes is not None:
+            bbox_override = mainland_bboxes.get(cc)
+            if bbox_override is not None and crosses_dateline and bbox_override[1] < 0:
+                bbox_override = (bbox_override[0] + 360, bbox_override[1] + 360,
+                                 bbox_override[2], bbox_override[3])
+            if bbox_override is None:
+                missing_poly.append(cc)
+            else:
+                bbox_override = widen_frame_for_cities(bbox_override, cities)
 
         out_path = out_dir / f"{safe_name}.svg"
 
