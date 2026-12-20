@@ -81,7 +81,7 @@ button:focus-visible {
   gap: 8px 16px;
   margin-bottom: 16px;
 }
-.top > .muted { flex-basis: 100%; }
+.tagline { flex: 1 1 200px; }
 
 .modes { display: inline-flex; border: 1px solid #8886; border-radius: 10px; overflow: hidden; }
 .modes button { border-radius: 0; padding: 6px 14px; background: transparent; }

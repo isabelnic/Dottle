@@ -203,6 +203,7 @@ export default function App() {
             Practice
           </button>
         </div>
+        <div className="tagline muted">Guess the country from its city locations populations</div>
         <div className="controls">
         {/* Hard mode is for Practice only */}
         {mode === "practice" && (
@@ -227,7 +228,6 @@ export default function App() {
           </button>
         )}
         </div>
-        <div className="muted">Guess the country from its city locations populations</div>
       </header>
 
       {current && (
