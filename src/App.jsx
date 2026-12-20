@@ -41,7 +41,9 @@ const finishedMessage = (round) =>
     ? wonMessage(round.guesses.length)
     : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
 
-function startDaily(manifest, hard) {
+// The daily puzzle is always normal mode: Hard mode is for Practice only
+function startDaily(manifest) {
+  const hard = false;
   const dateKey = todayKey();
   const country = dailyCountry(manifest, dateKey, hard);
   if (!country) return null;
@@ -95,9 +97,9 @@ export default function App() {
       })
       .then((data) => {
         setManifest(data);
-        setRound(mode === "daily" ? startDaily(data, hardMode) : startPractice(data, hardMode));
+        setRound(mode === "daily" ? startDaily(data) : startPractice(data, hardMode));
         if (mode === "daily") {
-          const saved = loadDaily(todayKey(), hardMode);
+          const saved = loadDaily(todayKey(), false);
           if (saved && saved.status !== "playing") setMessage(finishedMessage(saved));
         }
       })
@@ -110,14 +112,14 @@ export default function App() {
   useEffect(() => {
     if (round?.mode === "daily") {
       const { mode: _mode, dateKey, ...progress } = round;
-      saveDaily(dateKey, hardMode, progress);
+      saveDaily(dateKey, false, progress);
     }
-  }, [round, hardMode]);
+  }, [round]);
 
   const switchTo = (nextMode, hard) => {
     setMode(nextMode);
     localStorage.setItem("dottle-mode", nextMode);
-    const next = nextMode === "daily" ? startDaily(manifest, hard) : startPractice(manifest, hard);
+    const next = nextMode === "daily" ? startDaily(manifest) : startPractice(manifest, hard);
     setRound(next);
     setGuess("");
     setMessage(next && next.status !== "playing" ? finishedMessage(next) : "");
@@ -131,6 +133,14 @@ export default function App() {
   const hasFewCities = (current?.topCities?.length ?? 0) <= FEW_CITIES;
   const revealScale = reached(CLUE_AT.scaleBar) || round?.status === "won";
   const revealOutline = hasFewCities || reached(CLUE_AT.outline) || round?.status === "won";
+
+  // Ends the round and shows the answer and every clue
+  const giveUp = () => {
+    if (!current || isOver || round.mode !== "practice") return;
+    setRound({ ...round, status: "lost", gaveUp: true });
+    setGuess("");
+    setMessage(`🏳️ You gave up. The answer was: ${current.answer}`);
+  };
 
   const submitGuess = (e) => {
     e.preventDefault();
@@ -168,12 +178,13 @@ export default function App() {
 
     if (status === "won") setMessage(wonMessage(round.guesses.length + 1));
     else if (status === "lost") setMessage(`❌ Out of guesses. The answer was: ${current.answer}`);
-    else setMessage("❌ Wrong. Try again.");
+    else setMessage("❌ Wrong");
   };
 
   return (
     <div className="app">
       <header className="top">
+        <div className="title-row">
         <h1 aria-label="Dottle">
           D<Splash />ttle
         </h1>
@@ -193,6 +204,11 @@ export default function App() {
             Practice
           </button>
         </div>
+        <div className="tagline muted">Guess the country from its city locations populations</div>
+        </div>
+        <div className="controls">
+        {/* Hard mode is for Practice only */}
+        {mode === "practice" && (
         <label className="hard-toggle">
           <input
             type="checkbox"
@@ -201,12 +217,30 @@ export default function App() {
               const on = e.target.checked;
               setHardMode(on);
               localStorage.setItem("dottle-hard-mode", on ? "1" : "0");
-              switchTo(mode, on); // the new mode has its own puzzle
+              switchTo("practice", on); // start a round in the new mode
             }}
           />
-          Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
+          Hard mode: <span className="muted">adds crown dependencies, overseas territories, etc.</span>
         </label>
-        <div className="muted">Guess the country from its city locations populations</div>
+        )}
+        {/* Give up (Practice only: the daily puzzle has to be played out)
+            and how the round is going, just above the map */}
+        {current && (
+          <div className="status-row">
+            {!isOver && round.mode === "practice" && (
+              <button type="button" className="give-up" onClick={giveUp}>
+                🏳️ Give up
+              </button>
+            )}
+            <div className="status">
+              {message && <span>{message}</span>}
+              <span className="muted">
+                {wrongCount} of {MAX_WRONG}
+              </span>
+            </div>
+          </div>
+        )}
+        </div>
       </header>
 
       {current && (
@@ -234,19 +268,14 @@ export default function App() {
               <button type="submit" disabled={isOver}>
                 Guess
               </button>
-              {round.mode === "practice" && (
+              {/* No Skip: once a practice round is over, Next starts another */}
+              {round.mode === "practice" && isOver && (
                 <button type="button" onClick={() => switchTo("practice", hardMode)}>
-                  {isOver ? "Next" : "Skip"}
+                  Next
                 </button>
               )}
             </form>
 
-            <div style={{ marginTop: 10 }}>
-              <div>{message}</div>
-              <div className="muted">
-                Wrong guesses: {wrongCount} of {MAX_WRONG}
-              </div>
-            </div>
 
             <GuessList guesses={round.guesses} />
           </div>
@@ -269,6 +298,12 @@ export default function App() {
       )}
 
       {!current && <div>Loading…</div>}
+
+      <footer className="credits muted small">
+        Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and{" "}
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>. City data from{" "}
+        <a href="https://www.geonames.org/">GeoNames</a>.
+      </footer>
     </div>
   );
 }

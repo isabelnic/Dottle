@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 470.81 435.97 L 469.92 432.80 L 470.11 427.23 L 471.15 429.24 L 471.27 432.90 L 472.80 436.21 L 468.90 439.43 L 470.81 435.97 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 347.40 368.58 L 349.97 362.22 L 348.47 368.73 L 347.40 368.58 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 42.83 101.98 L 42.76 102.91 L 41.55 104.00 L 42.83 101.98 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 193.49 74.92 L 196.38 75.87 L 196.33 76.50 L 194.51 76.84 L 193.49 74.92 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 13.46 10.67 L 14.15 10.42 L 15.71 11.87 L 16.91 14.80 L 13.46 10.67 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 390.76 276.48 L 394.60 279.67 L 394.65 283.16 L 390.76 276.48 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 466.53 438.77 L 470.06 434.90 L 467.98 427.20 L 470.62 435.76 L 466.53 438.77 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 454.74 450.39 L 455.40 447.65 L 454.88 450.20 L 455.54 451.91 L 454.74 450.39 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 390.62 278.10 L 390.98 277.23 L 390.91 278.11 L 391.73 277.44 L 393.23 279.15 L 392.73 280.57 L 393.38 281.94 L 394.23 281.42 L 393.60 280.23 L 395.43 281.04 L 394.88 282.77 L 393.34 283.16 L 390.62 278.10 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 355.93 354.98 L 356.30 352.48 L 357.19 354.04 L 355.93 354.98 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 347.44 367.72 L 348.53 367.04 L 349.35 365.23 L 348.67 368.99 L 347.44 367.72 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 337.72 362.79 L 338.30 362.34 L 338.60 363.27 L 337.72 362.79 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 193.21 75.26 L 196.16 74.92 L 196.56 75.95 L 194.32 76.41 L 193.21 75.26 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 42.38 102.64 L 43.56 100.35 L 44.44 101.81 L 43.52 104.35 L 42.38 102.64 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 12.58 10.23 L 14.44 11.74 L 14.01 9.18 L 16.14 14.59 L 12.58 10.23 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 4.89 6.15 L 6.21 6.22 L 7.61 7.50 L 4.89 6.15 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="193.80" cy="75.24" r="7.36" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="393.31" cy="281.42" r="7.66" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="42.67" cy="102.25" r="7.75" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="164.96" cy="245.27" r="9.23" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="338.52" cy="362.34" r="10.67" fill="#111111" fill-opacity="0.6"/>
-      <text x="469.33" y="436.76" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="193.69" cy="75.53" r="7.36" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="393.17" cy="282.00" r="7.66" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="42.67" cy="102.34" r="7.75" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="165.71" cy="245.45" r="9.23" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="338.12" cy="361.96" r="10.67" fill="#111111" fill-opacity="0.6"/>
+      <text x="469.33" y="436.47" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="146.5" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 150.5 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="146.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 150.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">100 km</text>
   </g>
 </svg>

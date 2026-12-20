@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 225.79 469.14 L 227.22 469.60 L 226.06 470.46 L 225.27 469.80 L 225.79 469.14 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 315.48 159.36 L 315.53 160.49 L 313.94 160.91 L 315.48 159.36 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 198.76 42.86 L 197.25 43.27 L 197.47 42.03 L 198.76 42.86 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 225.08 470.08 L 225.58 469.27 L 226.88 469.93 L 225.98 470.83 L 225.08 470.08 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 313.83 160.81 L 315.02 159.45 L 315.93 160.11 L 314.41 161.25 L 313.83 160.81 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 197.67 42.09 L 198.77 42.96 L 197.42 43.61 L 197.67 42.09 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="225.68" cy="469.33" r="17.65" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="197.20" cy="42.67" r="24.06" fill="#111111" fill-opacity="0.6"/>
-      <text x="314.80" y="159.89" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="225.60" cy="469.33" r="17.65" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="197.19" cy="42.67" r="24.06" fill="#111111" fill-opacity="0.6"/>
+      <text x="314.81" y="159.95" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
     <rect x="10" y="468" width="143.5" height="36" rx="4" fill="white" fill-opacity="0.8"/>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 349.34 51.99 L 355.40 63.07 L 419.40 241.04 L 445.02 293.11 L 413.52 304.96 L 392.96 324.20 L 352.64 372.77 L 258.80 438.05 L 241.72 429.11 L 223.72 436.69 L 183.23 469.33 L 176.16 446.02 L 158.25 435.53 L 133.19 434.17 L 104.72 438.05 L 111.88 430.28 L 117.67 421.73 L 124.83 413.38 L 136.95 405.41 L 126.48 365.78 L 121.52 355.09 L 66.98 337.02 L 73.13 294.28 L 121.52 218.11 L 117.67 204.51 L 109.49 191.88 L 103.16 178.48 L 104.72 160.99 L 112.52 148.56 L 121.25 146.22 L 131.53 145.25 L 144.66 135.93 L 190.21 45.19 L 262.66 42.67 L 349.34 51.99 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 82.25 300.57 L 133.95 260.34 L 146.87 228.19 L 136.62 160.33 L 172.10 123.76 L 191.48 84.39 L 219.09 60.14 L 283.69 42.67 L 344.89 54.78 L 366.82 68.18 L 393.27 163.42 L 392.06 196.52 L 429.85 276.85 L 385.58 347.93 L 318.65 409.93 L 294.46 449.97 L 222.79 469.33 L 182.16 435.69 L 136.68 427.44 L 155.34 407.93 L 155.30 380.72 L 82.25 300.57 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="136.62" y="254.90" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="141.98" y="253.87" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="119.2" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 123.2 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="106.5" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 110.5 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">5 km</text>
   </g>
 </svg>

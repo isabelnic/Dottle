@@ -5,8 +5,8 @@
 ## How to play
 
 - **Daily:** everyone gets the same country each day, and a new one starts at midnight in your own time zone. Your progress is saved in the browser, so a refresh doesn't lose it.
-- **Practice:** a random country each round, with a Skip button.
-- **Hard mode:** also includes territories such as Bermuda, Greenland and Réunion. Normal games only use independent countries.
+- **Practice:** a random country each round, with a Give up button and Next to start another.
+- **Hard mode (Practice only):** also includes crown dependencies and overseas territories such as Bermuda, Jersey and Réunion. The daily puzzle and normal Practice only use independent countries.
 
 You have 12 guesses. Each guess must be a country from the list, and each wrong one shows how far away it is and which way to go.
 
@@ -42,13 +42,15 @@ The boards in `public/svgs/` are made from `cities.json` with Python (needs `geo
 ```
 ./country-shape/download_10m.sh
 python3 main.py -d cities.json -o public/svgs --use-polygons \
-  --countries-file country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
+  --countries-file country-shape/osm_small_outlines.geojson country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
   --bg transparent --frame
 python3 make_manifest.py -c cities.json -s public/svgs -o public/svgs/manifest.json --only-with-svg
 python3 check_outlines.py public/svgs
 ```
 
-Country names and alternative names are in `country_names.py`, and the rules for which cities appear are in `city_filter.py`. Flags are from [flag-icons](https://github.com/lipis/flag-icons) (MIT).
+Tiny places (under about 1,000 km², like Vatican City and Monaco) use OpenStreetMap outlines from `country-shape/osm_small_outlines.geojson`, because Natural Earth's are too rough at that size. `country-shape/build_osm_small.py` explains how to rebuild that file.
+
+Country names and alternative names are in `country_names.py`, and the rules for which cities appear are in `city_filter.py`. Flags are from [flag-icons](https://github.com/lipis/flag-icons) (MIT). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) and [Natural Earth](https://www.naturalearthdata.com/).
 
 Inspired by my love for [this particular](https://worldle.teuteuf.fr/) version of the -le games.
 

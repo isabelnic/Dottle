@@ -1,11 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 254.56 469.74 L 254.09 468.90 L 254.72 468.07 L 254.56 469.74 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 247.40 471.69 L 246.04 469.60 L 245.83 468.54 L 246.62 468.15 L 247.40 471.69 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 273.95 314.93 L 272.61 315.78 L 272.94 314.91 L 273.95 314.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 272.10 193.71 L 271.27 196.76 L 269.71 197.97 L 265.18 196.68 L 269.78 196.59 L 270.99 194.04 L 272.10 193.71 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 238.14 183.15 L 237.42 182.61 L 238.20 182.23 L 238.14 183.15 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 272.01 314.47 L 273.96 313.64 L 272.24 315.18 L 272.01 314.47 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 270.29 328.19 L 271.38 324.19 L 272.08 325.32 L 270.90 328.80 L 270.29 328.19 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 270.75 195.16 L 271.05 196.09 L 270.67 197.22 L 270.75 195.16 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 271.29 195.35 L 271.46 194.00 L 271.91 193.47 L 271.29 195.35 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 266.14 152.81 L 267.38 152.22 L 266.58 153.22 L 266.14 152.81 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 265.10 418.97 L 266.04 418.84 L 264.91 420.10 L 265.10 418.97 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 264.02 451.25 L 264.47 450.96 L 265.66 452.81 L 264.02 451.25 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 253.15 468.29 L 254.24 468.19 L 253.49 469.83 L 253.15 468.29 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 253.23 43.23 L 253.93 42.65 L 253.72 40.59 L 254.00 43.24 L 253.23 43.23 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 252.61 38.40 L 253.26 38.66 L 252.78 39.75 L 252.61 38.40 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 251.90 46.94 L 253.03 46.40 L 252.50 47.23 L 251.90 46.94 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 244.99 468.43 L 245.76 468.10 L 245.29 468.87 L 246.80 472.24 L 244.99 468.43 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 243.27 60.49 L 243.90 60.57 L 243.73 61.25 L 243.27 60.49 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 240.23 157.22 L 241.08 157.34 L 240.39 158.10 L 240.23 157.22 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 239.90 407.06 L 240.58 406.82 L 240.57 407.74 L 239.90 407.06 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
       <circle cx="265.28" cy="391.89" r="6.03" fill="#111111" fill-opacity="0.6"/>

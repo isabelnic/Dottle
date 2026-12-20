@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 483.10 381.02 L 487.96 385.23 L 489.87 391.32 L 488.98 391.49 L 483.10 381.02 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 47.16 112.92 L 50.81 115.85 L 53.72 119.51 L 54.95 123.55 L 53.52 127.65 L 52.70 120.45 L 47.16 112.92 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 47.99 109.96 L 49.39 109.29 L 58.49 117.17 L 58.67 123.42 L 56.52 123.32 L 58.13 122.34 L 57.67 117.57 L 53.32 115.28 L 48.89 109.72 L 47.99 109.96 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 40.27 109.39 L 44.63 109.22 L 44.19 110.26 L 41.65 109.47 L 41.91 113.56 L 40.27 109.39 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="469.33" cy="399.46" r="13.49" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="267.19" cy="336.60" r="23.64" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="42.67" cy="112.54" r="26.00" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="469.33" cy="399.62" r="13.49" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="266.76" cy="336.62" r="23.64" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="42.67" cy="112.38" r="26.00" fill="#111111" fill-opacity="0.6"/>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="73.1" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 77.1 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="10" y="468" width="73.3" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 77.3 V 488" fill="none" stroke="#333333" stroke-width="2"/>
     <text x="16" y="484">20 km</text>
   </g>
 </svg>
