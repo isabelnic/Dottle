@@ -39,9 +39,7 @@ const wonMessage = (guessCount) =>
 const finishedMessage = (round) =>
   round.status === "won"
     ? wonMessage(round.guesses.length)
-    : round.gaveUp
-      ? "🏳️ You gave up on today's puzzle. Come back tomorrow, or try Practice."
-      : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
+    : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
 
 function startDaily(manifest, hard) {
   const dateKey = todayKey();
@@ -136,7 +134,7 @@ export default function App() {
 
   // Ends the round and shows the answer and every clue
   const giveUp = () => {
-    if (!current || isOver) return;
+    if (!current || isOver || round.mode !== "practice") return;
     setRound({ ...round, status: "lost", gaveUp: true });
     setGuess("");
     setMessage(`🏳️ You gave up. The answer was: ${current.answer}`);
@@ -217,7 +215,8 @@ export default function App() {
           />
           Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
         </label>
-        {current && !isOver && (
+        {/* Practice only: the daily puzzle has to be played out */}
+        {current && !isOver && round.mode === "practice" && (
           <button type="button" className="give-up" onClick={giveUp}>
             🏳️ Give up
           </button>
