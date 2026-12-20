@@ -5,7 +5,7 @@
     <path d="M 175.18 342.29 L 182.81 352.88 L 196.68 362.29 L 191.83 369.35 L 176.56 365.82 L 159.91 369.35 L 143.26 366.99 L 138.41 350.52 L 143.96 344.64 L 159.22 350.52 L 175.18 342.29 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="226.97" cy="327.23" r="18.55" fill="#111111"/>
-      <circle cx="414.87" cy="63.88" r="26.00" fill="#111111"/>
+      <circle cx="414.87" cy="63.88" r="26.00" fill="#111111" fill-opacity="0.6"/>
+      <text x="226.97" y="327.23" font-size="40.8" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

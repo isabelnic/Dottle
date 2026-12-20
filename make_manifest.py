@@ -51,7 +51,8 @@ def build_manifest(rows, top_n: int):
 
         countries.setdefault(iso2, {"answer": country_name, "cities": []})
         countries[iso2]["cities"].append(
-            {"name": name, "population": pop, "dem": dem, "lat": lat, "lon": lon}
+            {"name": name, "population": pop, "dem": dem, "lat": lat, "lon": lon,
+             "capital": row.get("feature_code") == "PPLC"}
         )
 
     manifest = []
@@ -62,7 +63,13 @@ def build_manifest(rows, top_n: int):
         # If you want to exclude pop<=0 here, do it:
         cities = [c for c in cities if c["population"] and c["population"] > 0]
 
-        chosen = cities[:top_n] if len(cities) > top_n else cities
+        # Same rule as main.py: top N plus the capital if it isn't already in
+        chosen = [dict(c) for c in cities[:top_n]]
+        capital = next((c for c in cities if c["capital"]), None)
+        for c in chosen:
+            c["capital"] = capital is not None and c["name"] == capital["name"] and c["lon"] == capital["lon"]
+        if capital is not None and not any(c["capital"] for c in chosen):
+            chosen.append(dict(capital))
         if not chosen:
             continue
 

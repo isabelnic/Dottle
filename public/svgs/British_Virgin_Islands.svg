@@ -5,6 +5,6 @@
     <path d="M 13.69 67.93 L 20.81 111.19 L 7.61 140.03 L 0.00 137.16 L 0.00 43.80 L 8.76 46.67 L 13.69 67.93 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="244.53" cy="205.89" r="26.00" fill="#111111"/>
+      <text x="244.53" y="205.89" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

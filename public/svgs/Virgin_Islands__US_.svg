@@ -6,9 +6,9 @@
     <path d="M 102.26 66.91 L 65.88 59.59 L 52.83 55.19 L 42.51 44.19 L 37.70 50.06 L 26.71 46.02 L 0.00 48.40 L 0.00 21.78 L 20.49 22.18 L 37.75 28.80 L 48.05 26.97 L 29.39 19.23 L 20.46 13.73 L 45.19 17.76 L 129.67 43.81 L 146.80 58.47 L 133.78 59.57 L 123.55 57.75 L 110.54 60.32 L 102.26 66.91 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="301.36" cy="427.88" r="6.61" fill="#111111"/>
-      <circle cx="200.04" cy="49.50" r="7.59" fill="#111111"/>
-      <circle cx="42.67" cy="42.67" r="17.09" fill="#111111"/>
-      <circle cx="253.78" cy="440.37" r="26.00" fill="#111111"/>
+      <circle cx="301.36" cy="427.88" r="6.61" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="200.04" cy="49.50" r="7.59" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="253.78" cy="440.37" r="26.00" fill="#111111" fill-opacity="0.6"/>
+      <text x="42.67" y="42.67" font-size="37.6" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

@@ -40,15 +40,15 @@
     <path d="M 135.70 204.75 L 134.16 205.50 L 132.66 201.92 L 135.70 204.75 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="370.30" cy="400.46" r="9.16" fill="#111111"/>
-      <circle cx="358.17" cy="326.40" r="9.36" fill="#111111"/>
-      <circle cx="144.14" cy="64.64" r="9.48" fill="#111111"/>
-      <circle cx="144.83" cy="58.33" r="9.78" fill="#111111"/>
-      <circle cx="239.30" cy="144.20" r="10.17" fill="#111111"/>
-      <circle cx="426.88" cy="429.42" r="10.52" fill="#111111"/>
-      <circle cx="385.31" cy="335.78" r="11.22" fill="#111111"/>
-      <circle cx="320.07" cy="273.56" r="11.62" fill="#111111"/>
-      <circle cx="402.52" cy="445.00" r="14.16" fill="#111111"/>
-      <circle cx="143.91" cy="52.67" r="26.00" fill="#111111"/>
+      <circle cx="370.30" cy="400.46" r="9.16" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="358.17" cy="326.40" r="9.36" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="144.14" cy="64.64" r="9.48" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="144.83" cy="58.33" r="9.78" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="239.30" cy="144.20" r="10.17" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="426.88" cy="429.42" r="10.52" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="385.31" cy="335.78" r="11.22" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="320.07" cy="273.56" r="11.62" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="402.52" cy="445.00" r="14.16" fill="#111111" fill-opacity="0.6"/>
+      <text x="143.91" y="52.67" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

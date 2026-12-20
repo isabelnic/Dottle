@@ -120,12 +120,36 @@ def svg_header(size, bg="transparent", frame=False, frame_color="#DDDDDD", frame
     return "".join(parts)
 
 
-def svg_circle(x, y, r, fill="#111111"):
-    return f'  <circle cx="{x:.2f}" cy="{y:.2f}" r="{r:.2f}" fill="{fill}"/>\n'
+def svg_circle(x, y, r, fill="#111111", opacity=0.6):
+    # Semi-transparent so overlapping cities stay visible
+    return f'  <circle cx="{x:.2f}" cy="{y:.2f}" r="{r:.2f}" fill="{fill}" fill-opacity="{opacity}"/>\n'
+
+
+def svg_crown(x, y, r):
+    # The capital is drawn as a crown emoji, about as wide as its dot would be
+    font_size = max(2.2 * r, 22)
+    return (f'  <text x="{x:.2f}" y="{y:.2f}" font-size="{font_size:.1f}" '
+            f'text-anchor="middle" dominant-baseline="central">\U0001F451</text>\n')
 
 
 def svg_footer():
     return "</svg>\n"
+
+
+def with_capital(cities_by_pop, top_n):
+    """
+    Top N cities by population, always including the capital (marked with a crown).
+    If the capital isn't in the top N (Canberra, Washington, Ottawa...), it is added
+    as an extra city. Only the largest "PPLC" city counts as the capital.
+    Keep in sync with make_manifest.py.
+    """
+    chosen = [dict(c) for c in cities_by_pop[:top_n]]
+    capital = next((c for c in cities_by_pop if c.get("capital")), None)
+    for c in chosen:
+        c["capital"] = capital is not None and c["name"] == capital["name"] and c["lon"] == capital["lon"]
+    if capital is not None and not any(c["capital"] for c in chosen):
+        chosen.append(dict(capital))
+    return chosen
 
 
 def group_top_cities(rows, top_n, require_positive_population=True):
@@ -152,7 +176,8 @@ def group_top_cities(rows, top_n, require_positive_population=True):
 
         countries.setdefault(cc, {"country_name": country_name, "cities": []})
         countries[cc]["cities"].append(
-            {"name": name, "lon": lon, "lat": lat, "population": pop}
+            {"name": name, "lon": lon, "lat": lat, "population": pop,
+             "capital": row.get("feature_code") == "PPLC"}
         )
 
     top = {}
@@ -160,7 +185,7 @@ def group_top_cities(rows, top_n, require_positive_population=True):
     for cc, block in countries.items():
         cities = block["cities"]
         cities.sort(key=lambda d: d["population"], reverse=True)
-        chosen = cities[:top_n] if len(cities) > top_n else cities
+        chosen = with_capital(cities, top_n)
         top[cc] = {"country_name": block["country_name"], "cities": chosen}
         if len(chosen) < top_n:
             insufficient[cc] = len(chosen)
@@ -431,16 +456,22 @@ def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, 
     # ----- DOTS LAYER -----
     pieces.append('  <g id="dots">\n')
 
-    order = sorted(range(len(cities)), key=lambda i: norms[i])
+    # Small dots first, big last; the capital's crown goes on top of everything
+    order = sorted(range(len(cities)), key=lambda i: (bool(cities[i].get("capital")), norms[i]))
     for i in order:
         c = cities[i]
         x, y = lonlat_to_xy(c["lon"], c["lat"], bbox, size)
         r = radius_from_norm(norms[i], r_min, r_max)
 
-        x = clamp(x, r, size - r)
-        y = clamp(y, r, size - r)
-
-        pieces.append("    " + svg_circle(x, y, r))
+        if c.get("capital"):
+            half = max(2.2 * r, 22) / 2
+            x = clamp(x, half, size - half)
+            y = clamp(y, half, size - half)
+            pieces.append("    " + svg_crown(x, y, r))
+        else:
+            x = clamp(x, r, size - r)
+            y = clamp(y, r, size - r)
+            pieces.append("    " + svg_circle(x, y, r))
 
     pieces.append("  </g>\n")
     pieces.append(svg_footer())
