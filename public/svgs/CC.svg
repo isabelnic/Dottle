@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 469.33 410.75 L 253.82 469.33 L 123.21 362.91 L 59.36 189.12 L 42.67 42.67 L 103.62 42.67 L 103.62 101.25 L 116.68 150.07 L 164.57 246.72 L 129.74 312.14 L 173.28 375.60 L 275.59 406.36 L 413.46 373.65 L 469.33 410.75 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 396.30 410.75 L 254.57 469.33 L 168.67 362.91 L 126.67 189.12 L 115.70 42.67 L 155.78 42.67 L 155.78 101.25 L 164.37 150.07 L 195.87 246.72 L 172.96 312.14 L 201.60 375.60 L 268.88 406.36 L 359.56 373.65 L 396.30 410.75 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 508.45 407.82 L 512.00 407.62 L 512.00 424.95 L 508.45 407.82 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="97.05" y="224.96" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="151.46" y="224.96" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
-    <rect x="10" y="468" width="93.9" height="36" rx="4" fill="white" fill-opacity="0.8"/>
-    <path d="M 16 488 V 494 H 97.9 V 488" fill="none" stroke="#333333" stroke-width="2"/>
-    <text x="16" y="484">1 km</text>
+    <rect x="10" y="468" width="119.8" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 123.8 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <text x="16" y="484">2 km</text>
   </g>
 </svg>

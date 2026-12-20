@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 135.11 392.76 L 76.62 257.29 L 42.67 121.82 L 49.55 42.67 L 98.64 79.85 L 469.33 166.36 L 428.27 265.76 L 365.19 376.20 L 287.89 457.92 L 203.24 469.33 L 135.11 392.76 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 135.11 345.56 L 76.62 256.84 L 42.67 168.13 L 49.55 116.30 L 98.64 140.65 L 469.33 197.30 L 428.27 262.39 L 365.19 334.71 L 287.89 388.23 L 203.24 395.70 L 135.11 345.56 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <text x="141.66" y="340.91" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <text x="141.66" y="311.60" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
     <rect x="10" y="468" width="118.4" height="36" rx="4" fill="white" fill-opacity="0.8"/>

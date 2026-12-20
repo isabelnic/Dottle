@@ -69,6 +69,32 @@ def lonlat_to_xy(lon, lat, bbox, size):
     return x, y
 
 
+# How much each board used to be stretched (filled in by make_country_svg,
+# handy for checking which countries were most distorted)
+STRETCH = {}
+
+
+def keep_true_proportions(bbox):
+    """
+    Grow the shorter side of the frame so the board keeps the country's real
+    shape instead of being stretched to fill the square.
+
+    A degree of longitude gets shorter away from the equator (by cos(latitude)),
+    so widths are measured in "equator degrees" before comparing them to heights.
+    """
+    min_lon, max_lon, min_lat, max_lat = bbox
+    k = max(math.cos(math.radians((min_lat + max_lat) / 2)), 0.05)
+    width = (max_lon - min_lon) * k
+    height = max_lat - min_lat
+    if width > height:
+        mid = (min_lat + max_lat) / 2
+        min_lat, max_lat = mid - width / 2, mid + width / 2
+    else:
+        mid = (min_lon + max_lon) / 2
+        min_lon, max_lon = mid - height / k / 2, mid + height / k / 2
+    return (min_lon, max_lon, min_lat, max_lat)
+
+
 def compute_bbox(lons, lats, padding_frac):
     min_lon = min(lons)
     max_lon = max(lons)
@@ -419,6 +445,12 @@ def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, 
         pad_lon = lon_span * padding_frac
         pad_lat = lat_span * padding_frac
         bbox = (min_lon - pad_lon, max_lon + pad_lon, min_lat - pad_lat, max_lat + pad_lat)
+
+    min_lon, max_lon, min_lat, max_lat = bbox
+    k = max(math.cos(math.radians((min_lat + max_lat) / 2)), 0.05)
+    ratio = (max_lon - min_lon) * k / max(max_lat - min_lat, 1e-9)
+    STRETCH[country_code] = max(ratio, 1 / ratio)
+    bbox = keep_true_proportions(bbox)
 
     norms = normalize_pops(pops, use_log=use_log)
     pieces = [svg_header(size, bg=bg, frame=frame)]

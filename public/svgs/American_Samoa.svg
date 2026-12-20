@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 125.29 99.91 L 128.21 118.12 L 127.81 155.53 L 122.72 176.20 L 103.88 185.06 L 98.38 198.85 L 90.51 252.01 L 78.13 405.10 L 69.43 469.33 L 67.22 446.44 L 53.94 364.24 L 45.40 324.37 L 42.67 302.22 L 56.47 226.91 L 61.68 217.55 L 72.92 219.52 L 78.22 210.91 L 85.69 124.03 L 97.68 99.41 L 111.09 106.06 L 120.51 137.07 L 125.29 99.91 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 492.14 33.70 L 493.41 78.00 L 491.14 109.26 L 486.92 93.51 L 484.35 118.61 L 481.73 129.69 L 478.88 128.46 L 475.68 114.18 L 474.54 140.76 L 472.63 154.55 L 469.95 157.99 L 466.62 155.53 L 464.52 88.59 L 462.74 65.45 L 460.19 52.16 L 465.09 19.67 L 471.92 8.35 L 485.72 11.30 L 492.14 33.70 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 125.29 238.74 L 128.21 240.76 L 127.81 244.89 L 122.72 247.18 L 103.88 248.16 L 98.38 249.68 L 90.51 255.56 L 78.13 272.48 L 69.43 279.59 L 67.22 277.06 L 53.94 267.97 L 45.40 263.56 L 42.67 261.11 L 56.47 252.78 L 61.68 251.75 L 72.92 251.97 L 78.22 251.01 L 85.69 241.41 L 97.68 238.69 L 111.09 239.42 L 120.51 242.85 L 125.29 238.74 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 492.14 231.42 L 493.41 236.32 L 491.14 239.78 L 486.92 238.03 L 484.35 240.81 L 481.73 242.03 L 478.88 241.90 L 475.68 240.32 L 474.54 243.26 L 472.63 244.78 L 469.95 245.16 L 466.62 244.89 L 464.52 237.49 L 462.74 234.93 L 460.19 233.46 L 465.09 229.87 L 471.92 228.62 L 485.72 228.95 L 492.14 231.42 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 419.53 210.85 L 422.76 210.77 L 430.07 213.49 L 422.12 217.54 L 419.01 217.14 L 416.91 212.78 L 419.53 210.85 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
-      <circle cx="469.33" cy="42.67" r="8.61" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="60.00" cy="390.87" r="9.57" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="74.21" cy="312.35" r="9.95" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="72.89" cy="402.50" r="10.48" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="88.43" cy="190.53" r="11.67" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="96.89" cy="171.20" r="12.31" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="70.79" cy="341.74" r="14.66" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="57.65" cy="376.19" r="16.24" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="78.71" cy="351.81" r="22.00" fill="#111111" fill-opacity="0.6"/>
-      <text x="84.38" y="177.10" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+      <circle cx="469.33" cy="232.41" r="8.61" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="60.00" cy="270.91" r="9.57" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="74.21" cy="262.23" r="9.95" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="72.89" cy="272.20" r="10.48" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="88.43" cy="248.76" r="11.67" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="96.89" cy="246.62" r="12.31" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="70.79" cy="265.48" r="14.66" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="57.65" cy="269.29" r="16.24" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="78.71" cy="266.59" r="22.00" fill="#111111" fill-opacity="0.6"/>
+      <text x="84.38" y="247.28" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
   <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
     <rect x="10" y="468" width="72.1" height="36" rx="4" fill="white" fill-opacity="0.8"/>
