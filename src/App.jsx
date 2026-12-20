@@ -4,7 +4,7 @@ import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
 import { normalizeName, namesFor } from "./names";
-import { distanceKm, bearingDeg, directionArrow, proximityPercent } from "./geo";
+import { distanceKm, bearingDeg, directionArrow } from "./geo";
 
 
 const MAX_WRONG_BEFORE_POPULATIONS = 2;
@@ -26,7 +26,7 @@ export default function App() {
   const [wrongCount, setWrongCount] = useState(0);
   const [message, setMessage] = useState("");
   const [isRevealed, setIsRevealed] = useState(false);
-  // Past guesses this round: { id, name, km, arrow, percent, correct }
+  // Past guesses this round: { id, name, km, arrow, correct }
   const [guesses, setGuesses] = useState([]);
 
   const revealCity3 = wrongCount >= MAX_WRONG_BEFORE_CITY_3;
@@ -35,7 +35,11 @@ export default function App() {
 
   const revealFlag = wrongCount >= MAX_WRONG_BEFORE_FLAG;
   const hasFailed = wrongCount >= MAX_WRONG;
-  const revealOutline = wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
+  // With only one or two dots there's nothing to reason about, so those
+  // places (Vatican City, Monaco, Bermuda...) show their outline from the start
+  const FEW_CITIES = 2;
+  const hasFewCities = (current?.topCities?.length ?? 0) <= FEW_CITIES;
+  const revealOutline = hasFewCities || wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
 
   const countryOptions = useMemo(() => {
     // Each option is shown by its main name but can be found by any alias.
@@ -117,7 +121,6 @@ export default function App() {
         name: guessed.answer,
         km: Math.round(km),
         arrow: isCorrect ? "🎉" : directionArrow(bearingDeg(guessed.centre, current.centre)),
-        percent: isCorrect ? 100 : proximityPercent(km),
         correct: isCorrect,
       },
     ]);
@@ -150,6 +153,11 @@ export default function App() {
           {/* LEFT: board + inputs */}
           <div>
           <SvgBoard src={svgSrc} revealOutline={revealOutline} />
+          {hasFewCities && (
+            <div style={{ marginTop: 6, fontSize: 13, opacity: 0.7 }}>
+              Only {current.topCities.length === 1 ? "one city" : "two cities"} here, so the outline is shown from the start.
+            </div>
+          )}
 
           <form
             onSubmit={submitGuess}
