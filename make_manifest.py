@@ -2,6 +2,8 @@ import json
 import argparse
 from pathlib import Path
 
+from country_names import DISPLAY_NAMES, ALIASES
+
 
 def safe_int(x):
     try:
@@ -25,7 +27,7 @@ def sanitize_filename(country_name: str) -> str:
     return safe_name
 
 
-def build_manifest(rows, top_n: int):
+def build_manifest(rows, top_n: int, flags_dir: Path = Path("public/flags")):
     countries = {}
 
     for row in rows:
@@ -49,7 +51,8 @@ def build_manifest(rows, top_n: int):
 
         countries.setdefault(iso2, {"answer": country_name, "cities": []})
         countries[iso2]["cities"].append(
-            {"name": name, "population": pop, "dem": dem, "lat": lat, "lon": lon}
+            {"name": name, "population": pop, "dem": dem, "lat": lat, "lon": lon,
+             "capital": row.get("feature_code") == "PPLC"}
         )
 
     manifest = []
@@ -60,19 +63,34 @@ def build_manifest(rows, top_n: int):
         # If you want to exclude pop<=0 here, do it:
         cities = [c for c in cities if c["population"] and c["population"] > 0]
 
-        chosen = cities[:top_n] if len(cities) > top_n else cities
+        # Same rule as main.py: top N plus the capital if it isn't already in
+        chosen = [dict(c) for c in cities[:top_n]]
+        capital = next((c for c in cities if c["capital"]), None)
+        for c in chosen:
+            c["capital"] = capital is not None and c["name"] == capital["name"] and c["lon"] == capital["lon"]
+        if capital is not None and not any(c["capital"] for c in chosen):
+            chosen.append(dict(capital))
         if not chosen:
             continue
 
-        answer = block["answer"]
-        safe_name = sanitize_filename(answer)
-        file_name = f"{safe_name}.svg"
+        # The SVG file name comes from the raw name in cities.json (that is what
+        # main.py uses), while the answer shown to players can be overridden.
+        raw_name = block["answer"]
+        file_name = f"{sanitize_filename(raw_name)}.svg"
+        answer = DISPLAY_NAMES.get(iso2, raw_name)
+
+        aliases = list(ALIASES.get(iso2, []))
+        if raw_name != answer and raw_name != iso2 and raw_name not in aliases:
+            aliases.append(raw_name)
 
         manifest.append(
             {
                 "id": iso2,
                 "answer": answer,
+                "aliases": aliases,
                 "file": file_name,
+                # Flags are from the flag-icons package (MIT), copied into public/flags
+                "flagUrl": f"/flags/{iso2.lower()}.svg" if (flags_dir / f"{iso2.lower()}.svg").exists() else None,
                 "topCities": chosen,
             }
         )
@@ -87,6 +105,7 @@ def main():
     parser.add_argument("--cities", "-c", required=True, help="Path to cities.json")
     parser.add_argument("--svgs", "-s", required=True, help="Path to SVG folder (where country SVGs are)")
     parser.add_argument("--out", "-o", required=True, help="Output manifest.json path")
+    parser.add_argument("--flags", default="public/flags", help="Folder of flag SVGs named by ISO2 code (e.g. fr.svg)")
     parser.add_argument("--top-n", type=int, default=10, help="Top N cities per country")
     parser.add_argument("--only-with-svg", action="store_true", help="Only include countries that have an SVG file")
     args = parser.parse_args()
@@ -95,7 +114,7 @@ def main():
     if not isinstance(rows, list):
         raise ValueError("Expected cities.json top level to be a list")
 
-    manifest = build_manifest(rows, top_n=args.top_n)
+    manifest = build_manifest(rows, top_n=args.top_n, flags_dir=Path(args.flags))
 
     if args.only_with_svg:
         svg_dir = Path(args.svgs)

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import SvgBoard from "./components/SvgBoard";
 import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
+import { normalizeName, namesFor } from "./names";
 
 
 const MAX_WRONG_BEFORE_POPULATIONS = 2;
@@ -33,10 +34,14 @@ export default function App() {
   const revealOutline = wrongCount >= MAX_WRONG_BEFORE_OUTLINE;
 
   const countryOptions = useMemo(() => {
+    // Each option is shown by its main name but can be found by any alias.
     return manifest
-      .map((m) => m.answer)
-      .filter(Boolean)
-      .sort((a, b) => a.localeCompare(b));
+      .filter((m) => m.answer)
+      .map((m) => ({
+        label: m.answer,
+        terms: namesFor(m).map(normalizeName),
+      }))
+      .sort((a, b) => a.label.localeCompare(b.label));
   }, [manifest]);
 
   useEffect(() => {
@@ -70,19 +75,16 @@ export default function App() {
     return `/svgs/${current.file}`;
   }, [current]);
 
-  const norm = (s) =>
-  s.toLowerCase().trim().replace(/\s+/g, " ");
-
   const submitGuess = (e) => {
     e.preventDefault();
     if (!current) return;
 
-    const g = norm(guess);
-    const a = norm(current.answer || "");
-
+    const g = normalizeName(guess);
     if (!g) return;
 
-    if (g === a) {
+    const correctNames = namesFor(current).map(normalizeName);
+
+    if (correctNames.includes(g)) {
       setMessage("✅ Correct!");
       setTimeout(() => pickRandom(), 600);
     } else {

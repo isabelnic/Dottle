@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
+  <g id="outline" opacity="0.0">
+    <path d="M 42.67 372.36 L 59.73 217.21 L 145.07 42.67 L 452.27 62.06 L 469.33 469.33 L 179.20 469.33 L 42.67 372.36 Z" fill="none" stroke="#777777" stroke-width="2"/>
+  </g>
   <g id="dots">
-      <circle cx="256.00" cy="256.00" r="26.00" fill="#111111"/>
+      <text x="416.15" y="425.70" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>
 </svg>

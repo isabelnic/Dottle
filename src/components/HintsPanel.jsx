@@ -171,7 +171,11 @@ export default function HintsPanel({
           {country.flagEmoji ? (
             <div style={{ fontSize: 28 }}>{country.flagEmoji}</div>
           ) : country.flagUrl ? (
-            <img src={country.flagUrl} alt="Flag" style={{ width: "100%", borderRadius: 8 }} />
+            <img
+              src={country.flagUrl}
+              alt="Flag"
+              style={{ width: "100%", borderRadius: 8, border: "1px solid #ddd", display: "block" }}
+            />
           ) : (
             <div style={{ opacity: 0.75 }}>Flag data unavailable.</div>
           )}

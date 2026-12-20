@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { normalizeName } from "../names";
 
 export default function CountryAutocomplete({ options, value, onChange, onPick, disabled = false, placeholder = "Guess the country…" }) {
   const [open, setOpen] = useState(false);
@@ -6,11 +7,15 @@ export default function CountryAutocomplete({ options, value, onChange, onPick, 
   const wrapRef = useRef(null);
 
   const filtered = useMemo(() => {
-    const q = value.trim().toLowerCase();
+    // options are { label, terms }: match the start of any name or any word in it,
+    // so "korea" finds North and South Korea and "viet nam" finds Vietnam.
+    const q = normalizeName(value);
     if (!q) return [];
-    return options
-      .filter((o) => o.toLowerCase().startsWith(q))
-      .slice(0, 8);
+    const startsWith = (o) => o.terms.some((t) => t.startsWith(q));
+    const wordStartsWith = (o) => o.terms.some((t) => t.split(" ").some((w) => w.startsWith(q)));
+    const first = options.filter(startsWith);
+    const second = options.filter((o) => !startsWith(o) && wordStartsWith(o));
+    return [...first, ...second].map((o) => o.label).slice(0, 8);
   }, [options, value]);
 
   useEffect(() => {
