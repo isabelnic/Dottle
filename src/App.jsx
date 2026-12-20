@@ -217,7 +217,7 @@ export default function App() {
               switchTo("practice", on); // start a round in the new mode
             }}
           />
-          Hard mode: <span className="muted">adds places like crown dependencies and overseas territories</span>
+          Hard mode: <span className="muted">adds crown dependencies, overseas territories, etc.</span>
         </label>
         )}
         {/* Practice only: the daily puzzle has to be played out */}
