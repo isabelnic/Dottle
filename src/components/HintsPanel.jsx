@@ -53,7 +53,7 @@ export default function HintsPanel({
       <div style={{ fontWeight: 600, marginBottom: 6 }}>Hints</div>
 
       {/* Scale bar (first clue): drawn in the bottom-left of the board */}
-      <div style={{ fontSize: 16 }}>📏 A scale bar is now on the map.</div>
+      <div style={{ fontSize: 16 }}>📏 scale bar</div>
 
       {revealPopulations && (
         <>
