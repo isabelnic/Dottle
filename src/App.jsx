@@ -213,7 +213,7 @@ export default function App() {
               switchTo(mode, on); // the new mode has its own puzzle
             }}
           />
-          Hard mode <span className="muted">(adds territories like Bermuda and Greenland)</span>
+          Hard mode: <span className="muted">adds places like crown dependencies and overseas territories</span>
         </label>
         {/* Practice only: the daily puzzle has to be played out */}
         {current && !isOver && round.mode === "practice" && (
