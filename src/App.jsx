@@ -184,6 +184,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="top">
+        <div className="title-row">
         <h1 aria-label="Dottle">
           D<Splash />ttle
         </h1>
@@ -204,6 +205,7 @@ export default function App() {
           </button>
         </div>
         <div className="tagline muted">Guess the country from its city locations populations</div>
+        </div>
         <div className="controls">
         {/* Hard mode is for Practice only */}
         {mode === "practice" && (
