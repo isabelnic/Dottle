@@ -32,9 +32,12 @@ const newRound = (country, extra = {}) => ({
   ...extra,
 });
 
-const finishedMessage = (status) =>
-  status === "won"
-    ? "✅ You've solved today's puzzle! Come back tomorrow, or try Practice."
+const wonMessage = (guessCount) =>
+  `🎉 Congratulations, you got it in ${guessCount} ${guessCount === 1 ? "guess" : "guesses"}!`;
+
+const finishedMessage = (round) =>
+  round.status === "won"
+    ? wonMessage(round.guesses.length)
     : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
 
 function startDaily(manifest, hard) {
@@ -94,7 +97,7 @@ export default function App() {
         setRound(mode === "daily" ? startDaily(data, hardMode) : startPractice(data, hardMode));
         if (mode === "daily") {
           const saved = loadDaily(todayKey(), hardMode);
-          if (saved && saved.status !== "playing") setMessage(finishedMessage(saved.status));
+          if (saved && saved.status !== "playing") setMessage(finishedMessage(saved));
         }
       })
       .catch(console.error);
@@ -116,7 +119,7 @@ export default function App() {
     const next = nextMode === "daily" ? startDaily(manifest, hard) : startPractice(manifest, hard);
     setRound(next);
     setGuess("");
-    setMessage(next && next.status !== "playing" ? finishedMessage(next.status) : "");
+    setMessage(next && next.status !== "playing" ? finishedMessage(next) : "");
   };
 
   const wrongCount = round?.wrongCount ?? 0;
@@ -162,7 +165,7 @@ export default function App() {
     setRound({ ...round, guesses: [...round.guesses, entry], wrongCount: nextWrong, status });
     setGuess("");
 
-    if (status === "won") setMessage(round.mode === "daily" ? finishedMessage("won") : "✅ Correct!");
+    if (status === "won") setMessage(wonMessage(round.guesses.length + 1));
     else if (status === "lost") setMessage(`❌ Out of guesses. The answer was: ${current.answer}`);
     else setMessage("❌ Wrong. Try again.");
   };
