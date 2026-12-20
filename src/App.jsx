@@ -221,11 +221,22 @@ export default function App() {
           Hard mode: <span className="muted">adds crown dependencies, overseas territories, etc.</span>
         </label>
         )}
-        {/* Practice only: the daily puzzle has to be played out */}
-        {current && !isOver && round.mode === "practice" && (
-          <button type="button" className="give-up" onClick={giveUp}>
-            🏳️ Give up
-          </button>
+        {/* Give up (Practice only: the daily puzzle has to be played out)
+            and how the round is going, just above the map */}
+        {current && (
+          <div className="status-row">
+            {!isOver && round.mode === "practice" && (
+              <button type="button" className="give-up" onClick={giveUp}>
+                🏳️ Give up
+              </button>
+            )}
+            <div className="status">
+              {message && <div>{message}</div>}
+              <div className="muted">
+                Wrong guesses: {wrongCount} of {MAX_WRONG}
+              </div>
+            </div>
+          </div>
         )}
         </div>
       </header>
@@ -263,12 +274,6 @@ export default function App() {
               )}
             </form>
 
-            <div style={{ marginTop: 10 }}>
-              <div>{message}</div>
-              <div className="muted">
-                Wrong guesses: {wrongCount} of {MAX_WRONG}
-              </div>
-            </div>
 
             <GuessList guesses={round.guesses} />
           </div>
