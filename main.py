@@ -388,6 +388,30 @@ def shift_west_hemisphere_east(geom):
     return MultiPolygon(moved)
 
 
+def snap_cities_onto_land(cities, geom, max_snap_deg=0.005):
+    """
+    Natural Earth's shapes for tiny places are rough: Vatican City's city point is
+    14 m outside its outline and Gibraltar's is 400 m out. Move any city that is
+    less than about 500 m outside the outline onto its nearest edge, so no dot or
+    crown looks like it is outside the country or in the sea.
+    """
+    from shapely.geometry import Point
+    from shapely.ops import nearest_points
+
+    snapped = []
+    for c in cities:
+        p = Point(c["lon"], c["lat"])
+        if not geom.contains(p) and geom.distance(p) < max_snap_deg:
+            # Land on the nearest edge, then step a little way inland (at most
+            # ~300 m, or a quarter of the way to the middle for tiny places)
+            q = nearest_points(geom, p)[0]
+            mid = geom.representative_point()
+            step = min(0.25, 0.003 / max(q.distance(mid), 1e-12))
+            c = dict(c, lon=q.x + (mid.x - q.x) * step, lat=q.y + (mid.y - q.y) * step)
+        snapped.append(c)
+    return snapped
+
+
 def widen_frame_for_cities(mainland_bbox, cities, far_factor=5.0):
     """
     The board is framed on the country's largest island, but some top cities are
@@ -415,15 +439,32 @@ def widen_frame_for_cities(mainland_bbox, cities, far_factor=5.0):
     return (min(min_lon, *lons), max(max_lon, *lons), min(min_lat, *lats), max(max_lat, *lats))
 
 
+def ensure_min_span(bbox, min_span_deg):
+    """
+    Used when a board is framed on its cities alone: never zoom in further than
+    min_span_deg (about 3 km at 0.03°), so a one-city board (Pitcairn) shows the
+    island around it instead of a zero-size frame.
+    """
+    min_lon, max_lon, min_lat, max_lat = bbox
+    if max_lon - min_lon < min_span_deg:
+        mid = (min_lon + max_lon) / 2
+        min_lon, max_lon = mid - min_span_deg / 2, mid + min_span_deg / 2
+    if max_lat - min_lat < min_span_deg:
+        mid = (min_lat + max_lat) / 2
+        min_lat, max_lat = mid - min_span_deg / 2, mid + min_span_deg / 2
+    return (min_lon, max_lon, min_lat, max_lat)
+
+
 def make_country_svg(country_code, cities, out_path, size, padding_frac, r_min, r_max, use_log,
                      bbox_override=None, outline_geom=None, outline_opacity=0.0,
-                     bg="transparent", frame=False):
+                     bg="transparent", frame=False, min_span_deg=0.03):
     lons = [c["lon"] for c in cities]
     lats = [c["lat"] for c in cities]
     pops = [float(c["population"]) for c in cities]
 
     if bbox_override is None:
         bbox = compute_bbox(lons, lats, padding_frac)
+        bbox = ensure_min_span(bbox, min_span_deg)
     else:
         # bbox_override is (min_lon, max_lon, min_lat, max_lat) then apply padding
         min_lon, max_lon, min_lat, max_lat = bbox_override
@@ -584,6 +625,9 @@ def main():
             cities = [dict(c, lon=c["lon"] + 360 if c["lon"] < 0 else c["lon"]) for c in cities]
             if outline_geom is not None:
                 outline_geom = shift_west_hemisphere_east(outline_geom)
+
+        if outline_geom is not None:
+            cities = snap_cities_onto_land(cities, outline_geom)
 
         if mainland_bboxes is not None:
             bbox_override = mainland_bboxes.get(cc)

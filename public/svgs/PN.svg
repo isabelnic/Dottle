@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 0.00 512.00 L 0.00 0.00 L 512.00 0.00 L 512.00 512.00 L 0.00 512.00 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 102.52 228.96 L 261.55 228.96 L 400.44 290.07 L 512.00 408.36 L 512.00 413.04 L 350.44 445.63 L 190.02 440.07 L 47.66 390.07 L 0.00 350.55 L 0.00 269.46 L 102.52 228.96 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
       <text x="256.00" y="256.00" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
