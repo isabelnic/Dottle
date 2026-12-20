@@ -41,7 +41,9 @@ const finishedMessage = (round) =>
     ? wonMessage(round.guesses.length)
     : "❌ Out of guesses on today's puzzle. Come back tomorrow, or try Practice.";
 
-function startDaily(manifest, hard) {
+// The daily puzzle is always normal mode: Hard mode is for Practice only
+function startDaily(manifest) {
+  const hard = false;
   const dateKey = todayKey();
   const country = dailyCountry(manifest, dateKey, hard);
   if (!country) return null;
@@ -95,9 +97,9 @@ export default function App() {
       })
       .then((data) => {
         setManifest(data);
-        setRound(mode === "daily" ? startDaily(data, hardMode) : startPractice(data, hardMode));
+        setRound(mode === "daily" ? startDaily(data) : startPractice(data, hardMode));
         if (mode === "daily") {
-          const saved = loadDaily(todayKey(), hardMode);
+          const saved = loadDaily(todayKey(), false);
           if (saved && saved.status !== "playing") setMessage(finishedMessage(saved));
         }
       })
@@ -110,14 +112,14 @@ export default function App() {
   useEffect(() => {
     if (round?.mode === "daily") {
       const { mode: _mode, dateKey, ...progress } = round;
-      saveDaily(dateKey, hardMode, progress);
+      saveDaily(dateKey, false, progress);
     }
-  }, [round, hardMode]);
+  }, [round]);
 
   const switchTo = (nextMode, hard) => {
     setMode(nextMode);
     localStorage.setItem("dottle-mode", nextMode);
-    const next = nextMode === "daily" ? startDaily(manifest, hard) : startPractice(manifest, hard);
+    const next = nextMode === "daily" ? startDaily(manifest) : startPractice(manifest, hard);
     setRound(next);
     setGuess("");
     setMessage(next && next.status !== "playing" ? finishedMessage(next) : "");
@@ -202,6 +204,8 @@ export default function App() {
           </button>
         </div>
         <div className="controls">
+        {/* Hard mode is for Practice only */}
+        {mode === "practice" && (
         <label className="hard-toggle">
           <input
             type="checkbox"
@@ -210,11 +214,12 @@ export default function App() {
               const on = e.target.checked;
               setHardMode(on);
               localStorage.setItem("dottle-hard-mode", on ? "1" : "0");
-              switchTo(mode, on); // the new mode has its own puzzle
+              switchTo("practice", on); // start a round in the new mode
             }}
           />
           Hard mode: <span className="muted">adds places like crown dependencies and overseas territories</span>
         </label>
+        )}
         {/* Practice only: the daily puzzle has to be played out */}
         {current && !isOver && round.mode === "practice" && (
           <button type="button" className="give-up" onClick={giveUp}>

@@ -5,8 +5,8 @@
 ## How to play
 
 - **Daily:** everyone gets the same country each day, and a new one starts at midnight in your own time zone. Your progress is saved in the browser, so a refresh doesn't lose it.
-- **Practice:** a random country each round, with a Skip button.
-- **Hard mode:** also includes territories such as Bermuda, Greenland and Réunion. Normal games only use independent countries.
+- **Practice:** a random country each round, with Skip and Give up buttons.
+- **Hard mode (Practice only):** also includes crown dependencies and overseas territories such as Bermuda, Jersey and Réunion. The daily puzzle and normal Practice only use independent countries.
 
 You have 12 guesses. Each guess must be a country from the list, and each wrong one shows how far away it is and which way to go.
 
