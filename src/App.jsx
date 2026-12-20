@@ -4,7 +4,7 @@ import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
 import { normalizeName, namesFor } from "./names";
-import { distanceKm, bearingDeg, directionArrow, proximityPercent } from "./geo";
+import { distanceKm, bearingDeg, directionArrow } from "./geo";
 
 
 const MAX_WRONG_BEFORE_POPULATIONS = 2;
@@ -26,7 +26,7 @@ export default function App() {
   const [wrongCount, setWrongCount] = useState(0);
   const [message, setMessage] = useState("");
   const [isRevealed, setIsRevealed] = useState(false);
-  // Past guesses this round: { id, name, km, arrow, percent, correct }
+  // Past guesses this round: { id, name, km, arrow, correct }
   const [guesses, setGuesses] = useState([]);
 
   const revealCity3 = wrongCount >= MAX_WRONG_BEFORE_CITY_3;
@@ -117,7 +117,6 @@ export default function App() {
         name: guessed.answer,
         km: Math.round(km),
         arrow: isCorrect ? "🎉" : directionArrow(bearingDeg(guessed.centre, current.centre)),
-        percent: isCorrect ? 100 : proximityPercent(km),
         correct: isCorrect,
       },
     ]);

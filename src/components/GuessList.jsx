@@ -1,5 +1,5 @@
 // The guesses made so far this round, newest at the top, each with how far
-// away it is and which way to go, like Worldle.
+// away it is and which way to go.
 export default function GuessList({ guesses }) {
   if (guesses.length === 0) return null;
 
@@ -10,7 +10,7 @@ export default function GuessList({ guesses }) {
           key={g.id}
           style={{
             display: "grid",
-            gridTemplateColumns: "1fr auto auto auto",
+            gridTemplateColumns: "1fr auto auto",
             gap: 12,
             alignItems: "center",
             padding: "6px 10px",
@@ -24,7 +24,6 @@ export default function GuessList({ guesses }) {
           <span>{g.name}</span>
           <span style={{ opacity: 0.8 }}>{g.km.toLocaleString()} km</span>
           <span aria-label="direction">{g.arrow}</span>
-          <span style={{ opacity: 0.8, width: 40, textAlign: "right" }}>{g.percent}%</span>
         </div>
       ))}
     </div>

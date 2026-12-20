@@ -26,8 +26,3 @@ const ARROWS = ["⬆️", "↗️", "➡️", "↘️", "⬇️", "↙️", "⬅
 export function directionArrow(deg) {
   return ARROWS[Math.round(deg / 45) % 8];
 }
-
-// 100% = right on top of it, 0% = the other side of the world (~20,000 km)
-export function proximityPercent(km) {
-  return Math.max(0, Math.round(100 - (km / 20000) * 100));
-}
