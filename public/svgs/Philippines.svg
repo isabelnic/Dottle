@@ -82,12 +82,12 @@
     <path d="M 19.33 510.53 L 21.76 510.83 L 22.79 512.00 L 19.33 510.53 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
+      <circle cx="132.05" cy="185.49" r="13.09" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="137.78" cy="180.85" r="13.35" fill="#111111" fill-opacity="0.6"/>
       <circle cx="139.08" cy="182.98" r="13.59" fill="#111111" fill-opacity="0.6"/>
       <circle cx="437.20" cy="469.33" r="13.91" fill="#111111" fill-opacity="0.6"/>
       <circle cx="134.58" cy="184.43" r="14.00" fill="#111111" fill-opacity="0.6"/>
       <circle cx="343.89" cy="326.22" r="16.18" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="386.45" cy="433.65" r="17.30" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="383.88" cy="432.18" r="18.30" fill="#111111" fill-opacity="0.6"/>
       <circle cx="130.97" cy="178.72" r="19.69" fill="#111111" fill-opacity="0.6"/>
       <circle cx="469.33" cy="436.64" r="21.25" fill="#111111" fill-opacity="0.6"/>
       <circle cx="137.02" cy="178.74" r="26.00" fill="#111111" fill-opacity="0.6"/>

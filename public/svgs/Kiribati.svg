@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
   <g id="outline" opacity="0.0">
-    <path d="M 468.68 353.31 L 468.03 347.79 L 468.85 343.66 L 468.68 353.31 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 469.38 359.35 L 470.19 362.33 L 469.51 353.52 L 470.43 358.16 L 470.31 343.38 L 470.86 349.00 L 471.25 339.47 L 469.02 323.35 L 470.25 324.22 L 471.89 334.15 L 471.67 362.90 L 473.78 380.07 L 472.81 388.57 L 469.38 359.35 Z" fill="none" stroke="#777777" stroke-width="2"/>
-    <path d="M 47.91 321.21 L 47.52 329.13 L 47.81 316.22 L 47.91 321.21 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 468.49 353.31 L 467.85 347.79 L 468.67 343.66 L 468.49 353.31 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 469.20 359.35 L 470.00 362.33 L 469.33 353.52 L 470.24 358.16 L 470.13 343.38 L 470.67 349.00 L 471.06 339.47 L 468.84 323.35 L 470.07 324.22 L 471.71 334.15 L 471.49 362.90 L 473.59 380.07 L 472.63 388.57 L 469.20 359.35 Z" fill="none" stroke="#777777" stroke-width="2"/>
+    <path d="M 47.90 321.21 L 47.52 329.13 L 47.81 316.22 L 47.90 321.21 Z" fill="none" stroke="#777777" stroke-width="2"/>
     <path d="M 48.15 334.07 L 48.19 336.56 L 47.52 333.83 L 48.15 334.07 Z" fill="none" stroke="#777777" stroke-width="2"/>
     <path d="M 44.36 382.48 L 43.66 388.11 L 44.20 368.22 L 44.36 382.48 Z" fill="none" stroke="#777777" stroke-width="2"/>
   </g>
   <g id="dots">
+      <circle cx="469.33" cy="331.68" r="7.11" fill="#111111" fill-opacity="0.6"/>
       <circle cx="43.57" cy="42.67" r="7.12" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="469.33" cy="325.07" r="7.18" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="469.15" cy="325.07" r="7.18" fill="#111111" fill-opacity="0.6"/>
       <circle cx="46.14" cy="461.98" r="7.36" fill="#111111" fill-opacity="0.6"/>
       <circle cx="45.91" cy="458.47" r="7.50" fill="#111111" fill-opacity="0.6"/>
       <circle cx="44.97" cy="462.26" r="7.73" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="43.45" cy="469.03" r="8.29" fill="#111111" fill-opacity="0.6"/>
       <circle cx="44.03" cy="467.52" r="9.50" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="45.60" cy="461.06" r="11.39" fill="#111111" fill-opacity="0.6"/>
+      <circle cx="45.59" cy="461.06" r="11.39" fill="#111111" fill-opacity="0.6"/>
       <circle cx="42.67" cy="463.01" r="15.37" fill="#111111" fill-opacity="0.6"/>
       <text x="43.47" y="469.33" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>

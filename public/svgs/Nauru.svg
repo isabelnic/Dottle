@@ -5,11 +5,9 @@
   </g>
   <g id="dots">
       <circle cx="436.19" cy="253.63" r="8.60" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="182.87" cy="205.99" r="10.93" fill="#111111" fill-opacity="0.6"/>
       <circle cx="427.70" cy="167.93" r="11.56" fill="#111111" fill-opacity="0.6"/>
       <circle cx="229.55" cy="165.02" r="16.00" fill="#111111" fill-opacity="0.6"/>
       <circle cx="361.50" cy="394.73" r="20.40" fill="#111111" fill-opacity="0.6"/>
-      <circle cx="89.24" cy="288.00" r="22.89" fill="#111111" fill-opacity="0.6"/>
       <circle cx="88.25" cy="285.98" r="26.00" fill="#111111" fill-opacity="0.6"/>
       <text x="202.73" y="431.37" font-size="40.3" text-anchor="middle" dominant-baseline="central">👑</text>
   </g>

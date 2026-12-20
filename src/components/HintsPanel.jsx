@@ -120,9 +120,10 @@ export default function HintsPanel({
     .map((c) => c?.population)
     .filter((p) => typeof p === "number" && p > 0);
 
-  const top3Elevs = top3
-    .map((c) => Number(c?.dem))
-    .filter((e) => Number.isFinite(e));
+  // Elevation is null when the data has none; show "?" in its place so the
+  // three values still line up with the three cities
+  const top3Elevs = top3.map((c) => (typeof c?.dem === "number" ? c.dem : null));
+  const hasAnyElev = top3Elevs.some((e) => e !== null);
 
   const city3 = citiesSorted[2]?.name;
   const city2 = citiesSorted[1]?.name;
@@ -144,8 +145,10 @@ export default function HintsPanel({
       {wrongCount >= 4 && (
         <>
           <div style={{ opacity: 0.75, marginTop: 12, marginBottom: 4 }}>Top 3 city elevations</div>
-          {top3Elevs.length > 0 ? (
-            <div style={{ fontSize: 18 }}>{top3Elevs.map(fmtElev).join(" · ")}</div>
+          {hasAnyElev ? (
+            <div style={{ fontSize: 18 }}>
+              {top3Elevs.map((e) => (e === null ? "?" : fmtElev(e))).join(" · ")}
+            </div>
           ) : (
             <div style={{ opacity: 0.75 }}>Elevation data unavailable.</div>
           )}

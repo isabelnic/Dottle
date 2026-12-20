@@ -26,6 +26,8 @@
 
 
 import json
+
+from city_filter import pick_cities
 import argparse
 import math
 from pathlib import Path
@@ -136,22 +138,6 @@ def svg_footer():
     return "</svg>\n"
 
 
-def with_capital(cities_by_pop, top_n):
-    """
-    Top N cities by population, always including the capital (marked with a crown).
-    If the capital isn't in the top N (Canberra, Washington, Ottawa...), it is added
-    as an extra city. Only the largest "PPLC" city counts as the capital.
-    Keep in sync with make_manifest.py.
-    """
-    chosen = [dict(c) for c in cities_by_pop[:top_n]]
-    capital = next((c for c in cities_by_pop if c.get("capital")), None)
-    for c in chosen:
-        c["capital"] = capital is not None and c["name"] == capital["name"] and c["lon"] == capital["lon"]
-    if capital is not None and not any(c["capital"] for c in chosen):
-        chosen.append(dict(capital))
-    return chosen
-
-
 def group_top_cities(rows, top_n, require_positive_population=True):
     countries = {}
     for row in rows:
@@ -177,7 +163,7 @@ def group_top_cities(rows, top_n, require_positive_population=True):
         countries.setdefault(cc, {"country_name": country_name, "cities": []})
         countries[cc]["cities"].append(
             {"name": name, "lon": lon, "lat": lat, "population": pop,
-             "capital": row.get("feature_code") == "PPLC"}
+             "feature_code": row.get("feature_code")}
         )
 
     top = {}
@@ -185,7 +171,7 @@ def group_top_cities(rows, top_n, require_positive_population=True):
     for cc, block in countries.items():
         cities = block["cities"]
         cities.sort(key=lambda d: d["population"], reverse=True)
-        chosen = with_capital(cities, top_n)
+        chosen = pick_cities(cc, cities, top_n)
         top[cc] = {"country_name": block["country_name"], "cities": chosen}
         if len(chosen) < top_n:
             insufficient[cc] = len(chosen)
