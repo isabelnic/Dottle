@@ -178,7 +178,7 @@ export default function App() {
 
     if (status === "won") setMessage(wonMessage(round.guesses.length + 1));
     else if (status === "lost") setMessage(`❌ Out of guesses. The answer was: ${current.answer}`);
-    else setMessage("❌ Wrong. Try again.");
+    else setMessage("❌ Wrong");
   };
 
   return (
@@ -233,10 +233,10 @@ export default function App() {
               </button>
             )}
             <div className="status">
-              {message && <div>{message}</div>}
-              <div className="muted">
-                Wrong guesses: {wrongCount} of {MAX_WRONG}
-              </div>
+              {message && <span>{message}</span>}
+              <span className="muted">
+                {wrongCount} of {MAX_WRONG}
+              </span>
             </div>
           </div>
         )}
