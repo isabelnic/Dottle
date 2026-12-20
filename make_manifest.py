@@ -2,6 +2,8 @@ import json
 import argparse
 from pathlib import Path
 
+from country_names import DISPLAY_NAMES, ALIASES
+
 
 def safe_int(x):
     try:
@@ -64,14 +66,21 @@ def build_manifest(rows, top_n: int):
         if not chosen:
             continue
 
-        answer = block["answer"]
-        safe_name = sanitize_filename(answer)
-        file_name = f"{safe_name}.svg"
+        # The SVG file name comes from the raw name in cities.json (that is what
+        # main.py uses), while the answer shown to players can be overridden.
+        raw_name = block["answer"]
+        file_name = f"{sanitize_filename(raw_name)}.svg"
+        answer = DISPLAY_NAMES.get(iso2, raw_name)
+
+        aliases = list(ALIASES.get(iso2, []))
+        if raw_name != answer and raw_name != iso2 and raw_name not in aliases:
+            aliases.append(raw_name)
 
         manifest.append(
             {
                 "id": iso2,
                 "answer": answer,
+                "aliases": aliases,
                 "file": file_name,
                 "topCities": chosen,
             }

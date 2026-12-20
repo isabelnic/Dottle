@@ -2,6 +2,7 @@
   {
     "id": "AF",
     "answer": "Afghanistan",
+    "aliases": [],
     "file": "Afghanistan.svg",
     "topCities": [
       {
@@ -79,6 +80,7 @@
   {
     "id": "AL",
     "answer": "Albania",
+    "aliases": [],
     "file": "Albania.svg",
     "topCities": [
       {
@@ -156,6 +158,7 @@
   {
     "id": "DZ",
     "answer": "Algeria",
+    "aliases": [],
     "file": "Algeria.svg",
     "topCities": [
       {
@@ -233,6 +236,7 @@
   {
     "id": "AS",
     "answer": "American Samoa",
+    "aliases": [],
     "file": "American_Samoa.svg",
     "topCities": [
       {
@@ -310,6 +314,7 @@
   {
     "id": "AD",
     "answer": "Andorra",
+    "aliases": [],
     "file": "Andorra.svg",
     "topCities": [
       {
@@ -387,6 +392,7 @@
   {
     "id": "AO",
     "answer": "Angola",
+    "aliases": [],
     "file": "Angola.svg",
     "topCities": [
       {
@@ -464,6 +470,7 @@
   {
     "id": "AI",
     "answer": "Anguilla",
+    "aliases": [],
     "file": "Anguilla.svg",
     "topCities": [
       {
@@ -490,8 +497,28 @@
     ]
   },
   {
+    "id": "AQ",
+    "answer": "Antarctica",
+    "aliases": [
+      "Antarctic"
+    ],
+    "file": "AQ.svg",
+    "topCities": [
+      {
+        "name": "McMurdo Station",
+        "population": 1258,
+        "dem": -9999,
+        "lat": -77.84632,
+        "lon": 166.66824
+      }
+    ]
+  },
+  {
     "id": "AG",
     "answer": "Antigua and Barbuda",
+    "aliases": [
+      "Antigua"
+    ],
     "file": "Antigua_and_Barbuda.svg",
     "topCities": [
       {
@@ -560,22 +587,9 @@
     ]
   },
   {
-    "id": "AQ",
-    "answer": "AQ",
-    "file": "AQ.svg",
-    "topCities": [
-      {
-        "name": "McMurdo Station",
-        "population": 1258,
-        "dem": -9999,
-        "lat": -77.84632,
-        "lon": 166.66824
-      }
-    ]
-  },
-  {
     "id": "AR",
     "answer": "Argentina",
+    "aliases": [],
     "file": "Argentina.svg",
     "topCities": [
       {
@@ -653,6 +667,7 @@
   {
     "id": "AM",
     "answer": "Armenia",
+    "aliases": [],
     "file": "Armenia.svg",
     "topCities": [
       {
@@ -730,6 +745,7 @@
   {
     "id": "AW",
     "answer": "Aruba",
+    "aliases": [],
     "file": "Aruba.svg",
     "topCities": [
       {
@@ -779,6 +795,7 @@
   {
     "id": "AU",
     "answer": "Australia",
+    "aliases": [],
     "file": "Australia.svg",
     "topCities": [
       {
@@ -856,6 +873,7 @@
   {
     "id": "AT",
     "answer": "Austria",
+    "aliases": [],
     "file": "Austria.svg",
     "topCities": [
       {
@@ -931,85 +949,9 @@
     ]
   },
   {
-    "id": "AX",
-    "answer": "AX",
-    "file": "AX.svg",
-    "topCities": [
-      {
-        "name": "Mariehamn",
-        "population": 10682,
-        "dem": 11,
-        "lat": 60.09726,
-        "lon": 19.93481
-      },
-      {
-        "name": "Jomala",
-        "population": 3662,
-        "dem": 13,
-        "lat": 60.14902,
-        "lon": 19.951
-      },
-      {
-        "name": "Finström",
-        "population": 2412,
-        "dem": 13,
-        "lat": 60.26667,
-        "lon": 19.93333
-      },
-      {
-        "name": "Lemland",
-        "population": 1829,
-        "dem": 10,
-        "lat": 60.07178,
-        "lon": 20.08472
-      },
-      {
-        "name": "Saltvik",
-        "population": 1691,
-        "dem": -9999,
-        "lat": 60.28333,
-        "lon": 20.05
-      },
-      {
-        "name": "Hammarland",
-        "population": 1395,
-        "dem": 4,
-        "lat": 60.21667,
-        "lon": 19.75
-      },
-      {
-        "name": "Eckerö",
-        "population": 1028,
-        "dem": 3,
-        "lat": 60.21249,
-        "lon": 19.61442
-      },
-      {
-        "name": "Sund",
-        "population": 1020,
-        "dem": 42,
-        "lat": 60.25,
-        "lon": 20.11667
-      },
-      {
-        "name": "Föglö",
-        "population": 632,
-        "dem": -9999,
-        "lat": 60.01392,
-        "lon": 20.41377
-      },
-      {
-        "name": "Brändö",
-        "population": 515,
-        "dem": 10,
-        "lat": 60.41165,
-        "lon": 21.04534
-      }
-    ]
-  },
-  {
     "id": "AZ",
     "answer": "Azerbaijan",
+    "aliases": [],
     "file": "Azerbaijan.svg",
     "topCities": [
       {
@@ -1087,6 +1029,9 @@
   {
     "id": "BS",
     "answer": "Bahamas",
+    "aliases": [
+      "The Bahamas"
+    ],
     "file": "Bahamas.svg",
     "topCities": [
       {
@@ -1164,6 +1109,7 @@
   {
     "id": "BH",
     "answer": "Bahrain",
+    "aliases": [],
     "file": "Bahrain.svg",
     "topCities": [
       {
@@ -1241,6 +1187,7 @@
   {
     "id": "BD",
     "answer": "Bangladesh",
+    "aliases": [],
     "file": "Bangladesh.svg",
     "topCities": [
       {
@@ -1318,6 +1265,7 @@
   {
     "id": "BB",
     "answer": "Barbados",
+    "aliases": [],
     "file": "Barbados.svg",
     "topCities": [
       {
@@ -1374,6 +1322,7 @@
   {
     "id": "BY",
     "answer": "Belarus",
+    "aliases": [],
     "file": "Belarus.svg",
     "topCities": [
       {
@@ -1451,6 +1400,7 @@
   {
     "id": "BE",
     "answer": "Belgium",
+    "aliases": [],
     "file": "Belgium.svg",
     "topCities": [
       {
@@ -1528,6 +1478,7 @@
   {
     "id": "BZ",
     "answer": "Belize",
+    "aliases": [],
     "file": "Belize.svg",
     "topCities": [
       {
@@ -1605,6 +1556,7 @@
   {
     "id": "BJ",
     "answer": "Benin",
+    "aliases": [],
     "file": "Benin.svg",
     "topCities": [
       {
@@ -1682,6 +1634,7 @@
   {
     "id": "BM",
     "answer": "Bermuda",
+    "aliases": [],
     "file": "Bermuda.svg",
     "topCities": [
       {
@@ -1703,6 +1656,7 @@
   {
     "id": "BT",
     "answer": "Bhutan",
+    "aliases": [],
     "file": "Bhutan.svg",
     "topCities": [
       {
@@ -1778,22 +1732,9 @@
     ]
   },
   {
-    "id": "BL",
-    "answer": "BL",
-    "file": "BL.svg",
-    "topCities": [
-      {
-        "name": "Gustavia",
-        "population": 5988,
-        "dem": 6,
-        "lat": 17.89618,
-        "lon": -62.84978
-      }
-    ]
-  },
-  {
     "id": "BO",
     "answer": "Bolivia",
+    "aliases": [],
     "file": "Bolivia.svg",
     "topCities": [
       {
@@ -1871,6 +1812,10 @@
   {
     "id": "BA",
     "answer": "Bosnia and Herzegovina",
+    "aliases": [
+      "Bosnia",
+      "Bosnia-Herzegovina"
+    ],
     "file": "Bosnia_and_Herzegovina.svg",
     "topCities": [
       {
@@ -1948,6 +1893,7 @@
   {
     "id": "BW",
     "answer": "Botswana",
+    "aliases": [],
     "file": "Botswana.svg",
     "topCities": [
       {
@@ -2023,64 +1969,9 @@
     ]
   },
   {
-    "id": "BQ",
-    "answer": "BQ",
-    "file": "BQ.svg",
-    "topCities": [
-      {
-        "name": "Kralendijk",
-        "population": 3081,
-        "dem": 4,
-        "lat": 12.15,
-        "lon": -68.26667
-      },
-      {
-        "name": "Dorp Antriol",
-        "population": 2980,
-        "dem": 12,
-        "lat": 12.16631,
-        "lon": -68.27042
-      },
-      {
-        "name": "Upper Hell's Gate",
-        "population": 2810,
-        "dem": 195,
-        "lat": 17.643,
-        "lon": -63.22649
-      },
-      {
-        "name": "Dorp Rincon",
-        "population": 1496,
-        "dem": 64,
-        "lat": 12.23762,
-        "lon": -68.33059
-      },
-      {
-        "name": "Dorp Tera Kora",
-        "population": 1186,
-        "dem": 1,
-        "lat": 12.13728,
-        "lon": -68.26039
-      },
-      {
-        "name": "Oranjestad",
-        "population": 1097,
-        "dem": 43,
-        "lat": 17.48303,
-        "lon": -62.9864
-      },
-      {
-        "name": "The Bottom",
-        "population": 488,
-        "dem": 222,
-        "lat": 17.62652,
-        "lon": -63.24971
-      }
-    ]
-  },
-  {
     "id": "BR",
     "answer": "Brazil",
+    "aliases": [],
     "file": "Brazil.svg",
     "topCities": [
       {
@@ -2158,6 +2049,9 @@
   {
     "id": "VG",
     "answer": "British Virgin Islands",
+    "aliases": [
+      "BVI"
+    ],
     "file": "British_Virgin_Islands.svg",
     "topCities": [
       {
@@ -2171,7 +2065,10 @@
   },
   {
     "id": "BN",
-    "answer": "Brunei Darussalam",
+    "answer": "Brunei",
+    "aliases": [
+      "Brunei Darussalam"
+    ],
     "file": "Brunei_Darussalam.svg",
     "topCities": [
       {
@@ -2235,6 +2132,7 @@
   {
     "id": "BG",
     "answer": "Bulgaria",
+    "aliases": [],
     "file": "Bulgaria.svg",
     "topCities": [
       {
@@ -2312,6 +2210,7 @@
   {
     "id": "BF",
     "answer": "Burkina Faso",
+    "aliases": [],
     "file": "Burkina_Faso.svg",
     "topCities": [
       {
@@ -2389,6 +2288,7 @@
   {
     "id": "BI",
     "answer": "Burundi",
+    "aliases": [],
     "file": "Burundi.svg",
     "topCities": [
       {
@@ -2466,6 +2366,7 @@
   {
     "id": "KH",
     "answer": "Cambodia",
+    "aliases": [],
     "file": "Cambodia.svg",
     "topCities": [
       {
@@ -2543,6 +2444,7 @@
   {
     "id": "CM",
     "answer": "Cameroon",
+    "aliases": [],
     "file": "Cameroon.svg",
     "topCities": [
       {
@@ -2620,6 +2522,7 @@
   {
     "id": "CA",
     "answer": "Canada",
+    "aliases": [],
     "file": "Canada.svg",
     "topCities": [
       {
@@ -2697,6 +2600,9 @@
   {
     "id": "CV",
     "answer": "Cape Verde",
+    "aliases": [
+      "Cabo Verde"
+    ],
     "file": "Cape_Verde.svg",
     "topCities": [
       {
@@ -2772,8 +2678,70 @@
     ]
   },
   {
+    "id": "BQ",
+    "answer": "Caribbean Netherlands",
+    "aliases": [
+      "Bonaire",
+      "Bonaire, Sint Eustatius and Saba",
+      "BES Islands"
+    ],
+    "file": "BQ.svg",
+    "topCities": [
+      {
+        "name": "Kralendijk",
+        "population": 3081,
+        "dem": 4,
+        "lat": 12.15,
+        "lon": -68.26667
+      },
+      {
+        "name": "Dorp Antriol",
+        "population": 2980,
+        "dem": 12,
+        "lat": 12.16631,
+        "lon": -68.27042
+      },
+      {
+        "name": "Upper Hell's Gate",
+        "population": 2810,
+        "dem": 195,
+        "lat": 17.643,
+        "lon": -63.22649
+      },
+      {
+        "name": "Dorp Rincon",
+        "population": 1496,
+        "dem": 64,
+        "lat": 12.23762,
+        "lon": -68.33059
+      },
+      {
+        "name": "Dorp Tera Kora",
+        "population": 1186,
+        "dem": 1,
+        "lat": 12.13728,
+        "lon": -68.26039
+      },
+      {
+        "name": "Oranjestad",
+        "population": 1097,
+        "dem": 43,
+        "lat": 17.48303,
+        "lon": -62.9864
+      },
+      {
+        "name": "The Bottom",
+        "population": 488,
+        "dem": 222,
+        "lat": 17.62652,
+        "lon": -63.24971
+      }
+    ]
+  },
+  {
     "id": "KY",
     "answer": "Cayman Islands",
+    "aliases": [],
     "file": "Cayman_Islands.svg",
     "topCities": [
       {
@@ -2814,22 +2782,11 @@
     ]
   },
   {
-    "id": "CC",
-    "answer": "CC",
-    "file": "CC.svg",
-    "topCities": [
-      {
-        "name": "West Island",
-        "population": 120,
-        "dem": 12,
-        "lat": -12.15681,
-        "lon": 96.82251
-      }
-    ]
-  },
-  {
     "id": "CF",
     "answer": "Central African Republic",
+    "aliases": [
+      "CAR"
+    ],
     "file": "Central_African_Republic.svg",
     "topCities": [
       {
@@ -2907,6 +2864,7 @@
   {
     "id": "TD",
     "answer": "Chad",
+    "aliases": [],
     "file": "Chad.svg",
     "topCities": [
       {
@@ -2984,6 +2942,7 @@
   {
     "id": "CL",
     "answer": "Chile",
+    "aliases": [],
     "file": "Chile.svg",
     "topCities": [
       {
@@ -3061,6 +3020,7 @@
   {
     "id": "CN",
     "answer": "China",
+    "aliases": [],
     "file": "China.svg",
     "topCities": [
       {
@@ -3136,8 +3096,42 @@
     ]
   },
   {
+    "id": "CX",
+    "answer": "Christmas Island",
+    "aliases": [],
+    "file": "CX.svg",
+    "topCities": [
+      {
+        "name": "Flying Fish Cove",
+        "population": 500,
+        "dem": 135,
+        "lat": -10.42172,
+        "lon": 105.67912
+      }
+    ]
+  },
+  {
+    "id": "CC",
+    "answer": "Cocos (Keeling) Islands",
+    "aliases": [
+      "Cocos Islands",
+      "Keeling Islands"
+    ],
+    "file": "CC.svg",
+    "topCities": [
+      {
+        "name": "West Island",
+        "population": 120,
+        "dem": 12,
+        "lat": -12.15681,
+        "lon": 96.82251
+      }
+    ]
+  },
+  {
     "id": "CO",
     "answer": "Colombia",
+    "aliases": [],
     "file": "Colombia.svg",
     "topCities": [
       {
@@ -3215,6 +3209,7 @@
   {
     "id": "KM",
     "answer": "Comoros",
+    "aliases": [],
     "file": "Comoros.svg",
     "topCities": [
       {
@@ -3290,162 +3285,9 @@
     ]
   },
   {
-    "id": "CG",
-    "answer": "Congo",
-    "file": "Congo.svg",
-    "topCities": [
-      {
-        "name": "Brazzaville",
-        "population": 1284609,
-        "dem": 284,
-        "lat": -4.26613,
-        "lon": 15.28318
-      },
-      {
-        "name": "Pointe-Noire",
-        "population": 659084,
-        "dem": 12,
-        "lat": -4.77609,
-        "lon": 11.86352
-      },
-      {
-        "name": "Dolisie",
-        "population": 103894,
-        "dem": 332,
-        "lat": -4.19834,
-        "lon": 12.66664
-      },
-      {
-        "name": "Kayes",
-        "population": 58737,
-        "dem": 165,
-        "lat": -4.20493,
-        "lon": 13.28608
-      },
-      {
-        "name": "Owando",
-        "population": 23952,
-        "dem": 355,
-        "lat": -0.48193,
-        "lon": 15.89988
-      },
-      {
-        "name": "Ouésso",
-        "population": 23915,
-        "dem": 348,
-        "lat": 1.61361,
-        "lon": 16.05167
-      },
-      {
-        "name": "Loandjili",
-        "population": 23204,
-        "dem": 7,
-        "lat": -4.75611,
-        "lon": 11.85778
-      },
-      {
-        "name": "Madingou",
-        "population": 22760,
-        "dem": 216,
-        "lat": -4.15361,
-        "lon": 13.55
-      },
-      {
-        "name": "Gamboma",
-        "population": 20877,
-        "dem": 366,
-        "lat": -1.87639,
-        "lon": 15.86444
-      },
-      {
-        "name": "Impfondo",
-        "population": 20859,
-        "dem": 323,
-        "lat": 1.61804,
-        "lon": 18.05981
-      }
-    ]
-  },
-  {
-    "id": "CD",
-    "answer": "Congo, Democratic Republic of the",
-    "file": "Congo__Democratic_Republic_of_the.svg",
-    "topCities": [
-      {
-        "name": "Kinshasa",
-        "population": 7785965,
-        "dem": 281,
-        "lat": -4.32758,
-        "lon": 15.31357
-      },
-      {
-        "name": "Lubumbashi",
-        "population": 1373770,
-        "dem": 1260,
-        "lat": -11.66089,
-        "lon": 27.47938
-      },
-      {
-        "name": "Mbuji-Mayi",
-        "population": 874761,
-        "dem": 621,
-        "lat": -6.13603,
-        "lon": 23.58979
-      },
-      {
-        "name": "Kisangani",
-        "population": 539158,
-        "dem": 400,
-        "lat": 0.51528,
-        "lon": 25.19099
-      },
-      {
-        "name": "Masina",
-        "population": 485167,
-        "dem": 288,
-        "lat": -4.38361,
-        "lon": 15.39139
-      },
-      {
-        "name": "Kananga",
-        "population": 463546,
-        "dem": 643,
-        "lat": -5.89624,
-        "lon": 22.41659
-      },
-      {
-        "name": "Likasi",
-        "population": 422414,
-        "dem": 1288,
-        "lat": -10.98303,
-        "lon": 26.7384
-      },
-      {
-        "name": "Kolwezi",
-        "population": 418000,
-        "dem": 1485,
-        "lat": -10.71484,
-        "lon": 25.46674
-      },
-      {
-        "name": "Tshikapa",
-        "population": 267462,
-        "dem": 484,
-        "lat": -6.41621,
-        "lon": 20.79995
-      },
-      {
-        "name": "Beni",
-        "population": 232000,
-        "dem": 1161,
-        "lat": 0.49113,
-        "lon": 29.47306
-      }
-    ]
-  },
-  {
     "id": "CK",
     "answer": "Cook Islands",
+    "aliases": [],
     "file": "Cook_Islands.svg",
     "topCities": [
       {
@@ -3460,6 +3302,7 @@
   {
     "id": "CR",
     "answer": "Costa Rica",
+    "aliases": [],
     "file": "Costa_Rica.svg",
     "topCities": [
       {
@@ -3537,6 +3380,7 @@
   {
     "id": "HR",
     "answer": "Croatia",
+    "aliases": [],
     "file": "Croatia.svg",
     "topCities": [
       {
@@ -3614,6 +3458,7 @@
   {
     "id": "CU",
     "answer": "Cuba",
+    "aliases": [],
     "file": "Cuba.svg",
     "topCities": [
       {
@@ -3690,7 +3535,8 @@
   },
   {
     "id": "CW",
-    "answer": "CW",
+    "answer": "Curaçao",
+    "aliases": [],
     "file": "CW.svg",
     "topCities": [
       {
@@ -3724,22 +3570,9 @@
     ]
   },
   {
-    "id": "CX",
-    "answer": "CX",
-    "file": "CX.svg",
-    "topCities": [
-      {
-        "name": "Flying Fish Cove",
-        "population": 500,
-        "dem": 135,
-        "lat": -10.42172,
-        "lon": 105.67912
-      }
-    ]
-  },
-  {
     "id": "CY",
     "answer": "Cyprus",
+    "aliases": [],
     "file": "Cyprus.svg",
     "topCities": [
       {
@@ -3816,7 +3649,10 @@
   },
   {
     "id": "CZ",
-    "answer": "Czech Republic",
+    "answer": "Czechia",
+    "aliases": [
+      "Czech Republic"
+    ],
     "file": "Czech_Republic.svg",
     "topCities": [
       {
@@ -3894,6 +3730,9 @@
   {
     "id": "CI",
     "answer": "Côte d'Ivoire",
+    "aliases": [
+      "Ivory Coast"
+    ],
     "file": "Côte_d_Ivoire.svg",
     "topCities": [
       {
@@ -3969,8 +3808,93 @@
     ]
   },
   {
+    "id": "CD",
+    "answer": "Democratic Republic of the Congo",
+    "aliases": [
+      "DR Congo",
+      "DRC",
+      "Congo-Kinshasa",
+      "Congo, Democratic Republic of the",
+      "Zaire"
+    ],
+    "file": "Congo__Democratic_Republic_of_the.svg",
+    "topCities": [
+      {
+        "name": "Kinshasa",
+        "population": 7785965,
+        "dem": 281,
+        "lat": -4.32758,
+        "lon": 15.31357
+      },
+      {
+        "name": "Lubumbashi",
+        "population": 1373770,
+        "dem": 1260,
+        "lat": -11.66089,
+        "lon": 27.47938
+      },
+      {
+        "name": "Mbuji-Mayi",
+        "population": 874761,
+        "dem": 621,
+        "lat": -6.13603,
+        "lon": 23.58979
+      },
+      {
+        "name": "Kisangani",
+        "population": 539158,
+        "dem": 400,
+        "lat": 0.51528,
+        "lon": 25.19099
+      },
+      {
+        "name": "Masina",
+        "population": 485167,
+        "dem": 288,
+        "lat": -4.38361,
+        "lon": 15.39139
+      },
+      {
+        "name": "Kananga",
+        "population": 463546,
+        "dem": 643,
+        "lat": -5.89624,
+        "lon": 22.41659
+      },
+      {
+        "name": "Likasi",
+        "population": 422414,
+        "dem": 1288,
+        "lat": -10.98303,
+        "lon": 26.7384
+      },
+      {
+        "name": "Kolwezi",
+        "population": 418000,
+        "dem": 1485,
+        "lat": -10.71484,
+        "lon": 25.46674
+      },
+      {
+        "name": "Tshikapa",
+        "population": 267462,
+        "dem": 484,
+        "lat": -6.41621,
+        "lon": 20.79995
+      },
+      {
+        "name": "Beni",
+        "population": 232000,
+        "dem": 1161,
+        "lat": 0.49113,
+        "lon": 29.47306
+      }
+    ]
+  },
+  {
     "id": "DK",
     "answer": "Denmark",
+    "aliases": [],
     "file": "Denmark.svg",
     "topCities": [
       {
@@ -4048,6 +3972,7 @@
   {
     "id": "DJ",
     "answer": "Djibouti",
+    "aliases": [],
     "file": "Djibouti.svg",
     "topCities": [
       {
@@ -4125,6 +4050,7 @@
   {
     "id": "DM",
     "answer": "Dominica",
+    "aliases": [],
     "file": "Dominica.svg",
     "topCities": [
       {
@@ -4202,6 +4128,9 @@
   {
     "id": "DO",
     "answer": "Dominican Republic",
+    "aliases": [
+      "Dominican Rep"
+    ],
     "file": "Dominican_Republic.svg",
     "topCities": [
       {
@@ -4279,6 +4208,7 @@
   {
     "id": "EC",
     "answer": "Ecuador",
+    "aliases": [],
     "file": "Ecuador.svg",
     "topCities": [
       {
@@ -4356,6 +4286,7 @@
   {
     "id": "EG",
     "answer": "Egypt",
+    "aliases": [],
     "file": "Egypt.svg",
     "topCities": [
       {
@@ -4433,6 +4364,7 @@
   {
     "id": "SV",
     "answer": "El Salvador",
+    "aliases": [],
     "file": "El_Salvador.svg",
     "topCities": [
       {
@@ -4510,6 +4442,7 @@
   {
     "id": "GQ",
     "answer": "Equatorial Guinea",
+    "aliases": [],
     "file": "Equatorial_Guinea.svg",
     "topCities": [
       {
@@ -4587,6 +4520,7 @@
   {
     "id": "ER",
     "answer": "Eritrea",
+    "aliases": [],
     "file": "Eritrea.svg",
     "topCities": [
       {
@@ -4664,6 +4598,7 @@
   {
     "id": "EE",
     "answer": "Estonia",
+    "aliases": [],
     "file": "Estonia.svg",
     "topCities": [
       {
@@ -4739,8 +4674,89 @@
     ]
   },
   {
+    "id": "SZ",
+    "answer": "Eswatini",
+    "aliases": [
+      "Swaziland"
+    ],
+    "file": "Swaziland.svg",
+    "topCities": [
+      {
+        "name": "Manzini",
+        "population": 110537,
+        "dem": 601,
+        "lat": -26.49884,
+        "lon": 31.38004
+      },
+      {
+        "name": "Mbabane",
+        "population": 76218,
+        "dem": 1209,
+        "lat": -26.31667,
+        "lon": 31.13333
+      },
+      {
+        "name": "Big Bend",
+        "population": 10342,
+        "dem": 109,
+        "lat": -26.81667,
+        "lon": 31.93333
+      },
+      {
+        "name": "Malkerns",
+        "population": 9724,
+        "dem": 684,
+        "lat": -26.56667,
+        "lon": 31.18333
+      },
+      {
+        "name": "Nhlangano",
+        "population": 9016,
+        "dem": 1051,
+        "lat": -27.11222,
+        "lon": 31.19833
+      },
+      {
+        "name": "Mhlume",
+        "population": 8652,
+        "dem": 258,
+        "lat": -26.03333,
+        "lon": 31.85
+      },
+      {
+        "name": "Hluti",
+        "population": 6763,
+        "dem": 530,
+        "lat": -27.21667,
+        "lon": 31.61667
+      },
+      {
+        "name": "Siteki",
+        "population": 6152,
+        "dem": 663,
+        "lat": -26.4525,
+        "lon": 31.94722
+      },
+      {
+        "name": "Piggs Peak",
+        "population": 5750,
+        "dem": 1018,
+        "lat": -25.96082,
+        "lon": 31.24666
+      },
+      {
+        "name": "Lobamba",
+        "population": 4557,
+        "dem": 694,
+        "lat": -26.46667,
+        "lon": 31.2
+      }
+    ]
+  },
+  {
     "id": "ET",
     "answer": "Ethiopia",
+    "aliases": [],
     "file": "Ethiopia.svg",
     "topCities": [
       {
@@ -4816,8 +4832,31 @@
     ]
   },
   {
+    "id": "FK",
+    "answer": "Falkland Islands",
+    "aliases": [
+      "Falklands",
+      "Malvinas",
+      "Falkland Islands (Malvinas)"
+    ],
+    "file": "Falkland_Islands__Malvinas_.svg",
+    "topCities": [
+      {
+        "name": "Stanley",
+        "population": 2213,
+        "dem": 28,
+        "lat": -51.69382,
+        "lon": -57.85701
+      }
+    ]
+  },
+  {
     "id": "FO",
-    "answer": "Faeroe Islands",
+    "answer": "Faroe Islands",
+    "aliases": [
+      "Faroes",
+      "Faeroe Islands"
+    ],
     "file": "Faeroe_Islands.svg",
     "topCities": [
       {
@@ -4893,22 +4932,9 @@
     ]
   },
   {
-    "id": "FK",
-    "answer": "Falkland Islands (Malvinas)",
-    "file": "Falkland_Islands__Malvinas_.svg",
-    "topCities": [
-      {
-        "name": "Stanley",
-        "population": 2213,
-        "dem": 28,
-        "lat": -51.69382,
-        "lon": -57.85701
-      }
-    ]
-  },
-  {
     "id": "FJ",
     "answer": "Fiji",
+    "aliases": [],
     "file": "Fiji.svg",
     "topCities": [
       {
@@ -4972,6 +4998,7 @@
   {
     "id": "FI",
     "answer": "Finland",
+    "aliases": [],
     "file": "Finland.svg",
     "topCities": [
       {
@@ -5047,78 +5074,9 @@
     ]
   },
   {
-    "id": "FM",
-    "answer": "FM",
-    "file": "FM.svg",
-    "topCities": [
-      {
-        "name": "Weno",
-        "population": 13856,
-        "dem": 3,
-        "lat": 7.44648,
-        "lon": 151.84135
-      },
-      {
-        "name": "Tofol",
-        "population": 9686,
-        "dem": 9,
-        "lat": 5.32479,
-        "lon": 163.00781
-      },
-      {
-        "name": "Colonia",
-        "population": 7371,
-        "dem": 10,
-        "lat": 9.51638,
-        "lon": 138.12167
-      },
-      {
-        "name": "Kolonia",
-        "population": 6074,
-        "dem": 36,
-        "lat": 6.964,
-        "lon": 158.2062
-      },
-      {
-        "name": "Kolonia Town",
-        "population": 5681,
-        "dem": 36,
-        "lat": 6.964,
-        "lon": 158.206
-      },
-      {
-        "name": "Nema",
-        "population": 995,
-        "dem": 12,
-        "lat": 6.98922,
-        "lon": 152.57377
-      },
-      {
-        "name": "Ngatik",
-        "population": 640,
-        "dem": 16,
-        "lat": 5.78849,
-        "lon": 157.15954
-      },
-      {
-        "name": "Murilo",
-        "population": 607,
-        "dem": 10,
-        "lat": 8.69242,
-        "lon": 152.33934
-      },
-      {
-        "name": "Fais",
-        "population": 215,
-        "dem": 20,
-        "lat": 9.766,
-        "lon": 140.52
-      }
-    ]
-  },
-  {
     "id": "FR",
     "answer": "France",
+    "aliases": [],
     "file": "France.svg",
     "topCities": [
       {
@@ -5196,6 +5154,7 @@
   {
     "id": "GF",
     "answer": "French Guiana",
+    "aliases": [],
     "file": "French_Guiana.svg",
     "topCities": [
       {
@@ -5273,6 +5232,7 @@
   {
     "id": "PF",
     "answer": "French Polynesia",
+    "aliases": [],
     "file": "French_Polynesia.svg",
     "topCities": [
       {
@@ -5348,8 +5308,27 @@
     ]
   },
   {
+    "id": "TF",
+    "answer": "French Southern and Antarctic Lands",
+    "aliases": [
+      "French Southern Territories",
+      "TAAF"
+    ],
+    "file": "TF.svg",
+    "topCities": [
+      {
+        "name": "Port-aux-Français",
+        "population": 45,
+        "dem": 11,
+        "lat": -49.34916,
+        "lon": 70.21937
+      }
+    ]
+  },
+  {
     "id": "GA",
     "answer": "Gabon",
+    "aliases": [],
     "file": "Gabon.svg",
     "topCities": [
       {
@@ -5427,6 +5406,9 @@
   {
     "id": "GM",
     "answer": "Gambia",
+    "aliases": [
+      "The Gambia"
+    ],
     "file": "Gambia.svg",
     "topCities": [
       {
@@ -5504,6 +5486,7 @@
   {
     "id": "GE",
     "answer": "Georgia",
+    "aliases": [],
     "file": "Georgia.svg",
     "topCities": [
       {
@@ -5581,6 +5564,7 @@
   {
     "id": "DE",
     "answer": "Germany",
+    "aliases": [],
     "file": "Germany.svg",
     "topCities": [
       {
@@ -5658,6 +5642,7 @@
   {
     "id": "GH",
     "answer": "Ghana",
+    "aliases": [],
     "file": "Ghana.svg",
     "topCities": [
       {
@@ -5735,6 +5720,7 @@
   {
     "id": "GI",
     "answer": "Gibraltar",
+    "aliases": [],
     "file": "Gibraltar.svg",
     "topCities": [
       {
@@ -5749,6 +5735,7 @@
   {
     "id": "GR",
     "answer": "Greece",
+    "aliases": [],
     "file": "Greece.svg",
     "topCities": [
       {
@@ -5826,6 +5813,7 @@
   {
     "id": "GL",
     "answer": "Greenland",
+    "aliases": [],
     "file": "Greenland.svg",
     "topCities": [
       {
@@ -5903,6 +5891,7 @@
   {
     "id": "GD",
     "answer": "Grenada",
+    "aliases": [],
     "file": "Grenada.svg",
     "topCities": [
       {
@@ -5957,22 +5946,9 @@
     ]
   },
   {
-    "id": "GS",
-    "answer": "GS",
-    "file": "GS.svg",
-    "topCities": [
-      {
-        "name": "Grytviken",
-        "population": 2,
-        "dem": 4,
-        "lat": -54.28111,
-        "lon": -36.5092
-      }
-    ]
-  },
-  {
     "id": "GP",
     "answer": "Guadeloupe",
+    "aliases": [],
     "file": "Guadeloupe.svg",
     "topCities": [
       {
@@ -6050,6 +6026,7 @@
   {
     "id": "GU",
     "answer": "Guam",
+    "aliases": [],
     "file": "Guam.svg",
     "topCities": [
       {
@@ -6127,6 +6104,7 @@
   {
     "id": "GT",
     "answer": "Guatemala",
+    "aliases": [],
     "file": "Guatemala.svg",
     "topCities": [
       {
@@ -6204,6 +6182,7 @@
   {
     "id": "GG",
     "answer": "Guernsey",
+    "aliases": [],
     "file": "Guernsey.svg",
     "topCities": [
       {
@@ -6225,6 +6204,7 @@
   {
     "id": "GN",
     "answer": "Guinea",
+    "aliases": [],
     "file": "Guinea.svg",
     "topCities": [
       {
@@ -6302,6 +6282,7 @@
   {
     "id": "GW",
     "answer": "Guinea-Bissau",
+    "aliases": [],
     "file": "Guinea_Bissau.svg",
     "topCities": [
       {
@@ -6379,6 +6360,7 @@
   {
     "id": "GY",
     "answer": "Guyana",
+    "aliases": [],
     "file": "Guyana.svg",
     "topCities": [
       {
@@ -6456,6 +6438,7 @@
   {
     "id": "HT",
     "answer": "Haiti",
+    "aliases": [],
     "file": "Haiti.svg",
     "topCities": [
       {
@@ -6533,6 +6516,7 @@
   {
     "id": "HN",
     "answer": "Honduras",
+    "aliases": [],
     "file": "Honduras.svg",
     "topCities": [
       {
@@ -6609,7 +6593,10 @@
   },
   {
     "id": "HK",
-    "answer": "Hong Kong, China",
+    "answer": "Hong Kong",
+    "aliases": [
+      "Hong Kong, China"
+    ],
     "file": "Hong_Kong__China.svg",
     "topCities": [
       {
@@ -6687,6 +6674,7 @@
   {
     "id": "HU",
     "answer": "Hungary",
+    "aliases": [],
     "file": "Hungary.svg",
     "topCities": [
       {
@@ -6764,6 +6752,7 @@
   {
     "id": "IS",
     "answer": "Iceland",
+    "aliases": [],
     "file": "Iceland.svg",
     "topCities": [
       {
@@ -6841,6 +6830,7 @@
   {
     "id": "IN",
     "answer": "India",
+    "aliases": [],
     "file": "India.svg",
     "topCities": [
       {
@@ -6918,6 +6908,7 @@
   {
     "id": "ID",
     "answer": "Indonesia",
+    "aliases": [],
     "file": "Indonesia.svg",
     "topCities": [
       {
@@ -6994,7 +6985,11 @@
   },
   {
     "id": "IR",
-    "answer": "Iran, Islamic Rep. of",
+    "answer": "Iran",
+    "aliases": [
+      "Iran, Islamic Rep. of",
+      "Persia"
+    ],
     "file": "Iran__Islamic_Rep__of.svg",
     "topCities": [
       {
@@ -7072,6 +7067,7 @@
   {
     "id": "IQ",
     "answer": "Iraq",
+    "aliases": [],
     "file": "Iraq.svg",
     "topCities": [
       {
@@ -7149,6 +7145,7 @@
   {
     "id": "IE",
     "answer": "Ireland",
+    "aliases": [],
     "file": "Ireland.svg",
     "topCities": [
       {
@@ -7226,6 +7223,7 @@
   {
     "id": "IM",
     "answer": "Isle of Man",
+    "aliases": [],
     "file": "Isle_of_Man.svg",
     "topCities": [
       {
@@ -7275,6 +7273,7 @@
   {
     "id": "IL",
     "answer": "Israel",
+    "aliases": [],
     "file": "Israel.svg",
     "topCities": [
       {
@@ -7352,6 +7351,7 @@
   {
     "id": "IT",
     "answer": "Italy",
+    "aliases": [],
     "file": "Italy.svg",
     "topCities": [
       {
@@ -7429,6 +7429,7 @@
   {
     "id": "JM",
     "answer": "Jamaica",
+    "aliases": [],
     "file": "Jamaica.svg",
     "topCities": [
       {
@@ -7506,6 +7507,7 @@
   {
     "id": "JP",
     "answer": "Japan",
+    "aliases": [],
     "file": "Japan.svg",
     "topCities": [
       {
@@ -7583,6 +7585,7 @@
   {
     "id": "JE",
     "answer": "Jersey",
+    "aliases": [],
     "file": "Jersey.svg",
     "topCities": [
       {
@@ -7604,6 +7607,7 @@
   {
     "id": "JO",
     "answer": "Jordan",
+    "aliases": [],
     "file": "Jordan.svg",
     "topCities": [
       {
@@ -7681,6 +7685,7 @@
   {
     "id": "KZ",
     "answer": "Kazakhstan",
+    "aliases": [],
     "file": "Kazakhstan.svg",
     "topCities": [
       {
@@ -7758,6 +7763,7 @@
   {
     "id": "KE",
     "answer": "Kenya",
+    "aliases": [],
     "file": "Kenya.svg",
     "topCities": [
       {
@@ -7835,6 +7841,7 @@
   {
     "id": "KI",
     "answer": "Kiribati",
+    "aliases": [],
     "file": "Kiribati.svg",
     "topCities": [
       {
@@ -7910,162 +7917,87 @@
     ]
   },
   {
-    "id": "KP",
-    "answer": "Korea, Dem. People's Rep. of",
-    "file": "Korea__Dem__People_s_Rep__of.svg",
+    "id": "XK",
+    "answer": "Kosovo",
+    "aliases": [],
+    "file": "XK.svg",
     "topCities": [
       {
-        "name": "Pyongyang",
-        "population": 3222000,
-        "dem": 43,
-        "lat": 39.03385,
-        "lon": 125.75432
+        "name": "Pristina",
+        "population": 550000,
+        "dem": 597,
+        "lat": 42.67272,
+        "lon": 21.16688
       },
       {
-        "name": "Hamhŭng",
-        "population": 559056,
-        "dem": 16,
-        "lat": 39.91833,
-        "lon": 127.53639
+        "name": "Prizren",
+        "population": 171464,
+        "dem": 413,
+        "lat": 42.21389,
+        "lon": 20.73972
       },
       {
-        "name": "Namp’o",
-        "population": 455000,
-        "dem": 9,
-        "lat": 38.7375,
-        "lon": 125.40778
+        "name": "Mitrovicë",
+        "population": 107045,
+        "dem": 509,
+        "lat": 42.88333,
+        "lon": 20.86667
       },
       {
-        "name": "Sunch’ŏn",
-        "population": 437000,
-        "dem": 72,
-        "lat": 39.43167,
-        "lon": 125.93278
+        "name": "Gjakovë",
+        "population": 94158,
+        "dem": 362,
+        "lat": 42.38028,
+        "lon": 20.43083
       },
       {
-        "name": "Hŭngnam",
-        "population": 346082,
-        "dem": 3,
-        "lat": 39.84198,
-        "lon": 127.63206
+        "name": "Suva Reka",
+        "population": 72229,
+        "dem": 387,
+        "lat": 42.35861,
+        "lon": 20.825
       },
       {
-        "name": "Kaesŏng",
-        "population": 338155,
-        "dem": 42,
-        "lat": 37.97083,
-        "lon": 126.55444
+        "name": "Ferizaj",
+        "population": 59504,
+        "dem": 582,
+        "lat": 42.37056,
+        "lon": 21.15528
       },
       {
-        "name": "Wŏnsan",
-        "population": 329207,
-        "dem": 7,
-        "lat": 39.15278,
-        "lon": 127.44361
+        "name": "Glogovac",
+        "population": 58579,
+        "dem": 584,
+        "lat": 42.62833,
+        "lon": 20.89389
       },
       {
-        "name": "Chongjin",
-        "population": 327000,
-        "dem": 5,
-        "lat": 41.79556,
-        "lon": 129.77583
+        "name": "Gjilan",
+        "population": 51912,
+        "dem": 513,
+        "lat": 42.46045,
+        "lon": 21.46986
       },
       {
-        "name": "Sariwŏn",
-        "population": 310100,
-        "dem": 20,
-        "lat": 38.50722,
-        "lon": 125.75583
+        "name": "Deçan",
+        "population": 50500,
+        "dem": 611,
+        "lat": 42.54018,
+        "lon": 20.28793
       },
       {
-        "name": "Sinŭiju",
-        "population": 288112,
-        "dem": 6,
-        "lat": 40.10056,
-        "lon": 124.39806
-      }
-    ]
-  },
-  {
-    "id": "KR",
-    "answer": "Korea, Republic of",
-    "file": "Korea__Republic_of.svg",
-    "topCities": [
-      {
-        "name": "Seoul",
-        "population": 10349312,
-        "dem": 38,
-        "lat": 37.566,
-        "lon": 126.9784
-      },
-      {
-        "name": "Busan",
-        "population": 3678555,
-        "dem": 15,
-        "lat": 35.10168,
-        "lon": 129.03004
-      },
-      {
-        "name": "Incheon",
-        "population": 2954955,
-        "dem": 43,
-        "lat": 37.45646,
-        "lon": 126.70515
-      },
-      {
-        "name": "Daegu",
-        "population": 2566540,
-        "dem": 45,
-        "lat": 35.87028,
-        "lon": 128.59111
-      },
-      {
-        "name": "Gwangju",
-        "population": 1490092,
-        "dem": 47,
-        "lat": 35.15472,
-        "lon": 126.91556
-      },
-      {
-        "name": "Daejeon",
-        "population": 1469543,
-        "dem": 58,
-        "lat": 36.34913,
-        "lon": 127.38493
-      },
-      {
-        "name": "Suwon",
-        "population": 1241311,
-        "dem": 58,
-        "lat": 37.29111,
-        "lon": 127.00889
-      },
-      {
-        "name": "Goyang-si",
-        "population": 1073069,
-        "dem": 19,
-        "lat": 37.65639,
-        "lon": 126.835
-      },
-      {
-        "name": "Seongnam-si",
-        "population": 1031935,
-        "dem": 80,
-        "lat": 37.43861,
-        "lon": 127.13778
-      },
-      {
-        "name": "Ulsan",
-        "population": 962865,
-        "dem": 10,
-        "lat": 35.53722,
-        "lon": 129.31667
+        "name": "Pejë",
+        "population": 48962,
+        "dem": 518,
+        "lat": 42.65913,
+        "lon": 20.28828
       }
     ]
   },
   {
     "id": "KW",
     "answer": "Kuwait",
+    "aliases": [],
     "file": "Kuwait.svg",
     "topCities": [
       {
@@ -8143,6 +8075,7 @@
   {
     "id": "KG",
     "answer": "Kyrgyzstan",
+    "aliases": [],
     "file": "Kyrgyzstan.svg",
     "topCities": [
       {
@@ -8219,7 +8152,12 @@
   },
   {
     "id": "LA",
-    "answer": "Lao People's Dem. Rep.",
+    "answer": "Laos",
+    "aliases": [
+      "Lao People's Dem. Rep.",
+      "Lao PDR",
+      "Lao"
+    ],
     "file": "Lao_People_s_Dem__Rep_.svg",
     "topCities": [
       {
@@ -8297,6 +8235,7 @@
   {
     "id": "LV",
     "answer": "Latvia",
+    "aliases": [],
     "file": "Latvia.svg",
     "topCities": [
       {
@@ -8374,6 +8313,7 @@
   {
     "id": "LB",
     "answer": "Lebanon",
+    "aliases": [],
     "file": "Lebanon.svg",
     "topCities": [
       {
@@ -8451,6 +8391,7 @@
   {
     "id": "LS",
     "answer": "Lesotho",
+    "aliases": [],
     "file": "Lesotho.svg",
     "topCities": [
       {
@@ -8528,6 +8469,7 @@
   {
     "id": "LR",
     "answer": "Liberia",
+    "aliases": [],
     "file": "Liberia.svg",
     "topCities": [
       {
@@ -8604,7 +8546,10 @@
   },
   {
     "id": "LY",
-    "answer": "Libyan Arab Jamahiriya",
+    "answer": "Libya",
+    "aliases": [
+      "Libyan Arab Jamahiriya"
+    ],
     "file": "Libyan_Arab_Jamahiriya.svg",
     "topCities": [
       {
@@ -8682,6 +8627,7 @@
   {
     "id": "LI",
     "answer": "Liechtenstein",
+    "aliases": [],
     "file": "Liechtenstein.svg",
     "topCities": [
       {
@@ -8759,6 +8705,7 @@
   {
     "id": "LT",
     "answer": "Lithuania",
+    "aliases": [],
     "file": "Lithuania.svg",
     "topCities": [
       {
@@ -8836,6 +8783,7 @@
   {
     "id": "LU",
     "answer": "Luxembourg",
+    "aliases": [],
     "file": "Luxembourg.svg",
     "topCities": [
       {
@@ -8912,7 +8860,11 @@
   },
   {
     "id": "MO",
-    "answer": "Macau, China",
+    "answer": "Macau",
+    "aliases": [
+      "Macao",
+      "Macau, China"
+    ],
     "file": "Macau__China.svg",
     "topCities": [
       {
@@ -8925,85 +8877,9 @@
     ]
   },
   {
-    "id": "MK",
-    "answer": "Macedonia, The former Yugoslav Rep. of",
-    "file": "Macedonia__The_former_Yugoslav_Rep__of.svg",
-    "topCities": [
-      {
-        "name": "Skopje",
-        "population": 474889,
-        "dem": 247,
-        "lat": 41.99646,
-        "lon": 21.43141
-      },
-      {
-        "name": "Kumanovo",
-        "population": 75051,
-        "dem": 344,
-        "lat": 42.13222,
-        "lon": 21.71444
-      },
-      {
-        "name": "Prilep",
-        "population": 73814,
-        "dem": 652,
-        "lat": 41.34514,
-        "lon": 21.55504
-      },
-      {
-        "name": "Bitola",
-        "population": 69287,
-        "dem": 615,
-        "lat": 41.03143,
-        "lon": 21.33474
-      },
-      {
-        "name": "Čair",
-        "population": 64773,
-        "dem": 270,
-        "lat": 42.01528,
-        "lon": 21.44111
-      },
-      {
-        "name": "Tetovo",
-        "population": 63176,
-        "dem": 466,
-        "lat": 42.00973,
-        "lon": 20.97155
-      },
-      {
-        "name": "Kisela Voda",
-        "population": 58216,
-        "dem": 239,
-        "lat": 41.94889,
-        "lon": 21.50278
-      },
-      {
-        "name": "Veles",
-        "population": 57873,
-        "dem": 210,
-        "lat": 41.71556,
-        "lon": 21.77556
-      },
-      {
-        "name": "Gostivar",
-        "population": 50974,
-        "dem": 535,
-        "lat": 41.79601,
-        "lon": 20.90819
-      },
-      {
-        "name": "Shtip",
-        "population": 48279,
-        "dem": 294,
-        "lat": 41.74583,
-        "lon": 22.19583
-      }
-    ]
-  },
-  {
     "id": "MG",
     "answer": "Madagascar",
+    "aliases": [],
     "file": "Madagascar.svg",
     "topCities": [
       {
@@ -9081,6 +8957,7 @@
   {
     "id": "MW",
     "answer": "Malawi",
+    "aliases": [],
     "file": "Malawi.svg",
     "topCities": [
       {
@@ -9158,6 +9035,7 @@
   {
     "id": "MY",
     "answer": "Malaysia",
+    "aliases": [],
     "file": "Malaysia.svg",
     "topCities": [
       {
@@ -9235,6 +9113,7 @@
   {
     "id": "MV",
     "answer": "Maldives",
+    "aliases": [],
     "file": "Maldives.svg",
     "topCities": [
       {
@@ -9312,6 +9191,7 @@
   {
     "id": "ML",
     "answer": "Mali",
+    "aliases": [],
     "file": "Mali.svg",
     "topCities": [
       {
@@ -9389,6 +9269,7 @@
   {
     "id": "MT",
     "answer": "Malta",
+    "aliases": [],
     "file": "Malta.svg",
     "topCities": [
       {
@@ -9466,6 +9347,7 @@
   {
     "id": "MH",
     "answer": "Marshall Islands",
+    "aliases": [],
     "file": "Marshall_Islands.svg",
     "topCities": [
       {
@@ -9543,6 +9425,7 @@
   {
     "id": "MQ",
     "answer": "Martinique",
+    "aliases": [],
     "file": "Martinique.svg",
     "topCities": [
       {
@@ -9620,6 +9503,7 @@
   {
     "id": "MR",
     "answer": "Mauritania",
+    "aliases": [],
     "file": "Mauritania.svg",
     "topCities": [
       {
@@ -9697,6 +9581,7 @@
   {
     "id": "MU",
     "answer": "Mauritius",
+    "aliases": [],
     "file": "Mauritius.svg",
     "topCities": [
       {
@@ -9772,8 +9657,87 @@
     ]
   },
   {
+    "id": "YT",
+    "answer": "Mayotte",
+    "aliases": [],
+    "file": "YT.svg",
+    "topCities": [
+      {
+        "name": "Mamoudzou",
+        "population": 54831,
+        "dem": 23,
+        "lat": -12.78234,
+        "lon": 45.22878
+      },
+      {
+        "name": "Koungou",
+        "population": 18118,
+        "dem": 40,
+        "lat": -12.73361,
+        "lon": 45.20417
+      },
+      {
+        "name": "Dzaoudzi",
+        "population": 15339,
+        "dem": 26,
+        "lat": -12.78339,
+        "lon": 45.25693
+      },
+      {
+        "name": "Dembeni",
+        "population": 10141,
+        "dem": 15,
+        "lat": -12.8436,
+        "lon": 45.18436
+      },
+      {
+        "name": "Sada",
+        "population": 9832,
+        "dem": 82,
+        "lat": -12.85055,
+        "lon": 45.10205
+      },
+      {
+        "name": "Pamandzi",
+        "population": 9077,
+        "dem": 23,
+        "lat": -12.79674,
+        "lon": 45.27938
+      },
+      {
+        "name": "Bandraboua",
+        "population": 7880,
+        "dem": 17,
+        "lat": -12.7044,
+        "lon": 45.12231
+      },
+      {
+        "name": "Mtsamboro",
+        "population": 7724,
+        "dem": 26,
+        "lat": -12.69982,
+        "lon": 45.06894
+      },
+      {
+        "name": "Tsingoni",
+        "population": 7602,
+        "dem": 56,
+        "lat": -12.78722,
+        "lon": 45.10278
+      },
+      {
+        "name": "Ouangani",
+        "population": 7272,
+        "dem": 100,
+        "lat": -12.84639,
+        "lon": 45.13611
+      }
+    ]
+  },
+  {
     "id": "MX",
     "answer": "Mexico",
+    "aliases": [],
     "file": "Mexico.svg",
     "topCities": [
       {
@@ -9849,22 +9813,85 @@
     ]
   },
   {
-    "id": "MF",
-    "answer": "MF",
-    "file": "MF.svg",
+    "id": "FM",
+    "answer": "Micronesia",
+    "aliases": [
+      "Federated States of Micronesia",
+      "FSM"
+    ],
+    "file": "FM.svg",
     "topCities": [
       {
-        "name": "Marigot",
-        "population": 5700,
+        "name": "Weno",
+        "population": 13856,
+        "dem": 3,
+        "lat": 7.44648,
+        "lon": 151.84135
+      },
+      {
+        "name": "Tofol",
+        "population": 9686,
         "dem": 9,
-        "lat": 18.06819,
-        "lon": -63.08302
+        "lat": 5.32479,
+        "lon": 163.00781
+      },
+      {
+        "name": "Colonia",
+        "population": 7371,
+        "dem": 10,
+        "lat": 9.51638,
+        "lon": 138.12167
+      },
+      {
+        "name": "Kolonia",
+        "population": 6074,
+        "dem": 36,
+        "lat": 6.964,
+        "lon": 158.2062
+      },
+      {
+        "name": "Kolonia Town",
+        "population": 5681,
+        "dem": 36,
+        "lat": 6.964,
+        "lon": 158.206
+      },
+      {
+        "name": "Nema",
+        "population": 995,
+        "dem": 12,
+        "lat": 6.98922,
+        "lon": 152.57377
+      },
+      {
+        "name": "Ngatik",
+        "population": 640,
+        "dem": 16,
+        "lat": 5.78849,
+        "lon": 157.15954
+      },
+      {
+        "name": "Murilo",
+        "population": 607,
+        "dem": 10,
+        "lat": 8.69242,
+        "lon": 152.33934
+      },
+      {
+        "name": "Fais",
+        "population": 215,
+        "dem": 20,
+        "lat": 9.766,
+        "lon": 140.52
       }
     ]
   },
   {
     "id": "MD",
-    "answer": "Moldova, Republic of",
+    "answer": "Moldova",
+    "aliases": [
+      "Moldova, Republic of"
+    ],
     "file": "Moldova__Republic_of.svg",
     "topCities": [
       {
@@ -9942,6 +9969,7 @@
   {
     "id": "MC",
     "answer": "Monaco",
+    "aliases": [],
     "file": "Monaco.svg",
     "topCities": [
       {
@@ -9991,6 +10019,7 @@
   {
     "id": "MN",
     "answer": "Mongolia",
+    "aliases": [],
     "file": "Mongolia.svg",
     "topCities": [
       {
@@ -10068,6 +10097,7 @@
   {
     "id": "ME",
     "answer": "Montenegro",
+    "aliases": [],
     "file": "Montenegro.svg",
     "topCities": [
       {
@@ -10145,6 +10175,7 @@
   {
     "id": "MS",
     "answer": "Montserrat",
+    "aliases": [],
     "file": "Montserrat.svg",
     "topCities": [
       {
@@ -10159,6 +10190,7 @@
   {
     "id": "MA",
     "answer": "Morocco",
+    "aliases": [],
     "file": "Morocco.svg",
     "topCities": [
       {
@@ -10236,6 +10268,7 @@
   {
     "id": "MZ",
     "answer": "Mozambique",
+    "aliases": [],
     "file": "Mozambique.svg",
     "topCities": [
       {
@@ -10313,6 +10346,9 @@
   {
     "id": "MM",
     "answer": "Myanmar",
+    "aliases": [
+      "Burma"
+    ],
     "file": "Myanmar.svg",
     "topCities": [
       {
@@ -10390,6 +10426,7 @@
   {
     "id": "NA",
     "answer": "Namibia",
+    "aliases": [],
     "file": "Namibia.svg",
     "topCities": [
       {
@@ -10467,6 +10504,7 @@
   {
     "id": "NR",
     "answer": "Nauru",
+    "aliases": [],
     "file": "Nauru.svg",
     "topCities": [
       {
@@ -10530,6 +10568,7 @@
   {
     "id": "NP",
     "answer": "Nepal",
+    "aliases": [],
     "file": "Nepal.svg",
     "topCities": [
       {
@@ -10607,6 +10646,10 @@
   {
     "id": "NL",
     "answer": "Netherlands",
+    "aliases": [
+      "Holland",
+      "The Netherlands"
+    ],
     "file": "Netherlands.svg",
     "topCities": [
       {
@@ -10684,6 +10727,7 @@
   {
     "id": "NC",
     "answer": "New Caledonia",
+    "aliases": [],
     "file": "New_Caledonia.svg",
     "topCities": [
       {
@@ -10761,6 +10805,7 @@
   {
     "id": "NZ",
     "answer": "New Zealand",
+    "aliases": [],
     "file": "New_Zealand.svg",
     "topCities": [
       {
@@ -10838,6 +10883,7 @@
   {
     "id": "NI",
     "answer": "Nicaragua",
+    "aliases": [],
     "file": "Nicaragua.svg",
     "topCities": [
       {
@@ -10915,6 +10961,7 @@
   {
     "id": "NE",
     "answer": "Niger",
+    "aliases": [],
     "file": "Niger.svg",
     "topCities": [
       {
@@ -10992,6 +11039,7 @@
   {
     "id": "NG",
     "answer": "Nigeria",
+    "aliases": [],
     "file": "Nigeria.svg",
     "topCities": [
       {
@@ -11069,6 +11117,7 @@
   {
     "id": "NU",
     "answer": "Niue",
+    "aliases": [],
     "file": "Niue.svg",
     "topCities": [
       {
@@ -11083,6 +11132,7 @@
   {
     "id": "NF",
     "answer": "Norfolk Island",
+    "aliases": [],
     "file": "Norfolk_Island.svg",
     "topCities": [
       {
@@ -11095,8 +11145,172 @@
     ]
   },
   {
+    "id": "KP",
+    "answer": "North Korea",
+    "aliases": [
+      "Korea, Dem. People's Rep. of",
+      "DPRK"
+    ],
+    "file": "Korea__Dem__People_s_Rep__of.svg",
+    "topCities": [
+      {
+        "name": "Pyongyang",
+        "population": 3222000,
+        "dem": 43,
+        "lat": 39.03385,
+        "lon": 125.75432
+      },
+      {
+        "name": "Hamhŭng",
+        "population": 559056,
+        "dem": 16,
+        "lat": 39.91833,
+        "lon": 127.53639
+      },
+      {
+        "name": "Namp’o",
+        "population": 455000,
+        "dem": 9,
+        "lat": 38.7375,
+        "lon": 125.40778
+      },
+      {
+        "name": "Sunch’ŏn",
+        "population": 437000,
+        "dem": 72,
+        "lat": 39.43167,
+        "lon": 125.93278
+      },
+      {
+        "name": "Hŭngnam",
+        "population": 346082,
+        "dem": 3,
+        "lat": 39.84198,
+        "lon": 127.63206
+      },
+      {
+        "name": "Kaesŏng",
+        "population": 338155,
+        "dem": 42,
+        "lat": 37.97083,
+        "lon": 126.55444
+      },
+      {
+        "name": "Wŏnsan",
+        "population": 329207,
+        "dem": 7,
+        "lat": 39.15278,
+        "lon": 127.44361
+      },
+      {
+        "name": "Chongjin",
+        "population": 327000,
+        "dem": 5,
+        "lat": 41.79556,
+        "lon": 129.77583
+      },
+      {
+        "name": "Sariwŏn",
+        "population": 310100,
+        "dem": 20,
+        "lat": 38.50722,
+        "lon": 125.75583
+      },
+      {
+        "name": "Sinŭiju",
+        "population": 288112,
+        "dem": 6,
+        "lat": 40.10056,
+        "lon": 124.39806
+      }
+    ]
+  },
+  {
+    "id": "MK",
+    "answer": "North Macedonia",
+    "aliases": [
+      "Macedonia",
+      "Macedonia, The former Yugoslav Rep. of",
+      "FYROM"
+    ],
+    "file": "Macedonia__The_former_Yugoslav_Rep__of.svg",
+    "topCities": [
+      {
+        "name": "Skopje",
+        "population": 474889,
+        "dem": 247,
+        "lat": 41.99646,
+        "lon": 21.43141
+      },
+      {
+        "name": "Kumanovo",
+        "population": 75051,
+        "dem": 344,
+        "lat": 42.13222,
+        "lon": 21.71444
+      },
+      {
+        "name": "Prilep",
+        "population": 73814,
+        "dem": 652,
+        "lat": 41.34514,
+        "lon": 21.55504
+      },
+      {
+        "name": "Bitola",
+        "population": 69287,
+        "dem": 615,
+        "lat": 41.03143,
+        "lon": 21.33474
+      },
+      {
+        "name": "Čair",
+        "population": 64773,
+        "dem": 270,
+        "lat": 42.01528,
+        "lon": 21.44111
+      },
+      {
+        "name": "Tetovo",
+        "population": 63176,
+        "dem": 466,
+        "lat": 42.00973,
+        "lon": 20.97155
+      },
+      {
+        "name": "Kisela Voda",
+        "population": 58216,
+        "dem": 239,
+        "lat": 41.94889,
+        "lon": 21.50278
+      },
+      {
+        "name": "Veles",
+        "population": 57873,
+        "dem": 210,
+        "lat": 41.71556,
+        "lon": 21.77556
+      },
+      {
+        "name": "Gostivar",
+        "population": 50974,
+        "dem": 535,
+        "lat": 41.79601,
+        "lon": 20.90819
+      },
+      {
+        "name": "Shtip",
+        "population": 48279,
+        "dem": 294,
+        "lat": 41.74583,
+        "lon": 22.19583
+      }
+    ]
+  },
+  {
     "id": "MP",
     "answer": "Northern Mariana Islands",
+    "aliases": [],
     "file": "Northern_Mariana_Islands.svg",
     "topCities": [
       {
@@ -11118,6 +11332,7 @@
   {
     "id": "NO",
     "answer": "Norway",
+    "aliases": [],
     "file": "Norway.svg",
     "topCities": [
       {
@@ -11195,6 +11410,7 @@
   {
     "id": "OM",
     "answer": "Oman",
+    "aliases": [],
     "file": "Oman.svg",
     "topCities": [
       {
@@ -11272,6 +11488,7 @@
   {
     "id": "PK",
     "answer": "Pakistan",
+    "aliases": [],
     "file": "Pakistan.svg",
     "topCities": [
       {
@@ -11349,6 +11566,7 @@
   {
     "id": "PW",
     "answer": "Palau",
+    "aliases": [],
     "file": "Palau.svg",
     "topCities": [
       {
@@ -11424,8 +11642,91 @@
     ]
   },
   {
+    "id": "PS",
+    "answer": "Palestine",
+    "aliases": [
+      "West Bank and Gaza Strip",
+      "State of Palestine",
+      "Palestinian Territories"
+    ],
+    "file": "West_Bank_and_Gaza_Strip.svg",
+    "topCities": [
+      {
+        "name": "East Jerusalem",
+        "population": 428304,
+        "dem": 759,
+        "lat": 31.78336,
+        "lon": 35.23388
+      },
+      {
+        "name": "Gaza",
+        "population": 410000,
+        "dem": 38,
+        "lat": 31.50161,
+        "lon": 34.46672
+      },
+      {
+        "name": "Khān Yūnis",
+        "population": 173183,
+        "dem": 55,
+        "lat": 31.34018,
+        "lon": 34.30627
+      },
+      {
+        "name": "Hebron",
+        "population": 160470,
+        "dem": 903,
+        "lat": 31.52935,
+        "lon": 35.0938
+      },
+      {
+        "name": "Nablus",
+        "population": 130326,
+        "dem": 569,
+        "lat": 32.22111,
+        "lon": 35.25444
+      },
+      {
+        "name": "Rafaḩ",
+        "population": 126305,
+        "dem": 30,
+        "lat": 31.29722,
+        "lon": 34.24357
+      },
+      {
+        "name": "Dayr al Balaḩ",
+        "population": 59504,
+        "dem": 17,
+        "lat": 31.41834,
+        "lon": 34.34933
+      },
+      {
+        "name": "Bayt Lāhyā",
+        "population": 56919,
+        "dem": 33,
+        "lat": 31.5464,
+        "lon": 34.49514
+      },
+      {
+        "name": "Ţūlkarm",
+        "population": 44169,
+        "dem": 107,
+        "lat": 32.31156,
+        "lon": 35.0269
+      },
+      {
+        "name": "Ma‘ale Adummim",
+        "population": 38193,
+        "dem": 498,
+        "lat": 31.7774,
+        "lon": 35.29875
+      }
+    ]
+  },
+  {
     "id": "PA",
     "answer": "Panama",
+    "aliases": [],
     "file": "Panama.svg",
     "topCities": [
       {
@@ -11503,6 +11804,7 @@
   {
     "id": "PG",
     "answer": "Papua New Guinea",
+    "aliases": [],
     "file": "Papua_New_Guinea.svg",
     "topCities": [
       {
@@ -11580,6 +11882,7 @@
   {
     "id": "PY",
     "answer": "Paraguay",
+    "aliases": [],
     "file": "Paraguay.svg",
     "topCities": [
       {
@@ -11657,6 +11960,7 @@
   {
     "id": "PE",
     "answer": "Peru",
+    "aliases": [],
     "file": "Peru.svg",
     "topCities": [
       {
@@ -11734,6 +12038,7 @@
   {
     "id": "PH",
     "answer": "Philippines",
+    "aliases": [],
     "file": "Philippines.svg",
     "topCities": [
       {
@@ -11810,7 +12115,10 @@
   },
   {
     "id": "PN",
-    "answer": "PN",
+    "answer": "Pitcairn Islands",
+    "aliases": [
+      "Pitcairn"
+    ],
     "file": "PN.svg",
     "topCities": [
       {
@@ -11825,6 +12133,7 @@
   {
     "id": "PL",
     "answer": "Poland",
+    "aliases": [],
     "file": "Poland.svg",
     "topCities": [
       {
@@ -11902,6 +12211,7 @@
   {
     "id": "PT",
     "answer": "Portugal",
+    "aliases": [],
     "file": "Portugal.svg",
     "topCities": [
       {
@@ -11979,6 +12289,7 @@
   {
     "id": "PR",
     "answer": "Puerto Rico",
+    "aliases": [],
     "file": "Puerto_Rico.svg",
     "topCities": [
       {
@@ -12056,6 +12367,7 @@
   {
     "id": "QA",
     "answer": "Qatar",
+    "aliases": [],
     "file": "Qatar.svg",
     "topCities": [
       {
@@ -12131,8 +12443,91 @@
     ]
   },
   {
+    "id": "CG",
+    "answer": "Republic of the Congo",
+    "aliases": [
+      "Congo",
+      "Congo-Brazzaville",
+      "Congo Republic"
+    ],
+    "file": "Congo.svg",
+    "topCities": [
+      {
+        "name": "Brazzaville",
+        "population": 1284609,
+        "dem": 284,
+        "lat": -4.26613,
+        "lon": 15.28318
+      },
+      {
+        "name": "Pointe-Noire",
+        "population": 659084,
+        "dem": 12,
+        "lat": -4.77609,
+        "lon": 11.86352
+      },
+      {
+        "name": "Dolisie",
+        "population": 103894,
+        "dem": 332,
+        "lat": -4.19834,
+        "lon": 12.66664
+      },
+      {
+        "name": "Kayes",
+        "population": 58737,
+        "dem": 165,
+        "lat": -4.20493,
+        "lon": 13.28608
+      },
+      {
+        "name": "Owando",
+        "population": 23952,
+        "dem": 355,
+        "lat": -0.48193,
+        "lon": 15.89988
+      },
+      {
+        "name": "Ouésso",
+        "population": 23915,
+        "dem": 348,
+        "lat": 1.61361,
+        "lon": 16.05167
+      },
+      {
+        "name": "Loandjili",
+        "population": 23204,
+        "dem": 7,
+        "lat": -4.75611,
+        "lon": 11.85778
+      },
+      {
+        "name": "Madingou",
+        "population": 22760,
+        "dem": 216,
+        "lat": -4.15361,
+        "lon": 13.55
+      },
+      {
+        "name": "Gamboma",
+        "population": 20877,
+        "dem": 366,
+        "lat": -1.87639,
+        "lon": 15.86444
+      },
+      {
+        "name": "Impfondo",
+        "population": 20859,
+        "dem": 323,
+        "lat": 1.61804,
+        "lon": 18.05981
+      }
+    ]
+  },
+  {
     "id": "RO",
     "answer": "Romania",
+    "aliases": [],
     "file": "Romania.svg",
     "topCities": [
       {
@@ -12209,7 +12604,10 @@
   },
   {
     "id": "RU",
-    "answer": "Russian Federation",
+    "answer": "Russia",
+    "aliases": [
+      "Russian Federation"
+    ],
     "file": "Russian_Federation.svg",
     "topCities": [
       {
@@ -12287,6 +12685,7 @@
   {
     "id": "RW",
     "answer": "Rwanda",
+    "aliases": [],
     "file": "Rwanda.svg",
     "topCities": [
       {
@@ -12364,6 +12763,7 @@
   {
     "id": "RE",
     "answer": "Réunion",
+    "aliases": [],
     "file": "Réunion.svg",
     "topCities": [
       {
@@ -12439,8 +12839,31 @@
     ]
   },
   {
+    "id": "BL",
+    "answer": "Saint Barthélemy",
+    "aliases": [
+      "St Barts",
+      "St Barths",
+      "Saint Barths",
+      "St Barthelemy"
+    ],
+    "file": "BL.svg",
+    "topCities": [
+      {
+        "name": "Gustavia",
+        "population": 5988,
+        "dem": 6,
+        "lat": 17.89618,
+        "lon": -62.84978
+      }
+    ]
+  },
+  {
     "id": "SH",
     "answer": "Saint Helena",
+    "aliases": [
+      "St Helena"
+    ],
     "file": "Saint_Helena.svg",
     "topCities": [
       {
@@ -12469,6 +12892,10 @@
   {
     "id": "KN",
     "answer": "Saint Kitts and Nevis",
+    "aliases": [
+      "St Kitts and Nevis",
+      "St Kitts"
+    ],
     "file": "Saint_Kitts_and_Nevis.svg",
     "topCities": [
       {
@@ -12546,6 +12973,9 @@
   {
     "id": "LC",
     "answer": "Saint Lucia",
+    "aliases": [
+      "St Lucia"
+    ],
     "file": "Saint_Lucia.svg",
     "topCities": [
       {
@@ -12621,8 +13051,29 @@
     ]
   },
   {
+    "id": "MF",
+    "answer": "Saint Martin",
+    "aliases": [
+      "St Martin",
+      "Saint-Martin"
+    ],
+    "file": "MF.svg",
+    "topCities": [
+      {
+        "name": "Marigot",
+        "population": 5700,
+        "dem": 9,
+        "lat": 18.06819,
+        "lon": -63.08302
+      }
+    ]
+  },
+  {
     "id": "PM",
     "answer": "Saint Pierre and Miquelon",
+    "aliases": [
+      "St Pierre and Miquelon"
+    ],
     "file": "Saint_Pierre_and_Miquelon.svg",
     "topCities": [
       {
@@ -12644,6 +13095,11 @@
   {
     "id": "VC",
     "answer": "Saint Vincent and the Grenadines",
+    "aliases": [
+      "St Vincent and the Grenadines",
+      "St Vincent",
+      "Saint Vincent"
+    ],
     "file": "Saint_Vincent_and_the_Grenadines.svg",
     "topCities": [
       {
@@ -12714,6 +13170,7 @@
   {
     "id": "WS",
     "answer": "Samoa",
+    "aliases": [],
     "file": "Samoa.svg",
     "topCities": [
       {
@@ -12791,6 +13248,7 @@
   {
     "id": "SM",
     "answer": "San Marino",
+    "aliases": [],
     "file": "San_Marino.svg",
     "topCities": [
       {
@@ -12861,6 +13319,10 @@
   {
     "id": "ST",
     "answer": "Sao Tome and Principe",
+    "aliases": [
+      "São Tomé and Príncipe",
+      "Sao Tome"
+    ],
     "file": "Sao_Tome_and_Principe.svg",
     "topCities": [
       {
@@ -12882,6 +13344,7 @@
   {
     "id": "SA",
     "answer": "Saudi Arabia",
+    "aliases": [],
     "file": "Saudi_Arabia.svg",
     "topCities": [
       {
@@ -12959,6 +13422,7 @@
   {
     "id": "SN",
     "answer": "Senegal",
+    "aliases": [],
     "file": "Senegal.svg",
     "topCities": [
       {
@@ -13036,6 +13500,7 @@
   {
     "id": "RS",
     "answer": "Serbia",
+    "aliases": [],
     "file": "Serbia.svg",
     "topCities": [
       {
@@ -13113,6 +13578,7 @@
   {
     "id": "SC",
     "answer": "Seychelles",
+    "aliases": [],
     "file": "Seychelles.svg",
     "topCities": [
       {
@@ -13176,6 +13642,7 @@
   {
     "id": "SL",
     "answer": "Sierra Leone",
+    "aliases": [],
     "file": "Sierra_Leone.svg",
     "topCities": [
       {
@@ -13253,6 +13720,7 @@
   {
     "id": "SG",
     "answer": "Singapore",
+    "aliases": [],
     "file": "Singapore.svg",
     "topCities": [
       {
@@ -13293,29 +13761,47 @@
     ]
   },
   {
-    "id": "SJ",
-    "answer": "SJ",
-    "file": "SJ.svg",
+    "id": "SX",
+    "answer": "Sint Maarten",
+    "aliases": [
+      "St Maarten"
+    ],
+    "file": "SX.svg",
     "topCities": [
       {
-        "name": "Longyearbyen",
-        "population": 2368,
-        "dem": 1,
-        "lat": 78.22334,
-        "lon": 15.64689
+        "name": "Cul de Sac",
+        "population": 8467,
+        "dem": 24,
+        "lat": 18.04852,
+        "lon": -63.06513
       },
       {
-        "name": "Olonkinbyen",
-        "population": 14,
-        "dem": 1,
-        "lat": 70.9221,
-        "lon": -8.7187
+        "name": "Lower Prince’s Quarter",
+        "population": 8000,
+        "dem": 40,
+        "lat": 18.04987,
+        "lon": -63.03789
+      },
+      {
+        "name": "Koolbaai",
+        "population": 6000,
+        "dem": 16,
+        "lat": 18.04048,
+        "lon": -63.08397
+      },
+      {
+        "name": "Philipsburg",
+        "population": 1400,
+        "dem": 0,
+        "lat": 18.026,
+        "lon": -63.04582
       }
     ]
   },
   {
     "id": "SK",
     "answer": "Slovakia",
+    "aliases": [],
     "file": "Slovakia.svg",
     "topCities": [
       {
@@ -13393,6 +13879,7 @@
   {
     "id": "SI",
     "answer": "Slovenia",
+    "aliases": [],
     "file": "Slovenia.svg",
     "topCities": [
       {
@@ -13470,6 +13957,7 @@
   {
     "id": "SB",
     "answer": "Solomon Islands",
+    "aliases": [],
     "file": "Solomon_Islands.svg",
     "topCities": [
       {
@@ -13533,6 +14021,7 @@
   {
     "id": "SO",
     "answer": "Somalia",
+    "aliases": [],
     "file": "Somalia.svg",
     "topCities": [
       {
@@ -13610,6 +14099,7 @@
   {
     "id": "ZA",
     "answer": "South Africa",
+    "aliases": [],
     "file": "South_Africa.svg",
     "topCities": [
       {
@@ -13685,8 +14175,110 @@
     ]
   },
   {
+    "id": "GS",
+    "answer": "South Georgia and the South Sandwich Islands",
+    "aliases": [
+      "South Georgia",
+      "South Sandwich Islands"
+    ],
+    "file": "GS.svg",
+    "topCities": [
+      {
+        "name": "Grytviken",
+        "population": 2,
+        "dem": 4,
+        "lat": -54.28111,
+        "lon": -36.5092
+      }
+    ]
+  },
+  {
+    "id": "KR",
+    "answer": "South Korea",
+    "aliases": [
+      "Korea, Republic of",
+      "Republic of Korea"
+    ],
+    "file": "Korea__Republic_of.svg",
+    "topCities": [
+      {
+        "name": "Seoul",
+        "population": 10349312,
+        "dem": 38,
+        "lat": 37.566,
+        "lon": 126.9784
+      },
+      {
+        "name": "Busan",
+        "population": 3678555,
+        "dem": 15,
+        "lat": 35.10168,
+        "lon": 129.03004
+      },
+      {
+        "name": "Incheon",
+        "population": 2954955,
+        "dem": 43,
+        "lat": 37.45646,
+        "lon": 126.70515
+      },
+      {
+        "name": "Daegu",
+        "population": 2566540,
+        "dem": 45,
+        "lat": 35.87028,
+        "lon": 128.59111
+      },
+      {
+        "name": "Gwangju",
+        "population": 1490092,
+        "dem": 47,
+        "lat": 35.15472,
+        "lon": 126.91556
+      },
+      {
+        "name": "Daejeon",
+        "population": 1469543,
+        "dem": 58,
+        "lat": 36.34913,
+        "lon": 127.38493
+      },
+      {
+        "name": "Suwon",
+        "population": 1241311,
+        "dem": 58,
+        "lat": 37.29111,
+        "lon": 127.00889
+      },
+      {
+        "name": "Goyang-si",
+        "population": 1073069,
+        "dem": 19,
+        "lat": 37.65639,
+        "lon": 126.835
+      },
+      {
+        "name": "Seongnam-si",
+        "population": 1031935,
+        "dem": 80,
+        "lat": 37.43861,
+        "lon": 127.13778
+      },
+      {
+        "name": "Ulsan",
+        "population": 962865,
+        "dem": 10,
+        "lat": 35.53722,
+        "lon": 129.31667
+      }
+    ]
+  },
+  {
     "id": "SS",
-    "answer": "South Sudan, The Republic of",
+    "answer": "South Sudan",
+    "aliases": [
+      "South Sudan, The Republic of"
+    ],
     "file": "South_Sudan__The_Republic_of.svg",
     "topCities": [
       {
@@ -13764,6 +14356,7 @@
   {
     "id": "ES",
     "answer": "Spain",
+    "aliases": [],
     "file": "Spain.svg",
     "topCities": [
       {
@@ -13841,6 +14434,7 @@
   {
     "id": "LK",
     "answer": "Sri Lanka",
+    "aliases": [],
     "file": "Sri_Lanka.svg",
     "topCities": [
       {
@@ -13917,7 +14511,10 @@
   },
   {
     "id": "SD",
-    "answer": "Sudan, The Republic of",
+    "answer": "Sudan",
+    "aliases": [
+      "Sudan, The Republic of"
+    ],
     "file": "Sudan__The_Republic_of.svg",
     "topCities": [
       {
@@ -13995,6 +14592,7 @@
   {
     "id": "SR",
     "answer": "Suriname",
+    "aliases": [],
     "file": "Suriname.svg",
     "topCities": [
       {
@@ -14070,85 +14668,33 @@
     ]
   },
   {
-    "id": "SZ",
-    "answer": "Swaziland",
-    "file": "Swaziland.svg",
+    "id": "SJ",
+    "answer": "Svalbard and Jan Mayen",
+    "aliases": [
+      "Svalbard"
+    ],
+    "file": "SJ.svg",
     "topCities": [
       {
-        "name": "Manzini",
-        "population": 110537,
-        "dem": 601,
-        "lat": -26.49884,
-        "lon": 31.38004
+        "name": "Longyearbyen",
+        "population": 2368,
+        "dem": 1,
+        "lat": 78.22334,
+        "lon": 15.64689
       },
       {
-        "name": "Mbabane",
-        "population": 76218,
-        "dem": 1209,
-        "lat": -26.31667,
-        "lon": 31.13333
-      },
-      {
-        "name": "Big Bend",
-        "population": 10342,
-        "dem": 109,
-        "lat": -26.81667,
-        "lon": 31.93333
-      },
-      {
-        "name": "Malkerns",
-        "population": 9724,
-        "dem": 684,
-        "lat": -26.56667,
-        "lon": 31.18333
-      },
-      {
-        "name": "Nhlangano",
-        "population": 9016,
-        "dem": 1051,
-        "lat": -27.11222,
-        "lon": 31.19833
-      },
-      {
-        "name": "Mhlume",
-        "population": 8652,
-        "dem": 258,
-        "lat": -26.03333,
-        "lon": 31.85
-      },
-      {
-        "name": "Hluti",
-        "population": 6763,
-        "dem": 530,
-        "lat": -27.21667,
-        "lon": 31.61667
-      },
-      {
-        "name": "Siteki",
-        "population": 6152,
-        "dem": 663,
-        "lat": -26.4525,
-        "lon": 31.94722
-      },
-      {
-        "name": "Piggs Peak",
-        "population": 5750,
-        "dem": 1018,
-        "lat": -25.96082,
-        "lon": 31.24666
-      },
-      {
-        "name": "Lobamba",
-        "population": 4557,
-        "dem": 694,
-        "lat": -26.46667,
-        "lon": 31.2
+        "name": "Olonkinbyen",
+        "population": 14,
+        "dem": 1,
+        "lat": 70.9221,
+        "lon": -8.7187
       }
     ]
   },
   {
     "id": "SE",
     "answer": "Sweden",
+    "aliases": [],
     "file": "Sweden.svg",
     "topCities": [
       {
@@ -14226,6 +14772,7 @@
   {
     "id": "CH",
     "answer": "Switzerland",
+    "aliases": [],
     "file": "Switzerland.svg",
     "topCities": [
       {
@@ -14301,43 +14848,11 @@
     ]
   },
   {
-    "id": "SX",
-    "answer": "SX",
-    "file": "SX.svg",
-    "topCities": [
-      {
-        "name": "Cul de Sac",
-        "population": 8467,
-        "dem": 24,
-        "lat": 18.04852,
-        "lon": -63.06513
-      },
-      {
-        "name": "Lower Prince’s Quarter",
-        "population": 8000,
-        "dem": 40,
-        "lat": 18.04987,
-        "lon": -63.03789
-      },
-      {
-        "name": "Koolbaai",
-        "population": 6000,
-        "dem": 16,
-        "lat": 18.04048,
-        "lon": -63.08397
-      },
-      {
-        "name": "Philipsburg",
-        "population": 1400,
-        "dem": 0,
-        "lat": 18.026,
-        "lon": -63.04582
-      }
-    ]
-  },
-  {
     "id": "SY",
-    "answer": "Syrian Arab Republic",
+    "answer": "Syria",
+    "aliases": [
+      "Syrian Arab Republic"
+    ],
     "file": "Syrian_Arab_Republic.svg",
     "topCities": [
       {
@@ -14414,7 +14929,11 @@
   },
   {
     "id": "TW",
-    "answer": "Taiwan, China",
+    "answer": "Taiwan",
+    "aliases": [
+      "Taiwan, China",
+      "Republic of China"
+    ],
     "file": "Taiwan__China.svg",
     "topCities": [
       {
@@ -14492,6 +15011,7 @@
   {
     "id": "TJ",
     "answer": "Tajikistan",
+    "aliases": [],
     "file": "Tajikistan.svg",
     "topCities": [
       {
@@ -14568,7 +15088,10 @@
   },
   {
     "id": "TZ",
-    "answer": "Tanzania, United Republic of",
+    "answer": "Tanzania",
+    "aliases": [
+      "Tanzania, United Republic of"
+    ],
     "file": "Tanzania__United_Republic_of.svg",
     "topCities": [
       {
@@ -14644,22 +15167,9 @@
     ]
   },
   {
-    "id": "TF",
-    "answer": "TF",
-    "file": "TF.svg",
-    "topCities": [
-      {
-        "name": "Port-aux-Français",
-        "population": 45,
-        "dem": 11,
-        "lat": -49.34916,
-        "lon": 70.21937
-      }
-    ]
-  },
-  {
     "id": "TH",
     "answer": "Thailand",
+    "aliases": [],
     "file": "Thailand.svg",
     "topCities": [
       {
@@ -14737,6 +15247,10 @@
   {
     "id": "TL",
     "answer": "Timor-Leste",
+    "aliases": [
+      "East Timor",
+      "Timor Leste"
+    ],
     "file": "Timor_Leste.svg",
     "topCities": [
       {
@@ -14814,6 +15328,7 @@
   {
     "id": "TG",
     "answer": "Togo",
+    "aliases": [],
     "file": "Togo.svg",
     "topCities": [
       {
@@ -14891,6 +15406,7 @@
   {
     "id": "TK",
     "answer": "Tokelau",
+    "aliases": [],
     "file": "Tokelau.svg",
     "topCities": [
       {
@@ -14919,6 +15435,7 @@
   {
     "id": "TO",
     "answer": "Tonga",
+    "aliases": [],
     "file": "Tonga.svg",
     "topCities": [
       {
@@ -14996,6 +15513,9 @@
   {
     "id": "TT",
     "answer": "Trinidad and Tobago",
+    "aliases": [
+      "Trinidad"
+    ],
     "file": "Trinidad_and_Tobago.svg",
     "topCities": [
       {
@@ -15073,6 +15593,7 @@
   {
     "id": "TN",
     "answer": "Tunisia",
+    "aliases": [],
     "file": "Tunisia.svg",
     "topCities": [
       {
@@ -15150,6 +15671,10 @@
   {
     "id": "TR",
     "answer": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ],
     "file": "Turkey.svg",
     "topCities": [
       {
@@ -15227,6 +15752,7 @@
   {
     "id": "TM",
     "answer": "Turkmenistan",
+    "aliases": [],
     "file": "Turkmenistan.svg",
     "topCities": [
       {
@@ -15304,6 +15830,9 @@
   {
     "id": "TC",
     "answer": "Turks and Caicos Islands",
+    "aliases": [
+      "Turks and Caicos"
+    ],
     "file": "Turks_and_Caicos_Islands.svg",
     "topCities": [
       {
@@ -15318,6 +15847,7 @@
   {
     "id": "TV",
     "answer": "Tuvalu",
+    "aliases": [],
     "file": "Tuvalu.svg",
     "topCities": [
       {
@@ -15381,6 +15911,7 @@
   {
     "id": "UG",
     "answer": "Uganda",
+    "aliases": [],
     "file": "Uganda.svg",
     "topCities": [
       {
@@ -15458,6 +15989,7 @@
   {
     "id": "UA",
     "answer": "Ukraine",
+    "aliases": [],
     "file": "Ukraine.svg",
     "topCities": [
       {
@@ -15535,6 +16067,10 @@
   {
     "id": "AE",
     "answer": "United Arab Emirates",
+    "aliases": [
+      "UAE",
+      "Emirates"
+    ],
     "file": "United_Arab_Emirates.svg",
     "topCities": [
       {
@@ -15612,6 +16148,15 @@
   {
     "id": "GB",
     "answer": "United Kingdom",
+    "aliases": [
+      "UK",
+      "Britain",
+      "Great Britain",
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
+    ],
     "file": "United_Kingdom.svg",
     "topCities": [
       {
@@ -15689,6 +16234,12 @@
   {
     "id": "US",
     "answer": "United States",
+    "aliases": [
+      "USA",
+      "America",
+      "United States of America",
+      "US"
+    ],
     "file": "United_States.svg",
     "topCities": [
       {
@@ -15766,6 +16317,7 @@
   {
     "id": "UY",
     "answer": "Uruguay",
+    "aliases": [],
     "file": "Uruguay.svg",
     "topCities": [
       {
@@ -15841,8 +16393,49 @@
     ]
   },
   {
+    "id": "VI",
+    "answer": "US Virgin Islands",
+    "aliases": [
+      "Virgin Islands (US)",
+      "United States Virgin Islands",
+      "American Virgin Islands"
+    ],
+    "file": "Virgin_Islands__US_.svg",
+    "topCities": [
+      {
+        "name": "Saint Croix",
+        "population": 50601,
+        "dem": 42,
+        "lat": 17.72751,
+        "lon": -64.74698
+      },
+      {
+        "name": "Charlotte Amalie",
+        "population": 20000,
+        "dem": 10,
+        "lat": 18.3419,
+        "lon": -64.9307
+      },
+      {
+        "name": "Cruz Bay",
+        "population": 2743,
+        "dem": 13,
+        "lat": 18.33134,
+        "lon": -64.79375
+      },
+      {
+        "name": "Christiansted",
+        "population": 1866,
+        "dem": 4,
+        "lat": 17.74681,
+        "lon": -64.70557
+      }
+    ]
+  },
+  {
     "id": "UZ",
     "answer": "Uzbekistan",
+    "aliases": [],
     "file": "Uzbekistan.svg",
     "topCities": [
       {
@@ -15918,22 +16511,9 @@
     ]
   },
   {
-    "id": "VA",
-    "answer": "VA",
-    "file": "VA.svg",
-    "topCities": [
-      {
-        "name": "Vatican City",
-        "population": 829,
-        "dem": 61,
-        "lat": 41.90268,
-        "lon": 12.45414
-      }
-    ]
-  },
-  {
     "id": "VU",
     "answer": "Vanuatu",
+    "aliases": [],
     "file": "Vanuatu.svg",
     "topCities": [
       {
@@ -15988,8 +16568,29 @@
     ]
   },
   {
+    "id": "VA",
+    "answer": "Vatican City",
+    "aliases": [
+      "Vatican",
+      "Holy See"
+    ],
+    "file": "VA.svg",
+    "topCities": [
+      {
+        "name": "Vatican City",
+        "population": 829,
+        "dem": 61,
+        "lat": 41.90268,
+        "lon": 12.45414
+      }
+    ]
+  },
+  {
     "id": "VE",
-    "answer": "Venezuela, Bolivarian Rep. of",
+    "answer": "Venezuela",
+    "aliases": [
+      "Venezuela, Bolivarian Rep. of"
+    ],
     "file": "Venezuela__Bolivarian_Rep__of.svg",
     "topCities": [
       {
@@ -16066,7 +16667,10 @@
   },
   {
     "id": "VN",
-    "answer": "Viet Nam",
+    "answer": "Vietnam",
+    "aliases": [
+      "Viet Nam"
+    ],
     "file": "Viet_Nam.svg",
     "topCities": [
       {
@@ -16142,43 +16746,11 @@
     ]
   },
   {
-    "id": "VI",
-    "answer": "Virgin Islands (US)",
-    "file": "Virgin_Islands__US_.svg",
-    "topCities": [
-      {
-        "name": "Saint Croix",
-        "population": 50601,
-        "dem": 42,
-        "lat": 17.72751,
-        "lon": -64.74698
-      },
-      {
-        "name": "Charlotte Amalie",
-        "population": 20000,
-        "dem": 10,
-        "lat": 18.3419,
-        "lon": -64.9307
-      },
-      {
-        "name": "Cruz Bay",
-        "population": 2743,
-        "dem": 13,
-        "lat": 18.33134,
-        "lon": -64.79375
-      },
-      {
-        "name": "Christiansted",
-        "population": 1866,
-        "dem": 4,
-        "lat": 17.74681,
-        "lon": -64.70557
-      }
-    ]
-  },
-  {
     "id": "WF",
-    "answer": "Wallis and Futuna Islands",
+    "answer": "Wallis and Futuna",
+    "aliases": [
+      "Wallis and Futuna Islands"
+    ],
     "file": "Wallis_and_Futuna_Islands.svg",
     "topCities": [
       {
@@ -16205,85 +16777,9 @@
     ]
   },
   {
-    "id": "PS",
-    "answer": "West Bank and Gaza Strip",
-    "file": "West_Bank_and_Gaza_Strip.svg",
-    "topCities": [
-      {
-        "name": "East Jerusalem",
-        "population": 428304,
-        "dem": 759,
-        "lat": 31.78336,
-        "lon": 35.23388
-      },
-      {
-        "name": "Gaza",
-        "population": 410000,
-        "dem": 38,
-        "lat": 31.50161,
-        "lon": 34.46672
-      },
-      {
-        "name": "Khān Yūnis",
-        "population": 173183,
-        "dem": 55,
-        "lat": 31.34018,
-        "lon": 34.30627
-      },
-      {
-        "name": "Hebron",
-        "population": 160470,
-        "dem": 903,
-        "lat": 31.52935,
-        "lon": 35.0938
-      },
-      {
-        "name": "Nablus",
-        "population": 130326,
-        "dem": 569,
-        "lat": 32.22111,
-        "lon": 35.25444
-      },
-      {
-        "name": "Rafaḩ",
-        "population": 126305,
-        "dem": 30,
-        "lat": 31.29722,
-        "lon": 34.24357
-      },
-      {
-        "name": "Dayr al Balaḩ",
-        "population": 59504,
-        "dem": 17,
-        "lat": 31.41834,
-        "lon": 34.34933
-      },
-      {
-        "name": "Bayt Lāhyā",
-        "population": 56919,
-        "dem": 33,
-        "lat": 31.5464,
-        "lon": 34.49514
-      },
-      {
-        "name": "Ţūlkarm",
-        "population": 44169,
-        "dem": 107,
-        "lat": 32.31156,
-        "lon": 35.0269
-      },
-      {
-        "name": "Ma‘ale Adummim",
-        "population": 38193,
-        "dem": 498,
-        "lat": 31.7774,
-        "lon": 35.29875
-      }
-    ]
-  },
-  {
     "id": "EH",
     "answer": "Western Sahara",
+    "aliases": [],
     "file": "Western_Sahara.svg",
     "topCities": [
       {
@@ -16317,85 +16813,9 @@
     ]
   },
   {
-    "id": "XK",
-    "answer": "XK",
-    "file": "XK.svg",
-    "topCities": [
-      {
-        "name": "Pristina",
-        "population": 550000,
-        "dem": 597,
-        "lat": 42.67272,
-        "lon": 21.16688
-      },
-      {
-        "name": "Prizren",
-        "population": 171464,
-        "dem": 413,
-        "lat": 42.21389,
-        "lon": 20.73972
-      },
-      {
-        "name": "Mitrovicë",
-        "population": 107045,
-        "dem": 509,
-        "lat": 42.88333,
-        "lon": 20.86667
-      },
-      {
-        "name": "Gjakovë",
-        "population": 94158,
-        "dem": 362,
-        "lat": 42.38028,
-        "lon": 20.43083
-      },
-      {
-        "name": "Suva Reka",
-        "population": 72229,
-        "dem": 387,
-        "lat": 42.35861,
-        "lon": 20.825
-      },
-      {
-        "name": "Ferizaj",
-        "population": 59504,
-        "dem": 582,
-        "lat": 42.37056,
-        "lon": 21.15528
-      },
-      {
-        "name": "Glogovac",
-        "population": 58579,
-        "dem": 584,
-        "lat": 42.62833,
-        "lon": 20.89389
-      },
-      {
-        "name": "Gjilan",
-        "population": 51912,
-        "dem": 513,
-        "lat": 42.46045,
-        "lon": 21.46986
-      },
-      {
-        "name": "Deçan",
-        "population": 50500,
-        "dem": 611,
-        "lat": 42.54018,
-        "lon": 20.28793
-      },
-      {
-        "name": "Pejë",
-        "population": 48962,
-        "dem": 518,
-        "lat": 42.65913,
-        "lon": 20.28828
-      }
-    ]
-  },
-  {
     "id": "YE",
     "answer": "Yemen",
+    "aliases": [],
     "file": "Yemen.svg",
     "topCities": [
       {
@@ -16471,85 +16891,9 @@
     ]
   },
   {
-    "id": "YT",
-    "answer": "YT",
-    "file": "YT.svg",
-    "topCities": [
-      {
-        "name": "Mamoudzou",
-        "population": 54831,
-        "dem": 23,
-        "lat": -12.78234,
-        "lon": 45.22878
-      },
-      {
-        "name": "Koungou",
-        "population": 18118,
-        "dem": 40,
-        "lat": -12.73361,
-        "lon": 45.20417
-      },
-      {
-        "name": "Dzaoudzi",
-        "population": 15339,
-        "dem": 26,
-        "lat": -12.78339,
-        "lon": 45.25693
-      },
-      {
-        "name": "Dembeni",
-        "population": 10141,
-        "dem": 15,
-        "lat": -12.8436,
-        "lon": 45.18436
-      },
-      {
-        "name": "Sada",
-        "population": 9832,
-        "dem": 82,
-        "lat": -12.85055,
-        "lon": 45.10205
-      },
-      {
-        "name": "Pamandzi",
-        "population": 9077,
-        "dem": 23,
-        "lat": -12.79674,
-        "lon": 45.27938
-      },
-      {
-        "name": "Bandraboua",
-        "population": 7880,
-        "dem": 17,
-        "lat": -12.7044,
-        "lon": 45.12231
-      },
-      {
-        "name": "Mtsamboro",
-        "population": 7724,
-        "dem": 26,
-        "lat": -12.69982,
-        "lon": 45.06894
-      },
-      {
-        "name": "Tsingoni",
-        "population": 7602,
-        "dem": 56,
-        "lat": -12.78722,
-        "lon": 45.10278
-      },
-      {
-        "name": "Ouangani",
-        "population": 7272,
-        "dem": 100,
-        "lat": -12.84639,
-        "lon": 45.13611
-      }
-    ]
-  },
-  {
     "id": "ZM",
     "answer": "Zambia",
+    "aliases": [],
     "file": "Zambia.svg",
     "topCities": [
       {
@@ -16627,6 +16971,7 @@
   {
     "id": "ZW",
     "answer": "Zimbabwe",
+    "aliases": [],
     "file": "Zimbabwe.svg",
     "topCities": [
       {
@@ -16698,6 +17043,86 @@
         "dem": 1153,
         "lat": -17.36667,
         "lon": 30.2
+      }
+    ]
+  },
+  {
+    "id": "AX",
+    "answer": "Åland Islands",
+    "aliases": [
+      "Aland"
+    ],
+    "file": "AX.svg",
+    "topCities": [
+      {
+        "name": "Mariehamn",
+        "population": 10682,
+        "dem": 11,
+        "lat": 60.09726,
+        "lon": 19.93481
+      },
+      {
+        "name": "Jomala",
+        "population": 3662,
+        "dem": 13,
+        "lat": 60.14902,
+        "lon": 19.951
+      },
+      {
+        "name": "Finström",
+        "population": 2412,
+        "dem": 13,
+        "lat": 60.26667,
+        "lon": 19.93333
+      },
+      {
+        "name": "Lemland",
+        "population": 1829,
+        "dem": 10,
+        "lat": 60.07178,
+        "lon": 20.08472
+      },
+      {
+        "name": "Saltvik",
+        "population": 1691,
+        "dem": -9999,
+        "lat": 60.28333,
+        "lon": 20.05
+      },
+      {
+        "name": "Hammarland",
+        "population": 1395,
+        "dem": 4,
+        "lat": 60.21667,
+        "lon": 19.75
+      },
+      {
+        "name": "Eckerö",
+        "population": 1028,
+        "dem": 3,
+        "lat": 60.21249,
+        "lon": 19.61442
+      },
+      {
+        "name": "Sund",
+        "population": 1020,
+        "dem": 42,
+        "lat": 60.25,
+        "lon": 20.11667
+      },
+      {
+        "name": "Föglö",
+        "population": 632,
+        "dem": -9999,
+        "lat": 60.01392,
+        "lon": 20.41377
+      },
+      {
+        "name": "Brändö",
+        "population": 515,
+        "dem": 10,
+        "lat": 60.41165,
+        "lon": 21.04534
       }
     ]
   }
