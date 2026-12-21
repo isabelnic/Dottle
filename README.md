@@ -14,18 +14,18 @@ You have 12 guesses. Each guess must be a country from the list, and each wrong 
 
 To start, you see dots for the country's biggest cities (up to 10). Bigger dots mean bigger populations, and the capital is a 👑. Places with only one or two cities show their outline from the start.
 
-Each wrong guess can unlock another clue:
+Each wrong guess unlocks the next clue:
 
 | Wrong guesses | Clue |
 |---|---|
 | 1 | A scale bar on the map |
 | 2 | Populations of the top 3 cities |
-| 4 | Elevations of the top 3 cities |
-| 6 | The country's outline |
-| 8 | Name of the 3rd biggest city |
-| 9 | Name of the 2nd biggest city |
-| 10 | Name of the biggest city |
-| 11 | The flag |
+| 3 | Elevations of the top 3 cities |
+| 4 | The country's outline |
+| 5 | Name of the 3rd biggest city |
+| 6 | Name of the 2nd biggest city |
+| 7 | Name of the biggest city |
+| 8 | The flag |
 | 12 | Out of guesses: the answer is shown |
 
 ## Running it

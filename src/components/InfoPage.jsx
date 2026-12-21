@@ -27,7 +27,7 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
       </p>
 
       <h3>Clues</h3>
-      <p>Wrong guesses unlock extra clues:</p>
+      <p>Each wrong guess unlocks the next clue:</p>
       <table className="info-table">
         <thead>
           <tr>
