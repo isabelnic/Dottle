@@ -73,7 +73,8 @@ export default function App() {
   // Hard mode adds territories (Bermuda, Greenland, Réunion...) to the puzzles.
   // It and the daily/practice choice are remembered between visits.
   const [hardMode, setHardMode] = useState(() => localStorage.getItem("dottle-hard-mode") === "1");
-  const [mode, setMode] = useState(() => localStorage.getItem("dottle-mode") || "daily");
+  // Always open on the daily puzzle
+  const [mode, setMode] = useState("daily");
   const [showInfo, setShowInfo] = useState(false);
   // Leaving the Info page back to the mode you were in keeps your round
   const pickMode = (m) => {
@@ -130,7 +131,6 @@ export default function App() {
 
   const switchTo = (nextMode, hard) => {
     setMode(nextMode);
-    localStorage.setItem("dottle-mode", nextMode);
     const next = nextMode === "daily" ? startDaily(manifest) : startPractice(manifest, hard);
     setRound(next);
     setGuess("");
