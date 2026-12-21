@@ -62,7 +62,15 @@ export function puzzlePool(manifest, hard) {
 // shuffle (and are then skipped) so the days already played keep their country.
 const RETIRED_FROM_DAILY = new Set(["SJ"]);
 
+// Fixed puzzles for special dates (month-day, by the UK date). These replace
+// that day's usual country without shifting the rest of the rotation.
+const SPECIAL_DAYS = { "12-25": "CX" }; // Christmas Day: Christmas Island
+
 export function dailyCountry(manifest, dateKey, hard) {
+  const special = SPECIAL_DAYS[dateKey.slice(5)];
+  const specialCountry = special && manifest.find((m) => m.id === special && m.answer);
+  if (specialCountry) return specialCountry;
+
   const inShuffle = (m) =>
     m.answer && (hard || !m.territory || RETIRED_FROM_DAILY.has(m.id));
   const all = manifest.filter(inShuffle).sort((a, b) => a.id.localeCompare(b.id));
