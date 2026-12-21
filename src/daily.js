@@ -58,10 +58,17 @@ export function puzzlePool(manifest, hard) {
   return manifest.filter((m) => m.answer && (hard || !m.territory));
 }
 
+// Places taken out of the normal daily after it launched. They stay in the
+// shuffle (and are then skipped) so the days already played keep their country.
+const RETIRED_FROM_DAILY = new Set(["SJ"]);
+
 export function dailyCountry(manifest, dateKey, hard) {
-  const pool = puzzlePool(manifest, hard).sort((a, b) => a.id.localeCompare(b.id));
-  if (pool.length === 0) return null;
-  const order = shuffled(pool, hard ? SEED_HARD : SEED_NORMAL);
+  const inShuffle = (m) =>
+    m.answer && (hard || !m.territory || RETIRED_FROM_DAILY.has(m.id));
+  const all = manifest.filter(inShuffle).sort((a, b) => a.id.localeCompare(b.id));
+  const pool = new Set(puzzlePool(manifest, hard));
+  const order = shuffled(all, hard ? SEED_HARD : SEED_NORMAL).filter((m) => pool.has(m));
+  if (order.length === 0) return null;
   const n = puzzleNumber(dateKey) - 1;
   return order[((n % order.length) + order.length) % order.length];
 }

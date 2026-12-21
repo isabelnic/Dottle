@@ -17722,7 +17722,7 @@
     "aliases": [
       "Svalbard"
     ],
-    "territory": false,
+    "territory": true,
     "file": "SJ.svg",
     "flagUrl": "/flags/sj.svg",
     "topCities": [

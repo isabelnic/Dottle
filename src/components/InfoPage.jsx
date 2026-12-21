@@ -56,17 +56,16 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
       <ul>
         <li>
           <b>Daily:</b> everyone gets the same country, with a new one at midnight UK time. Your progress is saved.
+          Daily only uses countries, never territories.
         </li>
         <li>
-          <b>Practice:</b> a random country each round. You can give up, then press Next for another.
+          <b>Practice:</b> a random country each round. You can give up, then press Next for another. Territories are
+          left out unless you turn on Hard mode.
         </li>
         <li>
           <b>Hard mode</b> (Practice only): adds crown dependencies, overseas territories, etc.
         </li>
       </ul>
-
-      <h3>Sharing</h3>
-      <p>When a round ends, press 📤 Share to copy your result without giving away the answer.</p>
 
       <button type="button" onClick={onClose}>
         Back to the game
