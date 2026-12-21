@@ -55,7 +55,7 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
       <h3>Modes</h3>
       <ul>
         <li>
-          <b>Daily:</b> everyone gets the same country, with a new one at midnight. Your progress is saved.
+          <b>Daily:</b> everyone gets the same country, with a new one at midnight UK time. Your progress is saved.
         </li>
         <li>
           <b>Practice:</b> a random country each round. You can give up, then press Next for another.
