@@ -18,12 +18,12 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
     <div className="info-page">
       <h2>How to play</h2>
       <p>
-        Each dot is one of a country's biggest cities, placed where it really is. Bigger dots mean bigger
-        populations, and the capital is a 👑. Guess which country it is.
+        Each dot is a city located in its geographically proportional position, a maximum of the top 10 is
+        shown. Bigger dots mean bigger populations, and the capital is a 👑. Guess which country it is.
       </p>
       <p>
         After each guess you'll see how far away your guess is and an arrow pointing towards the answer. You
-        have {maxWrong} wrong guesses.
+        have {maxWrong} guesses.
       </p>
 
       <h3>Clues</h3>
