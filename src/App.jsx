@@ -315,7 +315,12 @@ export default function App() {
             </form>
 
 
-            <GuessList guesses={round.guesses} />
+            {/* Special days can show a picture once the round ends, in place of the guesses */}
+            {isOver && current.endImage ? (
+              <img className="end-image" src={current.endImage} alt="" />
+            ) : (
+              <GuessList guesses={round.guesses} />
+            )}
           </div>
 
           {/* RIGHT (below on phones): the clues */}
