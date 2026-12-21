@@ -7,6 +7,7 @@ import Splash from "./components/Splash";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
 import { todayKey, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
+import { shareText, shareResult } from "./share";
 
 // Clues, in the order they appear: each one unlocks after this many wrong guesses
 const CLUE_AT = {
@@ -127,6 +128,15 @@ export default function App() {
 
   const wrongCount = round?.wrongCount ?? 0;
   const isOver = round?.status !== "playing";
+
+  const [shareLabel, setShareLabel] = useState("📤 Share");
+  async function share() {
+    const result = await shareResult(shareText(round, MAX_WRONG));
+    if (result === "copied") setShareLabel("✅ Copied!");
+    else if (result === "failed") setShareLabel("Couldn't copy");
+    else return;
+    setTimeout(() => setShareLabel("📤 Share"), 2000);
+  }
   const lost = round?.status === "lost";
   const reached = (n) => wrongCount >= n || lost;
 
@@ -268,6 +278,11 @@ export default function App() {
               <button type="submit" disabled={isOver}>
                 Guess
               </button>
+              {isOver && (
+                <button type="button" onClick={share}>
+                  {shareLabel}
+                </button>
+              )}
               {/* No Skip: once a practice round is over, Next starts another */}
               {round.mode === "practice" && isOver && (
                 <button type="button" onClick={() => switchTo("practice", hardMode)}>

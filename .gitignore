@@ -26,3 +26,9 @@ dist-ssr
 # Detailed Natural Earth maps (download with country-shape/download_10m.sh)
 country-shape/ne_10m_*
 __pycache__/
+
+# Python virtual environment (make your own: python3 -m venv venv && venv/bin/pip install -r requirements.txt)
+venv/
+.venv/
+# City data, about 90 MB (download with ./download_cities.sh)
+cities.json
