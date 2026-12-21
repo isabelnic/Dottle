@@ -30,12 +30,19 @@ function shuffled(list, seed) {
   return out;
 }
 
-// Today's date in the player's own time zone, e.g. "2026-12-21"
+// Today's date in the UK (Europe/London, so GMT in winter and BST in
+// summer), e.g. "2026-12-21". The puzzle switches over for everyone at the
+// same moment: UK midnight.
+const UK_DATE = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Europe/London",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+
 export function todayKey(now = new Date()) {
-  const y = now.getFullYear();
-  const m = String(now.getMonth() + 1).padStart(2, "0");
-  const d = String(now.getDate()).padStart(2, "0");
-  return `${y}-${m}-${d}`;
+  const parts = Object.fromEntries(UK_DATE.formatToParts(now).map((p) => [p.type, p.value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
 }
 
 // Puzzle number for a date: 1 on the first day, 2 the day after, ...
