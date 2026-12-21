@@ -4,6 +4,7 @@ import CountryAutocomplete from "./components/CountryAutocomplete";
 import HintsPanel from "./components/HintsPanel";
 import GuessList from "./components/GuessList";
 import Splash from "./components/Splash";
+import InfoPage from "./components/InfoPage";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
 import { todayKey, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
@@ -69,6 +70,12 @@ export default function App() {
   // It and the daily/practice choice are remembered between visits.
   const [hardMode, setHardMode] = useState(() => localStorage.getItem("dottle-hard-mode") === "1");
   const [mode, setMode] = useState(() => localStorage.getItem("dottle-mode") || "daily");
+  const [showInfo, setShowInfo] = useState(false);
+  // Leaving the Info page back to the mode you were in keeps your round
+  const pickMode = (m) => {
+    setShowInfo(false);
+    if (!(showInfo && m === mode)) switchTo(m, hardMode);
+  };
 
   const byId = useMemo(() => new Map(manifest.map((m) => [m.id, m])), [manifest]);
   const current = round ? byId.get(round.id) : null;
@@ -201,21 +208,25 @@ export default function App() {
         <div className="modes" role="tablist">
           <button
             type="button"
-            className={mode === "daily" ? "active" : ""}
-            onClick={() => switchTo("daily", hardMode)}
+            className={mode === "daily" && !showInfo ? "active" : ""}
+            onClick={() => pickMode("daily")}
           >
             Daily
           </button>
           <button
             type="button"
-            className={mode === "practice" ? "active" : ""}
-            onClick={() => switchTo("practice", hardMode)}
+            className={mode === "practice" && !showInfo ? "active" : ""}
+            onClick={() => pickMode("practice")}
           >
             Practice
+          </button>
+          <button type="button" className={showInfo ? "active" : ""} onClick={() => setShowInfo(true)}>
+            Info
           </button>
         </div>
         <div className="tagline muted">Guess the country from its city locations populations</div>
         </div>
+        {!showInfo && (
         <div className="controls">
         {/* Hard mode is for Practice only */}
         {mode === "practice" && (
@@ -251,9 +262,12 @@ export default function App() {
           </div>
         )}
         </div>
+        )}
       </header>
 
-      {current && (
+      {showInfo && <InfoPage clueAt={CLUE_AT} maxWrong={MAX_WRONG} onClose={() => setShowInfo(false)} />}
+
+      {current && !showInfo && (
         <div className="game">
           {/* LEFT: board + inputs */}
           <div className="play">
