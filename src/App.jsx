@@ -23,6 +23,10 @@ const CLUE_AT = {
 };
 const MAX_WRONG = 12;
 
+// Anonymous Google Form for reporting mistakes (answers go to the owner privately)
+const REPORT_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSeE37xQ9sKuzhpThhWe6wtZoSQYWMw2VLx3_EVYA5e241qV3A/viewform";
+
 // With only one or two dots there's nothing to reason about, so those places
 // (Vatican City, Monaco, Bermuda...) show their outline from the start
 const FEW_CITIES = 2;
@@ -327,6 +331,12 @@ export default function App() {
       )}
 
       {!current && <div>Loading…</div>}
+
+      <div className="report">
+        <a href={REPORT_URL} target="_blank" rel="noopener noreferrer" className="report-button">
+          🚩 I've spotted a mistake
+        </a>
+      </div>
 
       <footer className="credits muted small">
         Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and{" "}

@@ -178,3 +178,12 @@ h1 .splash {
 .info-table { border-collapse: collapse; }
 .info-table th, .info-table td { padding: 4px 16px 4px 0; text-align: left; border-bottom: 1px solid #8884; }
 .info-table td:first-child { text-align: center; }
+
+/* ---- Report a mistake ---- */
+.report { margin-top: 32px; text-align: center; }
+.report-button {
+  display: inline-block; padding: 8px 16px; border: 1px solid #8886; border-radius: 10px;
+  color: inherit; text-decoration: none; font-size: 0.95em;
+}
+.report-button:hover { border-color: #646cff; }
+.report + .credits { margin-top: 12px; }
