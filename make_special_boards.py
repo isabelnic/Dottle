@@ -56,9 +56,10 @@ def easter_island():
 
 def wadiya(manifest):
     # In the film Wadiya sits on the Horn of Africa, on Eritrea's spot, so the
-    # board borrows Eritrea's shape and cities. The city names are Aladeen jokes.
+    # board borrows Eritrea's shape and cities. The capital is Aladeenia, as in the
+    # film; the other city names are Aladeen jokes.
     er = next(m for m in manifest if m["id"] == "ER")
-    joke_names = ["Aladeen City", "New Aladeen", "Port Aladeen", "Aladeen-on-Sea",
+    joke_names = ["Aladeenia", "New Aladeen", "Port Aladeen", "Aladeen-on-Sea",
                   "Aladeenville", "Little Aladeen", "Aladeen Heights", "East Aladeen",
                   "West Aladeen", "Aladeen Springs"]
     cities = [dict(c, name=joke_names[i]) for i, c in enumerate(er["topCities"])]
@@ -70,7 +71,7 @@ def wadiya(manifest):
         "answer": "Wadiya",
         "aliases": ["Republic of Wadiya"],
         "file": "special/Wadiya.svg",
-        "flagUrl": None,
+        "flagUrl": "/flags/wadiya.png",
         "topCities": cities,
         "centre": er["centre"],
     }, eritrea, (min_lon, max_lon, min_lat, max_lat)
