@@ -288,7 +288,11 @@ export default function App() {
         <div className="game">
           {/* LEFT: board + inputs */}
           <div className="play">
-            <SvgBoard src={`/svgs/${current.file}`} revealOutline={revealOutline} revealScale={revealScale} />
+            <div className="board-stack">
+              <SvgBoard src={`/svgs/${current.file}`} revealOutline={revealOutline} revealScale={revealScale} />
+              {/* Special days can show a picture over the map once the round ends */}
+              {isOver && current.endImage && <img className="end-image" src={current.endImage} alt="" />}
+            </div>
             {hasFewCities && (
               <div className="muted small" style={{ marginTop: 6 }}>
                 Only {current.topCities.length === 1 ? "one city" : "two cities"} here, so the outline is shown from
@@ -323,12 +327,7 @@ export default function App() {
             </form>
 
 
-            {/* Special days can show a picture once the round ends, in place of the guesses */}
-            {isOver && current.endImage ? (
-              <img className="end-image" src={current.endImage} alt="" />
-            ) : (
-              <GuessList guesses={round.guesses} />
-            )}
+            <GuessList guesses={round.guesses} />
           </div>
 
           {/* RIGHT (below on phones): the clues */}

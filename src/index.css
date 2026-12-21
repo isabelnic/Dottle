@@ -188,7 +188,11 @@ h1 .splash {
 .report + .credits { margin-top: 12px; }
 
 /* Picture shown at the end of a special day's round (April Fools') */
-.end-image { display: block; width: 100%; height: auto; margin-top: 12px; border-radius: 4px; }
+.board-stack { position: relative; }
+.end-image {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: contain; background: rgba(0, 0, 0, 0.75);
+}
 
 /* ---- Joke pop-up (April Fools: guessing Eritrea) ---- */
 .trick-overlay {
