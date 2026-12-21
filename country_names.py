@@ -132,6 +132,7 @@ ALIASES = {
 # (From Natural Earth's sovereignty data. Palestine, Kosovo and Taiwan are
 # treated as countries.)
 TERRITORIES = {
+    "SJ",  # Svalbard and Jan Mayen (Norway)
     "AI", "AQ", "AS", "AW", "AX", "BL", "BM", "BQ", "CC", "CK", "CW", "CX",
     "EH", "FK", "FO", "GF", "GG", "GI", "GL", "GP", "GS", "GU", "HK", "IM",
     "JE", "KY", "MF", "MO", "MP", "MQ", "MS", "NC", "NF", "NU", "PF", "PM",
