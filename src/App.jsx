@@ -23,7 +23,7 @@ const CLUE_AT = {
 };
 const MAX_WRONG = 12;
 
-// Anonymous Google Form for reporting mistakes (answers go to the owner privately)
+// Anonymous Google Form for reporting problems and suggesting ideas (answers go to the owner privately)
 const REPORT_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSeE37xQ9sKuzhpThhWe6wtZoSQYWMw2VLx3_EVYA5e241qV3A/viewform";
 
@@ -334,7 +334,7 @@ export default function App() {
 
       <div className="report">
         <a href={REPORT_URL} target="_blank" rel="noopener noreferrer" className="report-button">
-          🚩 I've spotted a mistake
+          💬 Report a problem or suggest an idea
         </a>
       </div>
 
