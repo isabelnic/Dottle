@@ -186,3 +186,6 @@ h1 .splash {
 }
 .report-button:hover { border-color: #646cff; }
 .report + .credits { margin-top: 12px; }
+
+/* Picture shown at the end of a special day's round (April Fools') */
+.end-image { display: block; width: 100%; height: auto; margin-top: 12px; border-radius: 4px; }
