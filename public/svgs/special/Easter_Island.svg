@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="1.0" y="1.0" width="510" height="510" fill="none" stroke="#DDDDDD" stroke-width="2"/>
+  <g id="outline" opacity="0.0">
+    <path d="M 469.33 204.24 L 457.45 231.96 L 426.39 253.33 L 370.97 266.69 L 337.54 287.05 L 315.55 291.39 L 279.81 294.07 L 264.21 297.74 L 247.64 304.25 L 229.66 316.27 L 215.18 330.46 L 199.57 342.48 L 178.55 347.49 L 161.31 348.33 L 148.39 351.17 L 121.94 361.52 L 106.86 382.22 L 87.32 397.41 L 66.51 401.59 L 47.05 389.40 L 42.67 373.54 L 47.57 356.17 L 55.37 339.48 L 98.02 192.06 L 116.66 162.17 L 146.45 130.45 L 177.95 110.41 L 202.25 115.09 L 303.21 164.01 L 320.90 168.51 L 361.39 187.55 L 379.14 192.06 L 393.93 188.05 L 411.09 180.03 L 429.51 174.53 L 448.23 178.03 L 469.33 204.24 Z" fill="none" stroke="#777777" stroke-width="2"/>
+  </g>
+  <g id="dots">
+      <text x="96.25" y="301.26" font-size="57.2" text-anchor="middle" dominant-baseline="central">👑</text>
+  </g>
+  <g id="scalebar" font-family="system-ui, sans-serif" font-size="16" fill="#333333">
+    <rect x="10" y="468" width="104.1" height="36" rx="4" fill="white" fill-opacity="0.8"/>
+    <path d="M 16 488 V 494 H 108.1 V 488" fill="none" stroke="#333333" stroke-width="2"/>
+    <text x="16" y="484">5 km</text>
+  </g>
+</svg>

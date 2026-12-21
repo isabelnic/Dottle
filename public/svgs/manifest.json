@@ -20685,5 +20685,128 @@
       "lat": 60.2288,
       "lon": 19.9437
     }
+  },
+  {
+    "id": "EASTER",
+    "answer": "Easter Island",
+    "aliases": [
+      "Rapa Nui",
+      "Isla de Pascua"
+    ],
+    "file": "special/Easter_Island.svg",
+    "flagUrl": null,
+    "topCities": [
+      {
+        "name": "Hanga Roa",
+        "population": 7322,
+        "dem": 41,
+        "lat": -27.15253,
+        "lon": -109.42438,
+        "capital": true
+      }
+    ],
+    "centre": {
+      "lat": -27.124,
+      "lon": -109.3555
+    },
+    "special": true,
+    "territory": false
+  },
+  {
+    "id": "WADIYA",
+    "answer": "Wadiya",
+    "aliases": [
+      "Republic of Wadiya"
+    ],
+    "file": "special/Wadiya.svg",
+    "flagUrl": null,
+    "topCities": [
+      {
+        "name": "Aladeen City",
+        "population": 563930,
+        "dem": 2334,
+        "lat": 15.33805,
+        "lon": 38.93184,
+        "capital": true
+      },
+      {
+        "name": "New Aladeen",
+        "population": 74800,
+        "dem": 1399,
+        "lat": 15.77792,
+        "lon": 38.45107,
+        "capital": false
+      },
+      {
+        "name": "Port Aladeen",
+        "population": 23100,
+        "dem": 9,
+        "lat": 15.60811,
+        "lon": 39.47455,
+        "capital": false
+      },
+      {
+        "name": "Aladeen-on-Sea",
+        "population": 21300,
+        "dem": 22,
+        "lat": 13.00917,
+        "lon": 42.73944,
+        "capital": false
+      },
+      {
+        "name": "Aladeenville",
+        "population": 17781,
+        "dem": 1977,
+        "lat": 14.88722,
+        "lon": 38.81528,
+        "capital": false
+      },
+      {
+        "name": "Little Aladeen",
+        "population": 15891,
+        "dem": 1009,
+        "lat": 15.10582,
+        "lon": 37.59067,
+        "capital": false
+      },
+      {
+        "name": "Aladeen Heights",
+        "population": 13061,
+        "dem": 2391,
+        "lat": 14.84444,
+        "lon": 39.37722,
+        "capital": false
+      },
+      {
+        "name": "East Aladeen",
+        "population": 11259,
+        "dem": 7,
+        "lat": 13.93088,
+        "lon": 41.6938,
+        "capital": false
+      },
+      {
+        "name": "West Aladeen",
+        "population": 10959,
+        "dem": 2019,
+        "lat": 15.07,
+        "lon": 39.0475,
+        "capital": false
+      },
+      {
+        "name": "Aladeen Springs",
+        "population": 8857,
+        "dem": 612,
+        "lat": 15.54798,
+        "lon": 37.88291,
+        "capital": false
+      }
+    ],
+    "centre": {
+      "lat": 15.3551,
+      "lon": 38.8448
+    },
+    "special": true,
+    "territory": false
   }
 ]

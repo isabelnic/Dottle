@@ -53,7 +53,11 @@ python3 main.py -d cities.json -o public/svgs --use-polygons \
   --bg transparent --frame
 python3 make_manifest.py -c cities.json -s public/svgs -o public/svgs/manifest.json --only-with-svg
 python3 check_outlines.py public/svgs
+python3 make_special_boards.py   # Easter Island and Wadiya boards for special days
+python3 make_manifest.py -c cities.json -s public/svgs -o public/svgs/manifest.json --only-with-svg
 ```
+
+Special days in the daily: Christmas Island on 25 December, Easter Island on Easter Sunday and Wadiya (the made-up country from *The Dictator*) on 1 April. They are set in `src/daily.js`.
 
 Tiny places (under about 1,000 km², like Vatican City and Monaco) use OpenStreetMap outlines from `country-shape/osm_small_outlines.geojson`, because Natural Earth's are too rough at that size. `country-shape/build_osm_small.py` explains how to rebuild that file.
 
