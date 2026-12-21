@@ -37,10 +37,17 @@ npm run dev
 
 ## Rebuilding the map data
 
-The boards in `public/svgs/` are made from `cities.json` with Python (needs `geopandas`):
+The boards in `public/svgs/` are made from `cities.json` with Python. Neither the city data nor the Python packages are kept in the repo, so set them up first:
 
 ```
+python3 -m venv venv && venv/bin/pip install -r requirements.txt && . venv/bin/activate
+./download_cities.sh
 ./country-shape/download_10m.sh
+```
+
+Then rebuild:
+
+```
 python3 main.py -d cities.json -o public/svgs --use-polygons \
   --countries-file country-shape/osm_small_outlines.geojson country-shape/ne_10m_admin_0_countries.shp country-shape/ne_10m_admin_0_map_units.shp \
   --bg transparent --frame

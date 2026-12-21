@@ -1,0 +1,6 @@
+# Python packages for rebuilding the boards (main.py, make_manifest.py,
+# country-shape/build_osm_small.py). The game itself only needs npm.
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.6
+pyogrio>=0.9
