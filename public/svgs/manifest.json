@@ -20719,10 +20719,10 @@
       "Republic of Wadiya"
     ],
     "file": "special/Wadiya.svg",
-    "flagUrl": null,
+    "flagUrl": "/flags/wadiya.png",
     "topCities": [
       {
-        "name": "Aladeen City",
+        "name": "Aladeenia",
         "population": 563930,
         "dem": 2334,
         "lat": 15.33805,
