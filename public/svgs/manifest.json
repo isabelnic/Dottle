@@ -20721,6 +20721,11 @@
     "file": "special/Wadiya.svg",
     "flagUrl": "/flags/wadiya.png",
     "endImage": "/special/aladeen.jpg",
+    "trick": {
+      "guess": "ER",
+      "image": "/special/aladeen-trick.jpg",
+      "text": "Hahaha, you're going to have to be a little more creative than that..."
+    },
     "topCities": [
       {
         "name": "Aladeenia",

@@ -74,6 +74,12 @@ def wadiya(manifest):
         "flagUrl": "/flags/wadiya.png",
         # Shown in place of the guess list once the round ends
         "endImage": "/special/aladeen.jpg",
+        # Guessing the real country behind the joke pops this up (costs no guess)
+        "trick": {
+            "guess": "ER",
+            "image": "/special/aladeen-trick.jpg",
+            "text": "Hahaha, you're going to have to be a little more creative than that...",
+        },
         "topCities": cities,
         "centre": er["centre"],
     }, eritrea, (min_lon, max_lon, min_lat, max_lat)

@@ -69,6 +69,7 @@ export default function App() {
   const [manifest, setManifest] = useState([]);
   const [round, setRound] = useState(null);
   const [guess, setGuess] = useState("");
+  const [trick, setTrick] = useState(null);
   const [message, setMessage] = useState("");
   // Hard mode adds territories (Bermuda, Greenland, Réunion...) to the puzzles.
   // It and the daily/practice choice are remembered between visits.
@@ -179,6 +180,13 @@ export default function App() {
     const guessed = countryByName.get(g);
     if (!guessed) {
       setMessage(`🤔 "${guess.trim()}" isn't a country in the list. Pick one from the suggestions.`);
+      return;
+    }
+    // Joke boards (Wadiya): guessing the real country behind it pops up a
+    // message instead, and costs no guess
+    if (current.trick && guessed.id === current.trick.guess) {
+      setTrick(current.trick);
+      setGuess("");
       return;
     }
     if (round.guesses.some((x) => x.id === guessed.id)) {
@@ -347,6 +355,18 @@ export default function App() {
           💬 Report a problem or suggest an idea
         </a>
       </div>
+
+      {trick && (
+        <div className="trick-overlay" role="dialog" aria-modal="true" onClick={() => setTrick(null)}>
+          <div className="trick-card" onClick={(e) => e.stopPropagation()}>
+            <img src={trick.image} alt="" />
+            <div className="trick-bubble">{trick.text}</div>
+            <button type="button" className="trick-button" autoFocus onClick={() => setTrick(null)}>
+              Keep guessing
+            </button>
+          </div>
+        </div>
+      )}
 
       <footer className="credits muted small">
         Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and{" "}
