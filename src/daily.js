@@ -40,7 +40,20 @@ const UK_DATE = new Intl.DateTimeFormat("en-GB", {
   day: "2-digit",
 });
 
+// Preview links only (Vercel branch previews and localhost): ?date=YYYY-MM-DD
+// pretends it is that day, e.g. ?date=2027-04-01 to see the April Fools' board.
+// Ignored on the live site, so players can't peek at future puzzles.
+function previewDate() {
+  if (typeof window === "undefined") return null;
+  const host = window.location.hostname;
+  if (!(host === "localhost" || host === "127.0.0.1" || host.includes("-git-"))) return null;
+  const d = new URLSearchParams(window.location.search).get("date");
+  return d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+}
+
 export function todayKey(now = new Date()) {
+  const forced = previewDate();
+  if (forced) return forced;
   const parts = Object.fromEntries(UK_DATE.formatToParts(now).map((p) => [p.type, p.value]));
   return `${parts.year}-${parts.month}-${parts.day}`;
 }
