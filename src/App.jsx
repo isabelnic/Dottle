@@ -85,22 +85,27 @@ export default function App() {
   const byId = useMemo(() => new Map(manifest.map((m) => [m.id, m])), [manifest]);
   const current = round ? byId.get(round.id) : null;
 
+  // Special places (Easter Island, Wadiya) can only be guessed on their own day
+  const guessable = useMemo(
+    () => manifest.filter((m) => m.answer && (!m.special || m.id === current?.id)),
+    [manifest, current]
+  );
+
   const countryOptions = useMemo(() => {
     // Each option is shown by its main name but can be found by any alias.
-    return manifest
-      .filter((m) => m.answer)
+    return guessable
       .map((m) => ({ label: m.answer, terms: namesFor(m).map(normalizeName) }))
       .sort((a, b) => a.label.localeCompare(b.label));
-  }, [manifest]);
+  }, [guessable]);
 
   // Look up a country by any of its names, e.g. "viet nam" -> Vietnam's entry
   const countryByName = useMemo(() => {
     const map = new Map();
-    for (const m of manifest) {
+    for (const m of guessable) {
       for (const n of namesFor(m)) map.set(normalizeName(n), m);
     }
     return map;
-  }, [manifest]);
+  }, [guessable]);
 
   useEffect(() => {
     fetch("/svgs/manifest.json")

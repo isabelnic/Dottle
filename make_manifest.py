@@ -174,6 +174,11 @@ def main():
         existing = {p.name for p in svg_dir.glob("*.svg")}
         manifest = [m for m in manifest if m["file"] in existing]
 
+    # Boards for special days (Easter Island, Wadiya), made by make_special_boards.py
+    special_file = Path("country-shape/special_places.json")
+    if special_file.exists():
+        manifest += json.loads(special_file.read_text(encoding="utf-8"))
+
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")

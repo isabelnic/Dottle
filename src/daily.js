@@ -55,24 +55,54 @@ export function puzzleNumber(dateKey) {
 
 // The puzzle pool: independent countries only, or everything in hard mode
 export function puzzlePool(manifest, hard) {
-  return manifest.filter((m) => m.answer && (hard || !m.territory));
+  return manifest.filter((m) => m.answer && !m.special && (hard || !m.territory));
 }
 
 // Places taken out of the normal daily after it launched. They stay in the
 // shuffle (and are then skipped) so the days already played keep their country.
 const RETIRED_FROM_DAILY = new Set(["SJ"]);
 
-// Fixed puzzles for special dates (month-day, by the UK date). These replace
-// that day's usual country without shifting the rest of the rotation.
-const SPECIAL_DAYS = { "12-25": "CX" }; // Christmas Day: Christmas Island
+// Fixed puzzles for special dates (by the UK date). These replace that day's
+// usual country without shifting the rest of the rotation.
+const SPECIAL_DAYS = {
+  "12-25": "CX", // Christmas Day: Christmas Island
+  "04-01": "WADIYA", // April Fools' Day: Wadiya, from the film The Dictator
+};
+
+// Easter Sunday (Western churches) for a year, as "MM-DD"
+// (the Anonymous Gregorian algorithm)
+export function easterSunday(year) {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = ((h + l - 7 * m + 114) % 31) + 1;
+  return `${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
+// The id of the special place for a date, or null on an ordinary day
+export function specialIdFor(dateKey) {
+  const monthDay = dateKey.slice(5);
+  if (monthDay === easterSunday(Number(dateKey.slice(0, 4)))) return "EASTER";
+  return SPECIAL_DAYS[monthDay] ?? null;
+}
 
 export function dailyCountry(manifest, dateKey, hard) {
-  const special = SPECIAL_DAYS[dateKey.slice(5)];
+  const special = specialIdFor(dateKey);
   const specialCountry = special && manifest.find((m) => m.id === special && m.answer);
   if (specialCountry) return specialCountry;
 
   const inShuffle = (m) =>
-    m.answer && (hard || !m.territory || RETIRED_FROM_DAILY.has(m.id));
+    m.answer && !m.special && (hard || !m.territory || RETIRED_FROM_DAILY.has(m.id));
   const all = manifest.filter(inShuffle).sort((a, b) => a.id.localeCompare(b.id));
   const pool = new Set(puzzlePool(manifest, hard));
   const order = shuffled(all, hard ? SEED_HARD : SEED_NORMAL).filter((m) => pool.has(m));
