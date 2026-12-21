@@ -14,12 +14,12 @@ import { shareText, shareResult } from "./share";
 const CLUE_AT = {
   scaleBar: 1,
   populations: 2,
-  elevations: 4,
-  outline: 6,
-  city3: 8,
-  city2: 9,
-  city1: 10,
-  flag: 11,
+  elevations: 3,
+  outline: 4,
+  city3: 5,
+  city2: 6,
+  city1: 7,
+  flag: 8,
 };
 const MAX_WRONG = 12;
 
