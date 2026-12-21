@@ -19,7 +19,9 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
       <h2>How to play</h2>
       <p>
         Each dot is a city located in its geographically proportional position, a maximum of the top 10 is
-        shown. Bigger dots mean bigger populations, and the capital is a 👑. Guess which country it is.
+        shown. Bigger dots mean bigger populations. Dot sizes are scaled against the country's most populated
+        city, which always gets the biggest dot, whether or not it is the capital. The capital is a 👑. Guess
+        which country it is.
       </p>
       <p>
         After each guess you'll see how far away your guess is and an arrow pointing towards the answer. You
@@ -42,6 +44,13 @@ export default function InfoPage({ clueAt, maxWrong, onClose }) {
           ))}
         </tbody>
       </table>
+
+      <p>
+        <b>How distance is measured:</b> each country's centre is the centre of mass of its mainland (its
+        largest piece of land, so islands and overseas territories don't pull it away). The distance shown is
+        the straight-line distance over the Earth's surface between your guess's centre and the answer's
+        centre, and the arrow points from one to the other.
+      </p>
 
       <h3>Modes</h3>
       <ul>
