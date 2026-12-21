@@ -44,9 +44,11 @@ export default function HintsPanel({
   const top3Elevs = top3.map((c) => (typeof c?.dem === "number" ? c.dem : null));
   const hasAnyElev = top3Elevs.some((e) => e !== null);
 
-  const city3 = citiesSorted[2]?.name;
-  const city2 = citiesSorted[1]?.name;
-  const city1 = citiesSorted[0]?.name;
+  // The capital gets a crown after its name
+  const cityLabel = (c) => (c ? (c.capital ? `${c.name} 👑` : c.name) : undefined);
+  const city3 = cityLabel(citiesSorted[2]);
+  const city2 = cityLabel(citiesSorted[1]);
+  const city1 = cityLabel(citiesSorted[0]);
 
   return (
     <div style={{ marginTop: 12, padding: 12, border: "1px solid #eee", borderRadius: 10 }}>
