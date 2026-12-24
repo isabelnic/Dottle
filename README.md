@@ -35,6 +35,12 @@ npm install
 npm run dev
 ```
 
+## Flag Pie
+
+A second game on the same site, at `/pie/` (code in `src/pie/`): guess the country from a pie chart of its flag's colours. It has its own daily puzzle, 8 guesses, and clues after 3, 5 and 7 wrong ones. The guess limit and clue timings are at the top of `src/pie/PieApp.jsx`.
+
+`npm run build:pies` draws each flag in `public/pie/flags/` and counts its pixels by colour to make `public/pie/pies.json`. It also lists the flags whose pies look the same; guessing any of those counts as right (`src/pie/match.js`). The flags are the public domain Wikimedia Commons ones from [country-flags](https://github.com/hampusborgos/country-flags); see `public/pie/flags/SOURCE.txt`.
+
 ## Rebuilding the map data
 
 The boards in `public/svgs/` are made from `cities.json` with Python. Neither the city data nor the Python packages are kept in the repo, so set them up first:

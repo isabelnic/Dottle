@@ -20,7 +20,7 @@ function seededRandom(seed) {
   };
 }
 
-function shuffled(list, seed) {
+export function shuffled(list, seed) {
   const rand = seededRandom(seed);
   const out = [...list];
   for (let i = out.length - 1; i > 0; i--) {
@@ -59,10 +59,10 @@ export function todayKey(now = new Date()) {
 }
 
 // Puzzle number for a date: 1 on the first day, 2 the day after, ...
-export function puzzleNumber(dateKey) {
+export function puzzleNumber(dateKey, firstDay = FIRST_DAY) {
   const [y, m, d] = dateKey.split("-").map(Number);
   const day = Date.UTC(y, m - 1, d);
-  const first = Date.UTC(FIRST_DAY.getFullYear(), FIRST_DAY.getMonth(), FIRST_DAY.getDate());
+  const first = Date.UTC(firstDay.getFullYear(), firstDay.getMonth(), firstDay.getDate());
   return Math.floor((day - first) / 86_400_000) + 1;
 }
 

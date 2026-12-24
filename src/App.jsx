@@ -8,6 +8,7 @@ import InfoPage from "./components/InfoPage";
 import { normalizeName, namesFor } from "./names";
 import { distanceKm, bearingDeg, directionArrow } from "./geo";
 import { todayKey, puzzlePool, dailyCountry, loadDaily, saveDaily } from "./daily";
+import { REPORT_URL } from "./links";
 import { shareText, shareResult } from "./share";
 
 // Clues, in the order they appear: each one unlocks after this many wrong guesses
@@ -22,10 +23,6 @@ const CLUE_AT = {
   flag: 8,
 };
 const MAX_WRONG = 12;
-
-// Anonymous Google Form for reporting problems and suggesting ideas (answers go to the owner privately)
-const REPORT_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSeE37xQ9sKuzhpThhWe6wtZoSQYWMw2VLx3_EVYA5e241qV3A/viewform";
 
 // With only one or two dots there's nothing to reason about, so those places
 // (Vatican City, Monaco, Bermuda...) show their outline from the start
@@ -348,6 +345,12 @@ export default function App() {
       )}
 
       {!current && <div>Loading…</div>}
+
+      <div className="other-game">
+        <a href="/pie/" className="report-button">
+          🥧 Try our other game, <b>Flag Pie</b>: guess the country from its flag&apos;s colours
+        </a>
+      </div>
 
       <div className="report">
         <a href={REPORT_URL} target="_blank" rel="noopener noreferrer" className="report-button">
