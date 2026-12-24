@@ -1,4 +1,4 @@
-// Flag Pie's daily puzzle. Works like Dottle's (../daily.js) with its own
+// Pie-Flaggle's daily puzzle. Works like Dottle's (../daily.js) with its own
 // order and numbering, so the two games don't share answers.
 import { puzzleNumber, shuffled } from "../daily";
 
@@ -9,7 +9,13 @@ export const pieNumber = (dateKey) => puzzleNumber(dateKey, FIRST_DAY);
 
 export function dailyPie(pool, dateKey) {
   if (pool.length === 0) return null;
-  const order = shuffled([...pool].sort((a, b) => a.id.localeCompare(b.id)), SEED);
+  // Countries that share a pie are one puzzle, so only the first of them gets a day
+  const used = new Set();
+  const order = shuffled([...pool].sort((a, b) => a.id.localeCompare(b.id)), SEED).filter((c) => {
+    if (used.has(c.id)) return false;
+    c.answers.forEach((id) => used.add(id));
+    return true;
+  });
   const n = pieNumber(dateKey) - 1;
   return order[((n % order.length) + order.length) % order.length];
 }

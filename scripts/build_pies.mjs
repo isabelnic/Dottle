@@ -8,14 +8,15 @@
 // hidden behind something else, or listed in the file but unused, don't count.
 import fs from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
-import { areTwins, colourDistance } from "../src/pie/match.js";
+import { colourDistance, sharedPies } from "../src/pie/match.js";
 
 const FLAGS = new URL("../public/pie/flags/", import.meta.url);
 const OUT = new URL("../public/pie/pies.json", import.meta.url);
 
 const WIDTH = 800;
 const MERGE_BELOW = 14; // shades closer than this become one slice (see match.js)
-const MIN_PERCENT = 0.5; // smaller slices are dropped, and the rest scaled up to 100%
+const IGNORE_PERCENT = 0.01; // a few stray pixels, too small to see on any flag
+const MIN_PERCENT = 0.5; // smaller colours are too thin to draw, so they are only listed ("tiny")
 
 function countColours(svg) {
   const image = new Resvg(svg, {
@@ -47,9 +48,12 @@ function makePie(counts) {
     else slices.push({ hex, n });
   }
   const all = slices.reduce((t, s) => t + s.n, 0);
-  const kept = slices.filter((s) => (100 * s.n) / all >= MIN_PERCENT);
-  const total = kept.reduce((t, s) => t + s.n, 0);
-  return kept.sort((a, b) => b.n - a.n).map((s) => [s.hex, Math.round((1000 * s.n) / total) / 10]);
+  slices.sort((a, b) => b.n - a.n);
+  const percent = (s) => (100 * s.n) / all;
+  return {
+    slices: slices.filter((s) => percent(s) >= MIN_PERCENT).map((s) => [s.hex, Math.round(10 * percent(s)) / 10]),
+    tiny: slices.filter((s) => percent(s) < MIN_PERCENT && percent(s) >= IGNORE_PERCENT).map((s) => s.hex),
+  };
 }
 
 const pies = {};
@@ -57,13 +61,10 @@ for (const file of fs.readdirSync(FLAGS).filter((f) => f.endsWith(".svg")).sort(
   const id = file.slice(0, -4).toUpperCase();
   pies[id] = makePie(countColours(fs.readFileSync(new URL(file, FLAGS), "utf8")));
 }
-const lines = Object.entries(pies).map(([id, pie]) => `  ${JSON.stringify(id)}: ${JSON.stringify(pie)}`);
-fs.writeFileSync(OUT, `{\n${lines.join(",\n")}\n}\n`);
+const groups = sharedPies(pies);
+const lines = Object.entries(pies).map(([id, pie]) => `    ${JSON.stringify(id)}: ${JSON.stringify(pie)}`);
+fs.writeFileSync(OUT, `{\n  "flags": {\n${lines.join(",\n")}\n  },\n  "groups": ${JSON.stringify(groups)}\n}\n`);
 
 console.log(`${lines.length} flags`);
-console.log("Look-alikes (either answer counts):");
-const ids = Object.keys(pies);
-for (const a of ids) {
-  const twins = ids.filter((b) => b !== a && areTwins(pies[a], pies[b]));
-  if (twins.length) console.log(`  ${a}: ${twins.join(" ")}`);
-}
+console.log("Countries that share a pie (players have to find them all):");
+for (const g of groups) console.log(`  ${g.join(" ")}`);

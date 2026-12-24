@@ -35,11 +35,11 @@ npm install
 npm run dev
 ```
 
-## Flag Pie
+## Pie-Flaggle
 
 A second game on the same site, at `/pie/` (code in `src/pie/`): guess the country from a pie chart of its flag's colours. It has its own daily puzzle, 8 guesses, and clues after 3, 5 and 7 wrong ones. The guess limit and clue timings are at the top of `src/pie/PieApp.jsx`.
 
-`npm run build:pies` draws each flag in `public/pie/flags/` and counts its pixels by colour to make `public/pie/pies.json`. It also lists the flags whose pies look the same; guessing any of those counts as right (`src/pie/match.js`). The flags are the public domain Wikimedia Commons ones from [country-flags](https://github.com/hampusborgos/country-flags); see `public/pie/flags/SOURCE.txt`.
+`npm run build:pies` draws each flag in `public/pie/flags/` and counts its pixels by colour to make `public/pie/pies.json`. Colours under 0.5% aren't drawn but are listed beside the pie. It also groups the countries that share a pie, and players have to find every one of them (`sharedPies` in `src/pie/match.js`). The flags are the public domain Wikimedia Commons ones from [country-flags](https://github.com/hampusborgos/country-flags); see `public/pie/flags/SOURCE.txt`.
 
 ## Rebuilding the map data
 

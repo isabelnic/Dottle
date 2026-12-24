@@ -348,7 +348,7 @@ export default function App() {
 
       <div className="other-game">
         <a href="/pie/" className="report-button">
-          🥧 Try our other game, <b>Flag Pie</b>: guess the country from its flag&apos;s colours
+          🥧 Try our other game, <b>Pie-Flaggle</b>: guess the country from its flag&apos;s colours
         </a>
       </div>
 
