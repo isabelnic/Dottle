@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rollupOptions: {
-      // Two pages: Dottle at / and Flag Pie at /pie/
+      // Two pages: Dottle at / and Pie-Flaggle at /pie/
       input: { main: 'index.html', pie: 'pie/index.html' },
     },
   },

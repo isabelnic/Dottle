@@ -58,9 +58,29 @@ export function pieMatch(pieA, pieB) {
   return Math.min(100, total);
 }
 
-// Flags whose pies can't be told apart by eye: the same number of slices, in
-// near enough the same colours and sizes (Indonesia and Monaco, Chad and
-// Romania). Guessing either one counts as right.
-const TWIN_MATCH = 98;
-export const areTwins = (pieA, pieB) =>
-  pieA.length === pieB.length && pieMatch(pieA, pieB) >= TWIN_MATCH;
+// Do two flags make the same pie? They do if they have the same slices, each
+// the same size (give or take half a percent) and a similar shade.
+const SAME_SHADE = 13;
+const SAME_SIZE = 0.5;
+function samePie(a, b) {
+  if (a.slices.length !== b.slices.length || a.tiny.length || b.tiny.length) return false;
+  const left = [...b.slices];
+  return a.slices.every(([hex, percent]) => {
+    left.sort((p, q) => colourDistance(hex, p[0]) - colourDistance(hex, q[0]));
+    const [otherHex, otherPercent] = left.shift();
+    return colourDistance(hex, otherHex) <= SAME_SHADE && Math.abs(percent - otherPercent) <= SAME_SIZE;
+  });
+}
+
+// Groups of countries that share a pie (Belgium and Germany...). In the game
+// every country in the group has to be found. If A matches B and B matches C,
+// all three are one group.
+export function sharedPies(flags) {
+  const groups = [];
+  for (const id of Object.keys(flags)) {
+    const joins = groups.filter((g) => g.some((other) => samePie(flags[id], flags[other])));
+    const rest = groups.filter((g) => !joins.includes(g));
+    groups.splice(0, groups.length, ...rest, [...joins.flat(), id]);
+  }
+  return groups.filter((g) => g.length > 1).map((g) => g.sort());
+}

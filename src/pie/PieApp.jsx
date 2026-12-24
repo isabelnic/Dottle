@@ -7,7 +7,7 @@ import { distanceKm, bearingDeg, directionArrow } from "../geo";
 import { todayKey, puzzlePool } from "../daily";
 import { shareResult } from "../share";
 import { REPORT_URL } from "../links";
-import { areTwins, pieMatch } from "./match";
+import { pieMatch } from "./match";
 import { dailyPie, loadPieDaily, pieNumber, savePieDaily } from "./daily";
 
 // Easy things to change: how many guesses, and after how many wrong ones each clue appears
@@ -18,46 +18,68 @@ const SITE = "https://dottle-game.vercel.app/pie/";
 const flagUrl = (id) => `/pie/flags/${id.toLowerCase()}.svg`;
 const percentText = (p) => `${p < 10 ? p : Math.round(p)}%`;
 
-const newRound = (country, extra) => ({
-  id: country.id,
-  guesses: [], // { id, name, km, arrow, match, correct }
-  status: "playing", // "playing" | "won" | "lost"
-  ...extra,
-});
+const listNames = (names) => new Intl.ListFormat("en-GB").format(names);
+
+// A round only stores the country, the guesses ({ id }) and whether the player
+// gave up. Everything else is worked out from those by progressOf().
+const newRound = (country, extra) => ({ id: country.id, guesses: [], ...extra });
+
+function progressOf(round, country) {
+  const isRight = (g) => country.answers.includes(g.id);
+  const found = round.guesses.filter(isRight).map((g) => g.id);
+  const wrongCount = round.guesses.length - found.length;
+  const status =
+    found.length === country.answers.length
+      ? "won"
+      : round.gaveUp || wrongCount >= MAX_WRONG
+        ? "lost"
+        : "playing";
+  return { found, wrongCount, status };
+}
 
 function startDaily(countries) {
   const dateKey = todayKey();
   const country = dailyPie(countries, dateKey);
   if (!country) return null;
   const saved = loadPieDaily(dateKey);
-  if (saved && saved.id === country.id) return { ...saved, mode: "daily", dateKey };
-  return newRound(country, { mode: "daily", dateKey });
+  const guesses = saved?.id === country.id ? saved.guesses.map(({ id }) => ({ id })) : [];
+  return newRound(country, { guesses, mode: "daily", dateKey });
 }
 
 const startPractice = (countries) =>
   newRound(countries[Math.floor(Math.random() * countries.length)], { mode: "practice" });
 
-function finishedMessage(round, answer) {
-  if (round.gaveUp) return `🏳️ You gave up. The answer was: ${answer}`;
-  if (round.status === "lost") return `❌ Out of guesses. The answer was: ${answer}`;
+function finishedMessage(round, status, names) {
   const n = round.guesses.length;
-  const won = `🎉 Congratulations, you got it in ${n} ${n === 1 ? "guess" : "guesses"}!`;
-  const last = round.guesses[n - 1];
-  return last.id === round.id
-    ? won
-    : `${won} The answer was ${answer}, but ${last.name}'s flag makes the same pie, so it counts.`;
+  const many = names.length > 1;
+  if (status === "won") {
+    const what = many ? `found ${listNames(names)}` : "got it";
+    return `🎉 Congratulations, you ${what} in ${n} ${n === 1 ? "guess" : "guesses"}!`;
+  }
+  const answer = `The ${many ? "answers were" : "answer was"}: ${listNames(names)}`;
+  return `${round.gaveUp ? "🏳️ You gave up." : "❌ Out of guesses."} ${answer}`;
 }
 
-function shareText(round) {
-  const title = round.mode === "daily" ? `Flag Pie #${pieNumber(round.dateKey)}` : "Flag Pie (practice)";
-  const score =
-    round.status === "won" ? `${round.guesses.length}/${MAX_WRONG}` : round.gaveUp ? "🏳️" : `X/${MAX_WRONG}`;
-  const guesses = round.guesses.map((g) => (g.correct ? "🎉" : `${g.match}% ${g.arrow}`));
-  return [`🥧 ${title} ${score}`, ...guesses, SITE].join("\n");
+const matchPercent = (a, b) => Math.min(99, Math.round(pieMatch(a.pie, b.pie))); // only a right answer is 100%
+const arrowTo = (from, to) => directionArrow(bearingDeg(from.centre, to.centre));
+
+function shareText(round, country, byId) {
+  const { found, status } = progressOf(round, country);
+  const total = country.answers.length;
+  const title = round.mode === "daily" ? `Pie-Flaggle #${pieNumber(round.dateKey)}` : "Pie-Flaggle (practice)";
+  // Right guesses don't use up a try, so a shared pie allows a few more
+  const max = MAX_WRONG + total - 1;
+  const score = status === "won" ? `${round.guesses.length}/${max}` : round.gaveUp ? "🏳️" : `X/${max}`;
+  const shared = total > 1 ? ` (found ${found.length} of ${total})` : "";
+  const guesses = round.guesses.map(({ id }) => {
+    const c = byId.get(id);
+    return found.includes(id) ? "✅" : `${matchPercent(c, country)}% ${arrowTo(c, country)}`;
+  });
+  return [`🥧 ${title} ${score}${shared}`, ...guesses, SITE].join("\n");
 }
 
 export default function PieApp() {
-  const [countries, setCountries] = useState([]); // manifest entries, each with its pie
+  const [countries, setCountries] = useState([]); // manifest entries, each with its pie, tiny colours and answers
   const [round, setRound] = useState(null);
   const [guess, setGuess] = useState("");
   const [note, setNote] = useState("");
@@ -87,11 +109,20 @@ export default function PieApp() {
         return res.json();
       });
     Promise.all([getJson("/svgs/manifest.json"), getJson("/pie/pies.json")])
-      .then(([manifest, pies]) => {
+      .then(([manifest, { flags, groups }]) => {
         // The same countries as Dottle's daily: no territories
         const list = puzzlePool(manifest, false)
-          .filter((c) => pies[c.id])
-          .map((c) => ({ ...c, pie: pies[c.id] }));
+          .filter((c) => flags[c.id])
+          .map((c) => {
+            const group = groups.find((g) => g.includes(c.id)) ?? [];
+            return {
+              ...c,
+              pie: flags[c.id].slices,
+              tiny: flags[c.id].tiny,
+              // Every country with this pie, this one first
+              answers: [c.id, ...group.filter((id) => id !== c.id)],
+            };
+          });
         setCountries(list);
         setRound(startDaily(list));
       })
@@ -119,14 +150,24 @@ export default function PieApp() {
     if (countries.length > 0 && !(showInfo && m === mode)) start(m);
   };
 
-  const isOver = round ? round.status !== "playing" : false;
-  const wrongCount = round ? round.guesses.filter((g) => !g.correct).length : 0;
-  const reached = (n) => isOver || wrongCount >= n;
-  const message = isOver && current ? finishedMessage(round, current.answer) : note;
-  const capital = current?.topCities?.find((c) => c.capital)?.name;
+  const { found, wrongCount, status } = current
+    ? progressOf(round, current)
+    : { found: [], wrongCount: 0, status: "playing" };
+  const isOver = status !== "playing";
+  const reached = (n) => wrongCount >= n;
+  const answers = current ? current.answers.map((id) => byId.get(id)) : [];
+  // Clues, distances and arrows are all about the first country not found yet
+  const target = (!isOver && answers.find((c) => !found.includes(c.id))) || current;
+  const message = isOver
+    ? finishedMessage(
+        round,
+        status,
+        answers.map((c) => c.answer)
+      )
+    : note;
 
   const giveUp = () => {
-    setRound({ ...round, status: "lost", gaveUp: true });
+    setRound({ ...round, gaveUp: true });
     setGuess("");
   };
 
@@ -147,28 +188,13 @@ export default function PieApp() {
       return;
     }
 
-    // Flags with the same pie can't be told apart, so either is right
-    const correct = guessed.id === current.id || areTwins(guessed.pie, current.pie);
-    const entry = {
-      id: guessed.id,
-      name: guessed.answer,
-      km: Math.round(distanceKm(guessed.centre, current.centre)),
-      arrow: directionArrow(bearingDeg(guessed.centre, current.centre)),
-      // Only a right answer shows 100%
-      match: correct ? 100 : Math.min(99, Math.round(pieMatch(guessed.pie, current.pie))),
-      correct,
-    };
-    const nextWrong = wrongCount + (correct ? 0 : 1);
-    setRound({
-      ...round,
-      guesses: [...round.guesses, entry],
-      status: correct ? "won" : nextWrong >= MAX_WRONG ? "lost" : "playing",
-    });
-    setNote("❌ Wrong");
+    setRound({ ...round, guesses: [...round.guesses, { id: guessed.id }] });
+    const isRight = current.answers.includes(guessed.id);
+    setNote(isRight ? `✅ ${guessed.answer} is right! Found ${found.length + 1} of ${answers.length}.` : "❌ Wrong");
   };
 
   async function share() {
-    const result = await shareResult(shareText(round));
+    const result = await shareResult(shareText(round, current, byId));
     if (result === "copied") setShareLabel("✅ Copied!");
     else if (result === "failed") setShareLabel("Couldn't copy");
     else return;
@@ -179,7 +205,7 @@ export default function PieApp() {
     <div className="app">
       <header className="top">
         <div className="title-row">
-          <h1>Flag Pie</h1>
+          <h1>Pie-Flaggle</h1>
           <div className="modes">
             <button type="button" className={mode === "daily" && !showInfo ? "active" : ""} onClick={() => pickMode("daily")}>
               Daily
@@ -195,7 +221,7 @@ export default function PieApp() {
               Info
             </button>
           </div>
-          <div className="tagline muted">Guess the country from the colours in its flag</div>
+          <div className="tagline muted">Guess the country from its flag&apos;s colours</div>
         </div>
         {current && !showInfo && (
           <div className="status-row">
@@ -219,19 +245,40 @@ export default function PieApp() {
       {current && !showInfo && (
         <div className="game">
           <div className="play">
-            <PieChart
-              pie={current.pie}
-              className="flag-pie"
-              label={`Pie chart: ${current.pie.map(([hex, p]) => `${hex} ${percentText(p)}`).join(", ")}`}
-            />
-            <ul className="pie-key">
-              {current.pie.map(([hex, p]) => (
-                <li key={hex} title={hex}>
-                  <span className="swatch" style={{ background: hex }} />
-                  {percentText(p)}
-                </li>
-              ))}
-            </ul>
+            {answers.length > 1 && (
+              <p className="pie-count">
+                {answers.length} countries share this pie. Find {answers.length === 2 ? "both" : "them all"}!
+              </p>
+            )}
+            <div className="pie-row">
+              <PieChart
+                pie={current.pie}
+                className="flag-pie"
+                label={`Pie chart: ${current.pie.map(([hex, p]) => `${hex} ${percentText(p)}`).join(", ")}`}
+              />
+              <div className="pie-key">
+                <ul>
+                  {current.pie.map(([hex, p]) => (
+                    <li key={hex} title={hex}>
+                      <span className="swatch" style={{ background: hex }} />
+                      {percentText(p)}
+                    </li>
+                  ))}
+                </ul>
+                {current.tiny.length > 0 && (
+                  <>
+                    <div className="tiny-title">Less than 0.5%{current.tiny.length > 1 && " each"}</div>
+                    <ul className="tiny">
+                      {current.tiny.map((hex) => (
+                        <li key={hex} title={hex}>
+                          <span className="swatch" style={{ background: hex }} role="img" aria-label={hex} />
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+              </div>
+            </div>
 
             <form onSubmit={submitGuess} className="guess-form">
               <div style={{ flex: 1, minWidth: 0 }}>
@@ -253,39 +300,48 @@ export default function PieApp() {
             </form>
 
             <div className="pie-guesses">
-              {[...round.guesses].reverse().map((g) => (
-                <div key={g.id} className={`pie-guess${g.correct ? " correct" : ""}`}>
-                  <PieChart pie={byId.get(g.id).pie} label={`${g.name}'s pie`} />
-                  <span className="name">{g.name}</span>
-                  <span>{g.match}% match</span>
-                  <span className="km">{g.km.toLocaleString()} km</span>
-                  <span>{g.id === round.id ? "🎉" : g.arrow}</span>
-                </div>
-              ))}
+              {[...round.guesses].reverse().map(({ id }) => {
+                const c = byId.get(id);
+                const right = found.includes(id);
+                return (
+                  <div key={id} className={`pie-guess${right ? " correct" : ""}`}>
+                    <PieChart pie={c.pie} label={`${c.answer}'s pie`} />
+                    <span className="name">{c.answer}</span>
+                    <span>{right ? 100 : matchPercent(c, current)}% match</span>
+                    <span className="km">
+                      {!right && `${Math.round(distanceKm(c.centre, target.centre)).toLocaleString()} km`}
+                    </span>
+                    <span>{right ? "✅" : arrowTo(c, target)}</span>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
-          {reached(CLUE_AT.outline) && (
+          {isOver && (
             <div className="hints pie-hints">
-              {isOver && (
-                <>
-                  <h2>{current.answer}</h2>
-                  <img src={flagUrl(current.id)} alt={`Flag of ${current.answer}`} />
-                </>
-              )}
-              {!isOver && reached(CLUE_AT.greyFlag) && (
+              {answers.map((c) => (
+                <div key={c.id} className="answer">
+                  <h2>{c.answer}</h2>
+                  <img src={flagUrl(c.id)} alt={`Flag of ${c.answer}`} />
+                  <Capital country={c} />
+                  <SvgBoard src={`/svgs/${c.file}`} revealOutline />
+                </div>
+              ))}
+            </div>
+          )}
+          {!isOver && reached(CLUE_AT.outline) && (
+            <div className="hints pie-hints">
+              {found.length > 0 && <p>Clues for a country you haven&apos;t found yet:</p>}
+              {reached(CLUE_AT.greyFlag) && (
                 <>
                   <h2>The flag, without its colours</h2>
-                  <img src={flagUrl(current.id)} alt="The flag in black and white" className="grey" />
+                  <img src={flagUrl(target.id)} alt="The flag in black and white" className="grey" />
                 </>
               )}
-              {reached(CLUE_AT.capital) && capital && (
-                <p>
-                  Capital: <b>{capital}</b> 👑
-                </p>
-              )}
+              {reached(CLUE_AT.capital) && <Capital country={target} />}
               <h2>Outline</h2>
-              <SvgBoard src={`/svgs/${current.file}`} revealOutline />
+              <SvgBoard src={`/svgs/${target.file}`} revealOutline />
             </div>
           )}
         </div>
@@ -311,6 +367,16 @@ export default function PieApp() {
         <a href="https://www.geonames.org/">GeoNames</a>.
       </footer>
     </div>
+  );
+}
+
+function Capital({ country }) {
+  const capital = country.topCities?.find((c) => c.capital)?.name;
+  if (!capital) return null;
+  return (
+    <p>
+      Capital: <b>{capital}</b> 👑
+    </p>
   );
 }
 
@@ -350,12 +416,14 @@ function PieInfo({ onClose }) {
         </tbody>
       </table>
       <p>
-        <b>Look-alikes:</b> some flags make the same pie, such as Indonesia and Monaco. If your guess can&apos;t be told
-        apart from the answer, it counts as right.
+        <b>Shared pies:</b> some countries have the same colours in the same amounts, such as Indonesia and Monaco. When
+        that happens you&apos;re told how many countries there are, and you have to find them all. Right guesses
+        don&apos;t use up your {MAX_WRONG}. The clues, distances and arrows are for one you haven&apos;t found yet.
       </p>
       <p>
         <b>How the colours are measured:</b> by the area you can see on the flag in its official proportions. Shades of
-        the same colour are counted together, and anything under half a percent is left out.
+        the same colour are counted together. Colours under 0.5% are too small to draw, so they&apos;re listed beside the
+        pie instead.
       </p>
       <p>
         <b>Daily</b> is the same for everyone, with a new flag at midnight UK time. <b>Practice</b> is a random country

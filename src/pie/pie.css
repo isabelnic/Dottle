@@ -1,11 +1,14 @@
-/* Flag Pie only; the shared look is in ../index.css */
-.flag-pie { display: block; width: min(300px, 80%); margin: 0 auto; }
+/* Pie-Flaggle only; the shared look is in ../index.css */
+.pie-count { margin: 0 0 10px; text-align: center; font-weight: 600; }
 
-.pie-key {
-  list-style: none; margin: 12px 0 0; padding: 0;
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px;
-}
-.pie-key li { display: inline-flex; align-items: center; gap: 6px; }
+/* The pie, with its colours listed beside it */
+.pie-row { display: flex; align-items: center; justify-content: center; gap: 20px; }
+.flag-pie { display: block; flex: 0 1 280px; min-width: 0; }
+.pie-key { flex: 0 0 112px; }
+.pie-key ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pie-key li { display: flex; align-items: center; gap: 6px; }
+.pie-key .tiny-title { margin: 12px 0 6px; font-size: 13px; }
+.pie-key .tiny { display: flex; flex-wrap: wrap; gap: 4px; }
 .swatch { width: 18px; height: 18px; border-radius: 4px; border: 1px solid #888; box-sizing: border-box; }
 
 .pie-guesses { margin-top: 12px; }
@@ -24,11 +27,14 @@
 /* Nepal's flag isn't a rectangle, so a box around it would look wrong */
 .pie-hints img[src$="/np.svg"] { outline: none; }
 .pie-hints img.grey { filter: grayscale(1); }
+.pie-hints .answer + .answer { margin-top: 20px; padding-top: 16px; border-top: 1px solid #8886; }
 .pie-hints p { margin: 0 0 12px; }
 /* The outline comes from Dottle's boards: leave out the city dots */
 .pie-hints #dots { display: none; }
 
 @media (max-width: 480px) {
-  .flag-pie { width: 240px; }
+  .title-row h1 { font-size: 1.25em; white-space: nowrap; }
+  .pie-row { gap: 14px; }
+  .pie-key { flex-basis: 96px; }
   .pie-guess { gap: 8px; padding: 6px 8px; font-size: 14px; }
 }
