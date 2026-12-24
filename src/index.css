@@ -178,6 +178,9 @@ h1 .splash {
 .info-table th, .info-table td { padding: 4px 16px 4px 0; text-align: left; border-bottom: 1px solid #8884; }
 .info-table td:first-child { text-align: center; }
 
+/* ---- Link to the other game on the site ---- */
+.other-game { margin-top: 32px; text-align: center; }
+
 /* ---- Report a mistake ---- */
 .report { margin-top: 32px; text-align: center; }
 .report-button {
@@ -186,6 +189,7 @@ h1 .splash {
 }
 .report-button:hover { border-color: #646cff; }
 .report + .credits { margin-top: 12px; }
+.other-game + .report { margin-top: 12px; }
 
 /* Picture shown at the end of a special day's round (April Fools') */
 .board-stack { position: relative; }

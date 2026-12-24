@@ -1,0 +1,9 @@
+Flags of the 197 countries used in the daily games, in their official
+proportions, from https://github.com/hampusborgos/country-flags (downloaded
+December 2026), whose files come from Wikimedia Commons and are in the public
+domain. File names are ISO 3166-1 alpha-2 codes.
+
+Changed here: pe.svg and cr.svg are redrawn without the coat of arms, because
+the everyday national flags of Peru and Costa Rica don't have one.
+
+After changing a flag, run "npm run build:pies" to update ../pies.json.
